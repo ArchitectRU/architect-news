@@ -1,1 +1,3 @@
-# Architect: Land of Exiles
+# Architect: Land of Exiles — новости
+
+Статическая страница статьи об обновлении 12/2 и русификаторе.
