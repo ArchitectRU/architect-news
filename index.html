@@ -34,11 +34,11 @@ header.site .wrap{display:flex;align-items:center;gap:16px;height:64px}
 header.site nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
 header.site nav a{color:var(--muted);border:0}
 header.site nav a:hover{color:var(--accent)}
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero img{width:100%;display:block;max-height:420px;object-fit:cover;opacity:.85}
-.hero .overlay{position:absolute;inset:0;background:
-  linear-gradient(180deg,rgba(19,19,22,.25) 0%,rgba(19,19,22,.85) 70%,var(--bg) 100%)}
-.hero .inner{position:absolute;left:0;right:0;bottom:0;padding:28px 0 30px}
+.hero{border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 15% 0%, rgba(255,184,84,.10), transparent 60%),
+  radial-gradient(700px 300px at 85% 20%, rgba(255,149,0,.06), transparent 60%),
+  linear-gradient(180deg,#17171b 0%, var(--bg) 100%)}
+.hero .inner{padding:54px 0 44px}
 .hero h1{font-size:clamp(26px,4vw,44px);margin:0 0 10px;letter-spacing:-.01em}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .hero .sub{color:var(--muted);font-size:16px;margin:0}
@@ -60,7 +60,10 @@ article h4{font-size:16px;margin:26px 0 8px;color:var(--accent);letter-spacing:.
 article p{margin:12px 0;color:#e6e6ea}
 article ul{margin:10px 0 14px;padding-left:22px}
 article li{margin:7px 0;color:#e6e6ea}
-article li::marker{color:var(--accent)}
+article ul{list-style:none;padding-left:0}
+article li{position:relative;padding-left:22px}
+article li::before{content:"•";position:absolute;left:4px;top:-1px;color:var(--accent);
+  font-size:19px;line-height:1.55}
 figure{margin:26px 0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
   overflow:hidden}
 figure img{width:100%;display:block}
@@ -91,8 +94,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-bet
   <nav><a href="https://boosty.to/littlegodyo">Boosty</a><a href="#toc">Содержание</a></nav>
 </div></header>
 <section class="hero">
-  <img src="img/banner.jpg" alt="Обновление 12/2">
-  <div class="overlay"></div>
   <div class="inner"><div class="wrap">
     <h1>Обновление <em>12/2</em></h1>
     <p class="sub">Искажённый Элизиум · Тренировочная арена · Люминари · Hyper Boost</p>
