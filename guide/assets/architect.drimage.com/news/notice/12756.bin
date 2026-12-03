@@ -1,0 +1,2543 @@
+<!DOCTYPE html>
+<!-- 20261201164620 -->
+<html lang="en">
+
+<head>
+    
+        <!-- ver2609101440 -->
+        <meta charset="utf-8">
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no">
+		<meta name="format-detection" content="telephone=no">
+        <meta name="_csrf_header" content="X-CSRF-TOKEN"/>
+        <meta name="_csrf" content="b93a3fbf-b592-40b6-8998-d7377752411c"/>
+        <meta name="cookie-tracking-enabled" content="true"/>
+
+        <meta property="og:url" content="https://architectgb.drimage.com">
+        <meta property="og:site_name" content="Architect: Land of Exiles">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="https://architectgb.drimage.com/assets/common/images/meta_image.jpg?v=1">
+
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:url" content="https://architectgb.drimage.com">
+        <meta name="twitter:site" content="Architect: Land of Exiles">
+        <meta name="twitter:creator" content="Architect: Land of Exiles">
+        <meta name="twitter:image" content="https://architectgb.drimage.com/assets/common/images/meta_image.jpg?v=1">
+
+		
+        <link rel="shortcut icon" href="/assets/common/favicon/favicon-d2e8c6b5237fbbfcea839ba78199c602.ico">
+        <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/common/favicon/apple-touch-icon-8278f891a620f1920e422f04b7941219.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/common/favicon/favicon-32x32-0a412e722ba9c70e6f84bfe1a0346f5b.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/assets/common/favicon/favicon-16x16-14d73ef08a05253a5c361aafabd76b8c.png">
+        <link rel="icon" type="image/png" sizes="192x192" href="/assets/common/favicon/android-chrome-192x192-d4d60fbc118fc2ba61fe2a14f9fa7d37.png">
+        <link rel="icon" type="image/png" sizes="512x512" href="/assets/common/favicon/android-chrome-512x512-030091dd54b14d8bbb5d0c98292d9801.png">
+		<!-- // Icon & Favicon 2609111602 -->
+
+        
+        <link rel="stylesheet" type="text/css" href="/assets/css/lib-4438a93c7089285f11164da8630f2dff.css">
+        <link rel="stylesheet" type="text/css" href="/assets/css/architect.min-12a6bb82652181fe6b346c8da5d65d2d.css">
+        <link rel="stylesheet" type="text/css" href="/assets/css/custom-63eba79c8602144e6f8f98be6f38fd2f.css">
+        <link rel="stylesheet" type="text/css" href="/editor/summernote/summernote-lite-e69fb0238c8541ce5844ffbce2aab6fe.css"/>
+        <link rel="preload" href="/assets/font/PretendardVariable-7189847300c760f8106cb194f7dd4020.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+        
+        <script src="/be/apps/jquery-1.12.4.min-6af30321b8600dde9ce405a4f1ab79a9.js"></script>
+        <script src="/be/apps/architect-common-ac6163b653abd9299d5494582ee74e57.js"></script>
+        <script src="/be/waitMe/waitMe-31.10.17.min-ef20740b0f35257115a80e50520c57f2.js"></script>
+        <script src="/be/common-92e10773730549275a6b851434feca74.js"></script>
+        <script src="/be/dynamic-form-3033245c1c8d2c8beeb290d87d1ccc78.js"></script>
+        <script src="/editor/summernote/summernote-lite.min-ff97201351429cb841f24683911c03b9.js"></script>
+        <script>
+            window.__I18N = window.__I18N || {};
+            window.__I18N.attachImageTooLarge = "The attached image is too large.<br>Please upload an image under 10MB.";
+            window.__I18N.postTooLarge100 = "The post you are trying to submit is too large.<br>Please submit it under 100MB.";
+            window.__I18N.unknownError = "An unknown error occurred.<br>(Code: {0})";
+            window.__I18N.report = "Report";
+            window.__I18N.uploadExtInvalid = "Unsupported file extension.";
+            window.__I18N.uploadSizeExceeded = "Upload size limit exceeded.";
+            window.__I18N.confirmDelete = "Are you sure you want to delete?";
+        </script>
+        <script src="/editor/summernote/summernote-upload-417881a6c54839e388b5bd4833269e94.js"></script>
+        <script src="/editor/summernote/lang/summernote-ko-KR-c54f7afded876f97eddc5a5597fb6f38.js"></script>
+        <script src="/editor/summernote/lang/summernote-en-US-da8d819c622afc6acfac78e81c3e3645.js"></script>
+        <script src="/editor/summernote/lang/summernote-zh-TW-71105db36d0953cffb3dce476e2bb4cc.js"></script>
+        <script src="/editor/summernote/lang/summernote-zh-CN-a040a3c2d341559aea0cfb1489bfa163.js"></script>
+        <script src="/editor/summernote/lang/summernote-id-ID-12b339b77c65ef4837165eae36280a58.js"></script>
+        <script src="/editor/summernote/lang/summernote-th-TH-67efbb9da7fa7ff6932fe7cfbd1ad3f7.js"></script>
+
+        <script src="/assets/js/architect.min-9a48b3b2b37303021019becee2c90e56.js"></script>
+        <script src="/assets/js/custom-901c10b9ee11bcfc923cf6b0bd7c87c5.js"></script>
+        <script src="/assets/js/lib-a09dda350b5b22e9f5942955574b7f98.js"></script>
+
+        
+        <script src="/animations/libs/lottie-web/5.12.2/lottie.min-b86d4c2eea5a90fbf5087489bdd87914.js"></script>
+
+        
+        <script src="/be/cookie-consent-27d996dfd61300d1af43f639b3e42b5d.js"></script>
+    
+    
+        <!-- ver2609101847 -->
+        <title>Home - Architect: Land of Exiles</title>
+
+        <meta name="title" content="Home - Architect: Land of Exiles" />
+        <meta name="description" content="Less Stress. Bigger Adventures.">
+
+        <meta property="og:title" content="Home - Architect: Land of Exiles" />
+        <meta property="og:description" content="Less Stress. Bigger Adventures.">
+
+        <meta name="twitter:title" content="Home - Architect: Land of Exiles" />
+        <meta name="twitter:description" content="Less Stress. Bigger Adventures.">
+    
+</head>
+
+<body>
+
+    <input type="hidden" id="isHasNickname" value="false" />
+    
+
+    <div class="wrap home">
+        <!-- [D] HEADER -->
+        <header id="header" class="header js-header">
+
+            <div class="header_inner">
+                <div class="header_util">
+                    <a style="cursor: pointer;" id="btn_header_login"
+                        class="btn_login" href="/login">Login</a>
+                    <div class="header_account">
+
+		
+	</div>
+                </div>
+
+                <h1 class="box_logo">
+                    <a href="/en/main" class="logo">
+                        <span class="blind">Architect</span>
+                    </a>
+                </h1>
+                <button type="button" id="gnb_game_start_btn" class="btn_start_game btn_custom only_pc" alt="Start Game">
+                    <span class="btn_text"></span>
+                    <span class="lottie-animation-effect"></span>
+                </button>
+                <button type="button" class="btn_hamburger js_btn_hamburger">
+                    <i class="ico ico_hamburger"></i>
+                    <i class="ico ico_menu_close"></i>
+                    <span class="blind">Toggle Navigation</span>
+                </button>
+            </div>
+
+            <nav class="gnb js_gnb">
+		<div class="gnb_inner">
+			<ul class="gnb_list">
+
+				<!-- 홈 -->
+				<li class="gnb_item  is_active">
+					<a href="/en/main" class="gnb_link">Home</a>
+				</li>
+				<!-- 새소식 -->
+				<li class="gnb_item is_depth">
+					<a href="/en/news" class="gnb_link">News</a>
+					<ul class="gnb_depth_list">
+						<li class="gnb_depth_item">
+							<a href="/en/news" class="gnb_link gnb_depth_link">All</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/news/notice" class="gnb_link gnb_depth_link">Notice</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/news/update" class="gnb_link gnb_depth_link">Updates</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/news/DeveloperHotline" class="gnb_link gnb_depth_link">Developer Notes</a>
+						</li>
+					</ul>
+				</li>
+				<!-- 이벤트 -->
+				<li class="gnb_item is_depth">
+					<a href="/en/event/event/ing" class="gnb_link">Event</a>
+					<ul class="gnb_depth_list">
+						<!-- 이벤트 메뉴 반복 -->
+						
+							
+								<li class="gnb_depth_item">
+									<a href="/en/event/event/ing" class="gnb_link gnb_depth_link">Ongoing Events</a>
+								</li>
+								<li class="gnb_depth_item">
+									<a href="/en/event/event/end" class="gnb_link gnb_depth_link">Ended Events</a>
+								</li>
+							
+							
+						
+							
+							
+								<li class="gnb_depth_item">
+									<a href="/en/event/prize" class="gnb_link gnb_depth_link">Winner Announcement</a>
+								</li>
+							
+						
+					</ul>
+				</li>
+				<!-- 가이드북 -->
+				<li class="gnb_item is_depth">
+					<a href="/en/info/guide" class="gnb_link">Guides</a>
+					<ul class="gnb_depth_list">
+						<li class="gnb_depth_item">
+							<a href="/en/info/guide" class="gnb_link gnb_depth_link">Game Guide</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/info/probability" class="gnb_link gnb_depth_link">Probability Info</a>
+						</li>
+					</ul>
+				</li>
+				<!-- 커뮤니티 -->
+				<li class="gnb_item is_depth">
+					<a href="/en/forum" class="gnb_link">Forum</a>
+					<ul class="gnb_depth_list">
+						<li class="gnb_depth_item">
+							<a href="/en/forum" class="gnb_link gnb_depth_link">All</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/forum/free" class="gnb_link gnb_depth_link">General</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/forum/server" class="gnb_link gnb_depth_link">Server</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/forum/Clan" class="gnb_link gnb_depth_link">Clan</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/forum/tip" class="gnb_link gnb_depth_link">Community Tips</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/forum/suggestion" class="gnb_link gnb_depth_link">Suggestion</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/forum/gallery" class="gnb_link gnb_depth_link">Gallery</a>
+						</li>
+					</ul>
+				</li>
+				<!-- 미디어 -->
+				<li class="gnb_item is_depth">
+					<a href="/en/media/video" class="gnb_link">Media</a>
+					<ul class="gnb_depth_list">
+						<li class="gnb_depth_item">
+							<a href="/en/media/video" class="gnb_link gnb_depth_link">Videos</a>
+						</li>
+						<li class="gnb_depth_item">
+							<a href="/en/media/gallery" class="gnb_link gnb_depth_link">Gallery</a>
+						</li>
+					</ul>
+				</li>
+				<!-- 다운로드 -->
+				<li class="gnb_item">
+					<a href="/en/download" class="gnb_link is_divider">Download</a>
+				</li>
+				<!-- 게임 소개 링크 -->
+				<li class="gnb_item gnb_item_outlink">
+					<span class="gnb_link js_gnb_link is_divider" style="cursor: pointer" data-href="https://gameinfo.architectgb.drimage.com/en">Overview</span>
+				</li>
+				
+				<li class="gnb_item gnb_item_outlink">
+					<span class="gnb_link js_gnb_link is_divider" style="cursor: pointer" data-href="https://atshop.drimage.com/webshop/architect?lang=en">Web Shop</span>
+				</li>
+				<!-- 고객지원 -->
+				<li class="gnb_item is_depth">
+					<a href="https://drimage.oqupie.com/portals/3362" class="gnb_link" target="_blank">Support</a>
+					<ul class="gnb_depth_list">
+						<li class="gnb_depth_item">
+							<a href="https://drimage.oqupie.com/portals/3362" class="gnb_link gnb_depth_link is_outlink" target="_blank">Help</a>
+						</li>
+						<li class="gnb_depth_item">
+							
+							<a style="cursor: pointer;" data-popup-target="#required_login" class="gnb_link gnb_depth_link">Redeem Coupon</a>
+						</li>
+					</ul>
+				</li>
+			</ul>
+			<button type="button" id="gnb_game_start_btn" class="btn_start_game btn_custom only_pc" alt="Start Game">
+				<span class="btn_text"></span>
+				<span class="lottie-animation-effect"></span>
+			</button>
+			<div class="gnb_box_store">
+				<a href="https://abr.ge/gw0h86" class="link_store app_store" target="_blank">
+					<img src="/assets/img/background/download_appstore_en-faa776a9d234d6a733fcb99e53aa9ec3.png" alt="" style="height:48px;">
+				</a>
+				<a href="https://abr.ge/bmq2ut" class="link_store ch_store" target="_blank">
+					<img src="/assets/img/background/download_chplay_en-15b6b4a48f1dc67c5bbb9b8d246b2182.png" alt="" style="height:48px;">
+				</a>
+			</div>
+
+			<div class="gnb_social">
+				<a href="https://www.youtube.com/@ARCHITECT_GLOBAL" target="_blank" class="link_social">
+					<i class="ico ico_youtube"></i>
+				</a>
+				<a href="javascript: copyCurrentUrlAndToastForMobile();" class="link_social">
+					<i class="ico ico_share"></i>
+				</a>
+			</div>
+
+			<div></div>
+
+		</div>
+    </nav>
+        </header>
+        <!--//[D] HEADER -->
+
+        <!-- [D] HEADER < ONLY MYPAGE -->
+        
+        <!--//[D] HEADER < ONLY MYPAGE -->
+
+        <!-- [D] CONTENTS -->
+        <main id="content" class="content">
+
+    <!-- [D] Keyvisual-->
+    <div class="key_visual">
+        <div class="key_visual_inner">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/4add925f85a9466885702494ca856bf1.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/51186b4cfaa64c4b8f2a30af2fa9bbe8.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">Hyper Boost Server Pre-Creation</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">Hyper Boost Server</strong>
+                                <span class="key_visual_desc only_pc">Earn significantly more EXP and key currencies through the exclusive</span>
+                                <span class="key_visual_desc only_pc">Hyper Boost Challenge benefits available only in the Hyper Boost Server.</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/news/notice/7244" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/news/notice/7244" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/2d04a36717fe4805a9474d7df444a909.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/4fc3be9190ca4044b15d77b0839113ad.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">Director Kang&#39;s Briefing Coupon Notice</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">Kang&#39;s Briefing Coupon</strong>
+                                <span class="key_visual_desc only_pc">The Director Kang&#39;s Briefing replay and coupon code are now live!</span>
+                                <span class="key_visual_desc only_pc">Please check the website announcements for details.</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/news/notice/7275" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/news/notice/7275" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/1c16a6875ab84fc08f490d15729f8ba8.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/9b46b28c68f14596a3e55d1f48cea59c.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">12/2 New Product Announcement</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">New Product Announcement</strong>
+                                <span class="key_visual_desc only_pc">Check out the available offers</span>
+                                <span class="key_visual_desc only_pc">and find the packages that best suit your current needs.</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/news/update/7280" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/news/update/7280" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/ad7d9d51bac1466baf51e868d59b85ff.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/a4a4481931354440b07f92318fcf2ca8.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">12/2 Update Notice</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">12/2 Update Notice</strong>
+                                <span class="key_visual_desc only_pc"> A new area will be added to Realm 5, </span>
+                                <span class="key_visual_desc only_pc">Twisted Elysium.</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/news/update/7273" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/news/update/7273" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/0a0e81d09d9942cea0e025b60e483ec1.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/bab0082586534ed1bb572313830f230a.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">Abandoned Land Monster Purge Mission</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">Monster Purge Mission</strong>
+                                <span class="key_visual_desc only_pc">To celebrate the Elysium Part II update, </span>
+                                <span class="key_visual_desc only_pc">a special Monster Hunt Mission Event is underway, open to all Successors!</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/event/event/ing/view/7267" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/event/event/ing/view/7267" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/9b05481a63d846b9a25469126c97bef6.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/90864aaf346a4b26bfc5bcc9515d9e25.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">Luminary Enhancement Event</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">Luminary Enhancement Event</strong>
+                                <span class="key_visual_desc only_pc">A Luminary Enhancement Event is now underway</span>
+                                <span class="key_visual_desc only_pc">to support the growth of the newly added Luminary.</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/event/event/ing/view/7266" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/event/event/ing/view/7266" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                    <div class="swiper-slide key_visual_item">
+                        <div class="key_visual_banner_box">
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/dca80cf6329b4400b2ad8cee754e479a.png" alt=""
+                                class="key_visual_banner only_pc" />
+                            <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/1d0b30f7dc644dbabe1a9c11f89bc274.png" alt=""
+                                class="key_visual_banner only_mo" />
+                        </div>
+                        <div class="key_visual_info_wrap" style="pointer-events: none;">
+                            <div class="key_visual_info">
+                                <strong class="key_visual_title only_pc">Ongoing Events</strong>
+                                <strong class="key_visual_title only_pc"></strong>
+                                <strong class="key_visual_title only_mo">Ongoing Events</strong>
+                                <span class="key_visual_desc only_pc">Check out all the ongoing events!</span>
+                                <span class="key_visual_desc only_pc">Don’t miss out on generous rewards!</span>
+                            </div>
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                            
+
+                        </div>
+                        <a href="https://architectgb.drimage.com/en/event/event/ing/" class="key_visual_link_pc only_pc"></a>
+                        <a href="https://architectgb.drimage.com/en/event/event/ing/" class="key_visual_link_mo only_mo"></a>
+                    </div>
+                </div>
+                <div class="swiper-pagination" style="pointer-events: none;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="key_visual_name">
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">Hyper Boost Server</span>
+                </div>
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">Kang&#39;s Briefing Coupon</span>
+                </div>
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">New Product Announcement</span>
+                </div>
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">12/2 Update Notice</span>
+                </div>
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">Monster Purge Mission</span>
+                </div>
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">Luminary Enhancement Event</span>
+                </div>
+                <div class="swiper-slide">
+                    <span class="key_visual_name_txt">Ongoing Events</span>
+                </div>
+            </div>
+        </div>
+        <button type="button" class="btn btn_ghost btn_swiper_next"></button>
+        <button type="button" class="btn btn_ghost btn_swiper_prev"></button>
+    </div>
+
+    <!-- //[D] keyvisual-->
+    <div class="container">
+        <div class="box box_notice_home">
+            <div class="box_head">
+                <div class="box_title">
+                    <a href="/en/news/notice" class="title">
+                        <span>News</span>
+                        <i class="ico ico_chevron_right_bold"></i>
+                    </a>
+
+                </div>
+            </div>
+            <div class="box_content">
+                <div class="box_content_banner">
+                    <a href="https://architectgb.drimage.com/en/news/notice/7244">
+                        <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/21f84516da3d43688277f65ff43c14d8.png" alt="" class="img only_pc">
+                        <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/546886f1a39e4c78b1fa2c4db26789ab.png" alt="" class="img only_mo">
+                    </a>
+                </div>
+
+                <ul class="post_list">
+                    <li class="post_item ">
+                        <div class="post_title">
+                            <a href="/en/news/notice/7289"
+                                class="link" data-bp-idx="7289" data-landing-type="LNDNG_MAIN_CONTENT">
+                                <ul class="list_type" onclick="event.stopPropagation(); event.preventDefault();">
+                                    <li class="item_type">
+                                        <span>Notice</span>
+                                    </li>
+                                </ul>
+
+                                <div class="post_title_inner">
+                                    <span class="text">12/2 Recommended PC Update </span>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="post_item ">
+                        <div class="post_title">
+                            <a href="/en/news/notice/7261"
+                                class="link" data-bp-idx="7261" data-landing-type="LNDNG_MAIN_CONTENT">
+                                <ul class="list_type" onclick="event.stopPropagation(); event.preventDefault();">
+                                    <li class="item_type">
+                                        <span>Notice</span>
+                                    </li>
+                                </ul>
+
+                                <div class="post_title_inner">
+                                    <span class="text">Monolith Clan Tournament Notice</span>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="post_item ">
+                        <div class="post_title">
+                            <a href="/en/news/notice/7275"
+                                class="link" data-bp-idx="7275" data-landing-type="LNDNG_MAIN_CONTENT">
+                                <ul class="list_type" onclick="event.stopPropagation(); event.preventDefault();">
+                                    <li class="item_type">
+                                        <span>Notice</span>
+                                    </li>
+                                </ul>
+
+                                <div class="post_title_inner">
+                                    <span class="text">[Director Kang’s Briefing] Special Coupon Notice</span>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="post_item ">
+                        <div class="post_title">
+                            <a href="/en/news/update/7280"
+                                class="link" data-bp-idx="7280" data-landing-type="LNDNG_MAIN_CONTENT">
+                                <ul class="list_type" onclick="event.stopPropagation(); event.preventDefault();">
+                                    <li class="item_type">
+                                        <span>Updates</span>
+                                    </li>
+                                </ul>
+
+                                <div class="post_title_inner">
+                                    <span class="text">12/2 New Product Announcement</span>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+
+        
+
+        <div class="box box_slider box_youtube">
+            <div class="box_head">
+                <div class="box_title">
+
+                    <a href="https://www.youtube.com/@ARCHITECT_GLOBAL" target="_blank" class="title">
+                        <span>Official YouTube</span>
+                        <i class="ico ico_outlink_bold"></i>
+                    </a>
+
+                </div>
+                <div class="box_head_group_btn only_pc">
+                    <button type="button" class="btn btn_ghost btn_swiper_prev"></button>
+                    <button type="button" class="btn btn_ghost btn_swiper_next"></button>
+                </div>
+            </div>
+            <div class="box_content">
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide card_gallery_item js_events_media_popup">
+                            <button id="" class="card_gallery_link js_events_media_popup"
+                                data-popup-target="#popup_detail_media" data-youtube-id="HNoYvXjFtLA">
+                                <div class="card_gallery_thumbnail">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/1404500c2a5a423abfef73ba9655e567.png"
+                                        class="card_gallery_img only_pc" alt="">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/29c2c56b1dc1424d8016285adbf4c217.png"
+                                        class="card_gallery_img only_mo" alt="">
+                                    <i class="ico ico_play"></i>
+                                </div>
+                                <div class="card_gallery_info">
+                                    <strong class="card_gallery_name">Hyper Boost Server Pre-Creation</strong>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide card_gallery_item js_events_media_popup">
+                            <button id="" class="card_gallery_link js_events_media_popup"
+                                data-popup-target="#popup_detail_media" data-youtube-id="g-lXt1LNsmM">
+                                <div class="card_gallery_thumbnail">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/4fa7464cb6334f95a628909e8b861697.png"
+                                        class="card_gallery_img only_pc" alt="">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/f154c0a8a49741c48b60bacf4cad2b4c.png"
+                                        class="card_gallery_img only_mo" alt="">
+                                    <i class="ico ico_play"></i>
+                                </div>
+                                <div class="card_gallery_info">
+                                    <strong class="card_gallery_name">Enter a New World</strong>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide card_gallery_item js_events_media_popup">
+                            <button id="" class="card_gallery_link js_events_media_popup"
+                                data-popup-target="#popup_detail_media" data-youtube-id="Rp_l3izLZnM">
+                                <div class="card_gallery_thumbnail">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/00aed36ea50842bd9f3420b0ad48d91d.jpg"
+                                        class="card_gallery_img only_pc" alt="">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/019beb54fa87463694e3059043fe06cf.jpg"
+                                        class="card_gallery_img only_mo" alt="">
+                                    <i class="ico ico_play"></i>
+                                </div>
+                                <div class="card_gallery_info">
+                                    <strong class="card_gallery_name">An Adventure With You..</strong>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide card_gallery_item js_events_media_popup">
+                            <button id="" class="card_gallery_link js_events_media_popup"
+                                data-popup-target="#popup_detail_media" data-youtube-id="sqB5xwrcPO0">
+                                <div class="card_gallery_thumbnail">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/9697bd1b3f4c4787b0f4e541522f13a1.jpg"
+                                        class="card_gallery_img only_pc" alt="">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/26dcb7d0c74d4f4892bac06fe05a3786.jpg"
+                                        class="card_gallery_img only_mo" alt="">
+                                    <i class="ico ico_play"></i>
+                                </div>
+                                <div class="card_gallery_info">
+                                    <strong class="card_gallery_name">Story Trailer</strong>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide card_gallery_item js_events_media_popup">
+                            <button id="" class="card_gallery_link js_events_media_popup"
+                                data-popup-target="#popup_detail_media" data-youtube-id="V5eqS3Iuni8">
+                                <div class="card_gallery_thumbnail">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/ff792024a9894fba844f38e481caf726.png"
+                                        class="card_gallery_img only_pc" alt="">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/3a4be8c6e1744581a537a087e8aa7499.png"
+                                        class="card_gallery_img only_mo" alt="">
+                                    <i class="ico ico_play"></i>
+                                </div>
+                                <div class="card_gallery_info">
+                                    <strong class="card_gallery_name">ZERO STRESS. MAX GROWTH.</strong>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide card_gallery_item js_events_media_popup">
+                            <button id="" class="card_gallery_link js_events_media_popup"
+                                data-popup-target="#popup_detail_media" data-youtube-id="9mPu9Uy7FYk">
+                                <div class="card_gallery_thumbnail">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/b7e988bf11fe4d4e90a1dd347942efb3.jpg"
+                                        class="card_gallery_img only_pc" alt="">
+                                    <img src="https://d1blk5vyk1w9fz.cloudfront.net/banner/bfe4eb070d4749638741c8545f961550.jpg"
+                                        class="card_gallery_img only_mo" alt="">
+                                    <i class="ico ico_play"></i>
+                                </div>
+                                <div class="card_gallery_info">
+                                    <strong class="card_gallery_name"> Pre-Registration Rewards</strong>
+                                </div>
+                            </button>
+                        </div>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="box box_slider box_guide_home">
+            
+            <div class="box_content">
+                <div class="swiper swiper_guide_home">
+                    <div class="swiper-wrapper">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="group_btn_download">
+            <button id="main_client_download_btn" class="download_option_link only_pc type_dark btn_start_game">
+                <span id="os-icon-windows" class="os-icon windows hidden"></span>
+                <span id="os-icon-mac" class="os-icon mac hidden"></span>
+                Download PC Client
+            </button>
+            <a href="/en/download" class="app_store only_pc">
+                <img src="/assets/img/background/download_appstore_en-faa776a9d234d6a733fcb99e53aa9ec3.png" alt="">
+            </a>
+            <a href="https://abr.ge/gw0h86" target="_blank" class="app_store only_mo">
+                <img src="/assets/img/background/download_appstore_en-faa776a9d234d6a733fcb99e53aa9ec3.png" alt="">
+            </a>
+            <a href="https://abr.ge/bmq2ut" target="_blank" class="ch_store">
+                <img src="/assets/img/background/download_chplay_en-15b6b4a48f1dc67c5bbb9b8d246b2182.png" alt="">
+            </a>
+        </div>
+
+    </div>
+
+    <!-- [D] Popup detail -->
+    <div class="popup popup_detail_media" id="popup_detail_media" data-iframe="true" aria-hidden="true" role="dialog">
+        <button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+            <i class="ico ico_close_black"></i>
+        </button>
+
+        <div class="popup_inner_detail">
+            <div class="box_youtube">
+                <iframe class="detail_media" src="" title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+    <!-- // [D] End popup detail -->
+
+    <!-- [D] Emergency Notice Layer Popup -->
+    
+    
+
+    <!-- // [D] Emergency Notice Layer Popup -->
+
+    <!-- [D] Main Layer Popup -->
+    
+    <div id="bannerLayerPopup" class="popup popup_layer_banner"
+        aria-hidden="true" role="dialog" data-lang="en" data-hide-days="1" data-order-type="0">
+        <div class="popup_inner">
+            <div class="layer_popup_media">
+                <div class="swiper layer_popup_swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide layer_popup_slide" data-bdm-idx="6089">
+                            <a class="layer_popup_link"
+                                href="https://architectgb.drimage.com/en/news/update/7254"
+                                target="_self">
+                                <!-- 이미지 비율이 영역과 맞지 않아 남는 여백을 같은 이미지의 블러 배경으로 채움 (PC / Mobile) -->
+                                <img class="layer_popup_img_bg layer_popup_img_bg_pc"
+                                    src="https://d1blk5vyk1w9fz.cloudfront.net/banner/093b63f3cea24760a8efd999cde2e67d.png" alt="" aria-hidden="true"
+                                    draggable="false" oncontextmenu="return false;" />
+                                <img class="layer_popup_img_bg layer_popup_img_bg_mo"
+                                    src="https://d1blk5vyk1w9fz.cloudfront.net/banner/ce956f8bae144985a9e7b97ea0310fd8.png" alt="" aria-hidden="true"
+                                    draggable="false" oncontextmenu="return false;" />
+                                <img class="layer_popup_img only_pc"
+                                    src="https://d1blk5vyk1w9fz.cloudfront.net/banner/093b63f3cea24760a8efd999cde2e67d.png" alt=""
+                                    draggable="false" oncontextmenu="return false;" />
+                                <img class="layer_popup_img only_mo"
+                                    src="https://d1blk5vyk1w9fz.cloudfront.net/banner/ce956f8bae144985a9e7b97ea0310fd8.png" alt=""
+                                    draggable="false" oncontextmenu="return false;" />
+                            </a>
+                            <div class="layer_popup_cta">
+                                <a class="layer_popup_cta_btn"
+                                    href="https://architectgb.drimage.com/en/news/update/7254"
+                                    target="_self"
+                                    style="background-color:#1A1A1C;color:#F2F2F4;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination layer_popup_pagination" style="pointer-events: none;"></div>
+                    <button type="button" class="layer_popup_nav layer_popup_nav_prev" aria-label="Previous">
+                        <i class="ico ico_chevron_left_white"></i>
+                    </button>
+                    <button type="button" class="layer_popup_nav layer_popup_nav_next" aria-label="Next">
+                        <i class="ico ico_chevron_left_white"></i>
+                    </button>
+                </div>
+                <button type="button" class="btn btn_ghost btn_small btn_icon btn_close_popup layer_popup_close layer_popup_close_media"
+                    aria-label="Close">
+                    <i class="ico ico_close_white"></i>
+                </button>
+            </div>
+            <div class="layer_popup_footer">
+                <label class="checkbox_wrapper layer_popup_hide">
+                    <input type="checkbox" id="layerPopupHideCheck" />
+                    <span class="checkbox_mark"></span>
+                    <span class="checkbox_label">Don&#39;t show again for 24 hours</span>
+                    
+                </label>
+                <button type="button" class="btn btn_ghost btn_small btn_icon btn_close_popup layer_popup_close layer_popup_close_footer"
+                    aria-label="Close">
+                    <i class="ico ico_close_black"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- // [D] Main Layer Popup -->
+</main>
+        <!-- // [D] CONTENTS -->
+
+
+        <!--[D] FOOTER -->
+        <footer id="footer" class="footer">
+        <!-- ver2609101907 -->
+        <div class="footer_inner">
+            <div class="footer_lang">
+                <div id="footerLangSelect" class="footer_lang_select" data-current-lang="en">
+                    <span id="footerLangLabel" class="blind">Language</span>
+                    <button type="button" id="footerLangButton" class="footer_lang_button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="footerLangLabel">
+                        <span class="footer_lang_button_text">English</span>
+                        <span class="footer_lang_button_arrow" aria-hidden="true"></span>
+                    </button>
+                    <ul class="footer_lang_list" role="listbox" aria-labelledby="footerLangLabel">
+                        <li class="footer_lang_item">
+                            <button type="button" class="footer_lang_option" role="option" data-lang="zh-tw" aria-selected="false">繁體中文</button>
+                        </li>
+                        <li class="footer_lang_item">
+                            <button type="button" class="footer_lang_option" role="option" data-lang="zh-cn" aria-selected="false">简体中文</button>
+                        </li>
+                        <li class="footer_lang_item">
+                            <button type="button" class="footer_lang_option  is_selected" role="option" data-lang="en" aria-selected="true">English</button>
+                        </li>
+                        <li class="footer_lang_item">
+                            <button type="button" class="footer_lang_option" role="option" data-lang="th" aria-selected="false">ไทย</button>
+                        </li>
+                        <li class="footer_lang_item">
+                            <button type="button" class="footer_lang_option" role="option" data-lang="id" aria-selected="false">Bahasa Indonesia</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <ul class="footer_nav_list">
+                <li class="footer_nav_item">
+                    <a href="https://account.drimage.com/policies/terms-of-service" target="_blank" class="footer_nav_link">Terms of Service</a>
+                </li>
+                <li class="footer_nav_item">
+                    <a href="https://account.drimage.com/policies/privacy-policy" target="_blank" class="footer_nav_link is_bold">Privacy Policy</a>
+                </li>
+                <li class="footer_nav_item">
+                    <a href="https://account.drimage.com/policies/service/1009/operation-policy" target="_blank" class="footer_nav_link">Operation Policy</a>
+                </li>
+                <li class="footer_nav_item">
+                    <a href="https://account.drimage.com/policies/service/1009/fan-contents-guide" target="_blank" class="footer_nav_link">Fan Content Guidelines</a>
+                </li>
+                <li class="footer_nav_item">
+                    <a href="https://account.drimage.com/policies/service/1009/event-policy" target="_blank" class="footer_nav_link">Event Policy</a>
+                </li>
+                <li class="footer_nav_item">
+                    <a href="https://account.drimage.com/policies/cookie-policy" target="_blank" class="footer_nav_link">Cookie Policy</a>
+                </li>
+                <li class="footer_nav_item">
+                    <a href="#none" class="footer_nav_link js_open_cookie_settings">Cookie Settings</a>
+                </li>
+            </ul>
+
+            <div id="footerAgeGuide" class="footer_age_guide" style="display:none;">
+                <img class="footer_age_guide_image" src="/assets/img/background/age_limit_zh-tw-03a02f783973de35e85fd2687981e8ee.png" alt="輔15級">
+                <ul class="footer_age_guide_text">
+                    <li>本遊戲部份內容涉及性、暴力之情節。</li>
+                    <li>本遊戲為免費使用，遊戲內另提供購買虛擬幣、物品等付費。</li>
+                    <li>請注意遊戲時間避免沉迷。</li>
+                </ul>
+            </div>
+
+            <ul class="footer_info_list">
+                <li class="footer_info_item">DRIMAGE Co., Ltd.</li>
+                <li class="footer_info_item">CEO: Wooyong Chung</li>
+                <li class="footer_info_item">2F, MDM Tower, 42, Teheran-ro 108-gil, Gangnam-gu, Seoul, Republic of Korea</li>
+                <li class="footer_info_item">Business Registration No.: 843-86-02224</li>
+                <li class="footer_info_item">Mail-order Business Registration No.: 2022-Seoul Gangnam-01792</li>
+                <li class="footer_info_item">Main Phone: 02-568-1277</li>
+                <li class="footer_info_item">E-mail: architect_support@drimage.com</li>
+            </ul>
+            <p class="copyright">©2025. Aqua Tree, Inc. Published by DRIMAGE.</p>
+
+            <div class="footer_logo">
+                <span class="footer_logo_item">
+                <a href="https://drimage.com/intro/" target="_blank">
+                    <span class="blind">DRIMAGE</span>
+                    <i class="ico ico_logo_drimage"></i>
+                </a>
+                </span>
+                <span class="footer_logo_item">
+                    <a href="https://www.aquatree.kr/" target="_blank">
+                      <span class="blind">Aqua tree</span>
+                      <i class="ico ico_logo_aquatree"></i>
+                    </a>
+                </span>
+            </div>
+
+
+
+            <script src="/assets/js/footer-947ba46c98a3d8c9c91f5c44e39fe1fb.js"></script>
+
+        </div>
+    </footer>
+        <!--// [D] FOOTER -->
+
+
+        <!--[D] TOP -->
+        <div class="group_btn_fixed">
+            
+    <button type="button" class="btn_top btn_shadow_300 js_btn_top">
+        <i class="ico ico_chevronup"></i>
+    </button>
+
+            
+        </div>
+        <!--// [D] TOP -->
+
+        <!-- [D] 로그인 레이어 팝업 -->
+        
+
+		<!-- POPUP CONFIRM -->
+		<div id="required_login" class="popup popup_confirm" aria-hidden="false" role="dialog">
+			<div class="popup_inner">
+				<div class="popup_content">
+					<p class="popup_description">This service requires login.<br>Would you like to go to the login screen?</p>
+				</div>
+				<div class="popup_footer">
+					<button type="button" class="btn btn_outline">
+						<span class="btn_text">Cancel</span>
+					</button>
+					<button type="button" class="btn btn_no_login" data-url="/login">
+						<span class="btn_text">Log In</span>
+					</button>
+				</div>
+				<button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+					<i class="ico ico_close_popup"></i>
+				</button>
+			</div>
+		</div>
+		<!--// POPUP CONFIRM -->
+
+	
+        <!-- // [D] 로그인 레이어 팝업 -->
+
+        <!-- [D] Notice 레이어 팝업 -->
+        
+		<div id="commonNotice" class="popup popup_alert" aria-hidden="false" role="dialog">
+			<div class="popup_inner">
+				<div class="popup_content">
+					<p class="popup_description"></p>
+				</div>
+				<div class="popup_footer">
+					<button type="button" class="btn btn_notice">
+						<span class="btn_text">OK</span>
+					</button>
+				</div>
+				<button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+					<i class="ico ico_close_popup"></i>
+				</button>
+			</div>
+		</div>
+	
+        <!-- // [D] Notice 레이어 팝업 -->
+
+        <!-- [D] Confirm 레이어 팝업 -->
+        
+		<div id="commonConfirm" class="popup popup_confirm" aria-hidden="false" role="dialog" data-cancel-text="Cancel">
+			<div class="popup_inner">
+				<div class="popup_content">
+					<p class="popup_description"></p>
+				</div>
+				<div class="popup_footer">
+					<button type="button" class="btn btn_outline">
+						<span class="btn_text">Cancel</span>
+					</button>
+					<button type="button" class="btn btn_confirm">
+						<span class="btn_text btn_confirm_text"></span>
+					</button>
+				</div>
+				<button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+					<i class="ico ico_close_popup"></i>
+				</button>
+			</div>
+		</div>
+	
+        <!-- // [D] Confirm 레이어 팝업 -->
+
+        <!-- [D] UserPostBlocked 레이어 팝업 -->
+        
+		<div id="userPostBlocked" class="popup popup_alert popup_alert_large" role="dialog">
+			<div class="popup_inner">
+				<div class="popup_content">
+					<p class="popup_alert_desc">You cannot create posts due to a violation of the operation policy.</p>
+					<ul class="info_list">
+						<li class="info_item">
+							<span class="title">Reason</span>
+							<p class="description"></p>
+						</li>
+					</ul>
+				</div>
+				<div class="popup_footer">
+					<button type="button" class="btn popup_alert_large">
+						<span class="btn_text">OK</span>
+					</button>
+				</div>
+				<button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+					<i class="ico ico_close_popup"></i>
+				</button>
+			</div>
+		</div>
+	
+        <!-- // [D] UserPostBlocked 레이어 팝업 -->
+
+        <!-- [D] userCommentsBlocked 레이어 팝업 -->
+        
+		<div id="userCommentsBlocked" class="popup popup_alert popup_alert_large" role="dialog">
+			<div class="popup_inner">
+				<div class="popup_content">
+					<p class="popup_alert_desc">You cannot post comments due to a violation of the operation policy.</p>
+					<ul class="info_list">
+						<li class="info_item">
+							<span class="title">Reason</span>
+							<p class="description"></p>
+						</li>
+					</ul>
+				</div>
+				<div class="popup_footer">
+					<button type="button" class="btn popup_alert_large">
+						<span class="btn_text">OK</span>
+					</button>
+				</div>
+				<button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+					<i class="ico ico_close_popup"></i>
+				</button>
+			</div>
+		</div>
+	
+        <!-- // [D] userCommentsBlocked 레이어 팝업 -->
+
+        <!-- [D] nicknameRequired 레이어 팝업 -->
+        
+		<div id="nicknameRequired" class="popup popup_confirm" role="dialog">
+			<div class="popup_inner">
+				<div class="popup_content">
+					<p class="popup_description">To use this feature, you must set a community nickname first.<br>Would you like to set your community nickname?</p>
+				</div>
+				<div class="popup_footer">
+					<button type="button" class="btn btn_outline">
+						<span class="btn_text">Cancel</span>
+					</button>
+
+					<button type="button" class="btn btn_no_nickname"  data-url="/en/mypage/user">
+						<span class="btn_text">Set</span>
+					</button>
+				</div>
+
+				<button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+					<i class="ico ico_close_popup"></i>
+				</button>
+			</div>
+		</div>
+	
+        <!-- // [D] nicknameRequired 레이어 팝업 -->
+
+        <!-- [D] 공통 토스트 -->
+        
+		<div id="commonToast"></div>
+
+		<div id="toast-template">
+			<div class="toast">
+				<i class="ico"></i>
+				<span class="text"></span>
+			</div>
+		</div>
+	
+        <!-- // [D] 공통 토스트 -->
+
+        <!-- [D] 신고하기 레이어 팝업 -->
+        <div id="layer_user_charge"></div>
+        <!-- // [D] 신고하기 레이어 팝업 -->
+
+        <!-- [D] 계정 모달 팝업 -->
+        <div id="layer_info_account"></div>
+        <!-- // [D] 계정 모달 팝업 -->
+
+        <!-- [D] 다운로드 팝업 -->
+        
+
+    <!-- 리모트앱 다운로드 팝업-->
+    <div class="popup popup_download" aria-hidden="true" role="dialog" id="popup_download">
+        <div class="popup_inner">
+            <div class="popup_header">
+                <strong class="popup_title">Remote play anytime, <br class="only_mo">anywhere with <br class="only_mo">the <br class="only_pc">DRIMAGE SYNC App!</strong>
+                <p class="popup_description">Link with the DRIMAGE Launcher <br class="only_mo">installed on your PC <br>and enjoy high-end games <br class="only_mo">smoothly from anywhere.</p>
+                <a href="https://architectgb.drimage.com/en/info/guide?bpIdx=6292" class="popup_link">View Usage Guide</a>
+            </div>
+            <div class="popup_content">
+                <ul class="download_option_list">
+                    <li class="download_option_item version_ios">
+                        <div class="download_option_image only_pc">
+                            <img src="/assets/img/background/qrcode_download_appstore_sync-3626dcbedd90e46e71f635b8e482f21c.png" alt="">
+                        </div>
+                        <div class="box_btn">
+                            <a class="download_option_link download_store_pill only_pc">App Store</a>
+                            <a href="https://abr.ge/vsbx5m" target="_blank" class="download_option_link only_mo">
+                                <img src="/assets/img/background/download_appstore_en-faa776a9d234d6a733fcb99e53aa9ec3.png" alt="">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="download_option_item version_android">
+                        <div class="download_option_image only_pc">
+                            <img src="/assets/img/background/qrcode_download_chplay_sync-506c8b3e15d7eeff6f5f20fdca5868f3.png" alt="">
+                        </div>
+                        <div class="box_btn">
+                            <a class="download_option_link download_store_pill only_pc">Google Play</a>
+                            <a href="https://abr.ge/cdll6u" target="_blank" class="download_option_link only_mo">
+                                <img src="/assets/img/background/download_chplay_en-15b6b4a48f1dc67c5bbb9b8d246b2182.png" alt="">
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+
+            <button
+                    type="button"
+                    class="btn btn_ghost btn_small btn_close_popup btn_icon">
+                <i class="ico ico_close_popup"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mac 다운로드 팝업-->
+    <div class="popup popup_alert" id="popup_mac_support" aria-hidden="true" role="dialog">
+        <div class="popup_inner">
+            <!-- <div class="popup_header">
+              <strong class="popup_title"></strong>
+            </div> -->
+            <div class="popup_content">
+                <p class="popup_description">The Architect PC client is currently not supported on Mac.<br>Mac support will be added in a future update.</p>
+            </div>
+            <div class="popup_footer">
+                <button type="button" class="btn ">
+                    <span class="btn_text">OK</span>
+                </button>
+            </div>
+            <button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+                <i class="ico ico_close_popup"></i>
+            </button>
+        </div>
+    </div>
+
+    
+    
+
+    <!-- 모바일 다운로드 팝업-->
+    <div class="popup popup_alert popup_alert_large" id="popup_alert_tablet" aria-hidden="true" role="dialog">
+        <div class="popup_inner">
+            <!-- <div class="popup_header">
+              <strong class="popup_title"></strong>
+            </div> -->
+            <div class="popup_content">
+                <p class="popup_description">This is not available in your current environment.<br>Please try again on a desktop (PC).</p>
+            </div>
+            <div class="popup_footer">
+                <button type="button" class="btn popup_alert_large">
+                    <span class="btn_text">OK</span>
+                </button>
+            </div>
+            <button type="button" class="btn btn_ghost btn_small btn_close_popup btn_icon">
+                <i class="ico ico_close_popup"></i>
+            </button>
+        </div>
+    </div>
+
+
+        <!-- // [D] 계정 모달 팝업 -->
+
+        <!-- [D] 쿠키 동의 레이어 팝업 -->
+        
+    <!--  간단 동의 팝업  -->
+    <div class="popup popup_cookies is_compact" id="cookiesPopup" aria-hidden="true" role="dialog">
+        <div class="popup_inner">
+            <div class="popup_header">
+                <strong class="popup_title"><i class="ico ico_cookies"></i>Our website uses cookies</strong>
+            </div>
+            <div class="popup_content">
+                <p class="popup_description">Please agree to the collection of cookies for a convenient <em>[Architect: Land of Exiles]</em> experience.</p>
+                <a target="_blank" href="https://account.drimage.com/policies/cookie-policy" class="btn_link">More</a>
+            </div>
+            <div class="popup_footer">
+                <button type="button" class="btn btn_outline" data-popup-target="#cookiesExpandedPopup" id="selectiveConsentBtn">
+                    <span class="btn_text">Configure</span>
+                </button>
+                <button type="button" class="btn " id="acceptAllBtn">
+                    <span class="btn_text">Agree All</span>
+                </button>
+                <button type="button" class="btn_link" id="rejectAllBtn">Refuse and Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <!--  상세 동의 팝업  -->
+    <div class="popup popup_cookies" id="cookiesExpandedPopup" aria-hidden="true" role="dialog">
+        <div class="cookies_popup_dim" aria-hidden="true"></div>
+        <div class="popup_inner">
+            <button type="button" class="btn_detail_close"><i class="ico ico_close_cookies"></i>
+            </button>
+            <div class="popup_header">
+                <strong class="popup_title"><i class="ico ico_cookies"></i>Consent to Collection of Cookies</strong>
+                <p class="popup_description">Please agree to the collection of cookies for a convenient <em>Architect: Land of Exiles</em> experience.</p>
+            </div>
+            <div class="popup_content">
+                <div class="cookies_options">
+                    <div class="cookies_item">
+                        <div class="cookies_item_header">
+                            <label class="checkbox_wrapper">
+                                <input type="checkbox" id="selectAll" checked>
+                                <span class="checkbox_mark"></span>
+                                <span class="checkbox_label">Agree All</span>
+                            </label>
+                            <button type="button" class="btn_toggle_info" aria-expanded="false" aria-controls="agreeAll">
+                                <i class="ico ico_chevron_down"></i>
+                            </button>
+                        </div>
+                        <div id="agreeAll" class="cookies_item_content">
+                            <p>DRIMAGE , and its partners, use cookies and similar technologies (collectively “technologies”) to store and access information on your device.<br>Some of these technologies are technically essential to provide you with a secure, well-functioning and reliable website.<br>We would also like to use optional/non-essential technologies to give you the best user experience.<br>The optional technologies make it possible to analyse the audience of our website, to display personalized advertising on third-party sites based on your profile, to track your location, to carry out targeted marketing campaigns and to personalize the content of our website depending on your usage.<br><br>Through these technologies, we will collect information such as the interactions between you and our website, your preferences and your browsing habits.<br>If you are happy for technologies to be used for these purposes, click on "Accept All" to accept all of the technologies.<br><br>You are also able to manage which cookies can be used on your device below.<br>You can change your preferences at any time by clicking on the "Cookie Preferences" icon at the bottom of our website.<br>Your choice will be retained for 12 months.<br><br>Further information is also available in our Cookie Policy and our Privacy Policy.<br><br>Further information is also available in our <a href="https://account.drimage.com/policies/cookie-policy" target="_blank">Cookie Policy</a> and our <a href="https://account.drimage.com/policies/privacy-policy" target="_blank">Privacy Policy</a>.</p>
+                            <a target="_blank" href="https://account.drimage.com/policies/cookie-policy" class="link">View Cookies</a>
+                        </div>
+                    </div>
+
+                    <div class="cookies_item cookies_item_inactive">
+                        <div class="cookies_item_header">
+                            <label class="checkbox_wrapper">
+                                <input type="checkbox" class="cookie-item" checked disabled>
+                                <span class="checkbox_mark"></span>
+                                <span class="checkbox_label">Essential Cookies</span>
+                            </label>
+                            <button type="button" class="btn_toggle_info" aria-expanded="false" aria-controls="essentialCookies">
+                                <i class="ico ico_chevron_down"></i>
+                            </button>
+                        </div>
+                        <div id="essentialCookies" class="cookies_item_content">
+                            <p>These cookies are strictly necessary for the provision of the service that you have expressly requested or have the sole purpose of enabling or facilitating communication by electronic means. For example, they allow us to remember the items you have placed in your shopping basket. These cookies are automatically activated and cannot be deactivated because they are essential to enable you to browse our site.</p>
+                            <a target="_blank" href="https://account.drimage.com/policies/cookie-policy" class="link">View Cookies</a>
+                        </div>
+                    </div>
+
+                    <div class="cookies_item">
+                        <div class="cookies_item_header">
+                            <label class="checkbox_wrapper">
+                                <input type="checkbox" class="cookie-item" id="analysisCookies" checked>
+                                <span class="checkbox_mark"></span>
+                                <span class="checkbox_label">Analytical/Performance Cookies</span>
+                            </label>
+                            <button type="button" class="btn_toggle_info" aria-expanded="false" aria-controls="analyticalCookies">
+                                <i class="ico ico_chevron_down"></i>
+                            </button>
+                        </div>
+                        <div id="analyticalCookies" class="cookies_item_content">
+                            <p>These cookies allow us to understand how you access the site and your browsing habits (e.g. pages viewed, time spent on a page, content clicked). They allow us to analyze the performance and design of our site and to detect possible errors. Owing to these performance indicators, we are constantly improving our site and our products, content and offers.</p>
+                            <a target="_blank" href="https://account.drimage.com/policies/cookie-policy" class="link">View Cookies</a>
+                        </div>
+                    </div>
+
+                    <div class="cookies_item cookies_item_inactive">
+                        <div class="cookies_item_header">
+                            <label class="checkbox_wrapper">
+                                <input type="checkbox" class="cookie-item" id="functionalCookies" disabled>
+                                <span class="checkbox_mark"></span>
+                                <span class="checkbox_label">Functionality and Profile Cookies (Not Used)</span>
+                            </label>
+                        </div>
+                        <div id="functionalityCookies" class="cookies_item_content">
+                            <p>These cookies allow us to offer you customized content according to your profile, your interests and your usage. For example, AB test cookies allow us to test different versions of a page/service in order to statistically identify visitor preferences. By accepting these cookies, you help us to improve the layout and features of our site.</p>
+                            <a target="_blank" href="https://account.drimage.com/policies/cookie-policy" class="link">View Cookies</a>
+                        </div>
+                    </div>
+
+                    <div class="cookies_item cookies_item_inactive">
+                        <div class="cookies_item_header">
+                            <label class="checkbox_wrapper">
+                                <input type="checkbox" class="cookie-item" id="adCookies" disabled>
+                                <span class="checkbox_mark"></span>
+                                <span class="checkbox_label">Advertising / Targeting Cookies (Not Used)</span>
+                            </label>
+                        </div>
+                        <div id="advertisingCookies" class="cookies_item_content">
+                            <p>These cookies collect information about your browsing habits. They remember that you have visited our site and share this information with partners, such as advertisers, for the purpose of targeted advertising. The use of these cookies include displaying advertisements, impression capping, fraud prevention, billing, and measurement.</p>
+                            <a target="_blank" href="https://account.drimage.com/policies/cookie-policy" class="link">View Cookies</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="popup_footer">
+                <button type="button" class="btn btn_outline" id="rejectAllDetailBtn">
+                    <span class="btn_text">Disagree All</span>
+                </button>
+                <button type="button" class="btn " id="saveBtn">
+                    <span class="btn_text">Save</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 팝업 표시 함수
+        function showPopup(popupId) {
+            $(popupId).addClass('is_show').css('display', '');
+
+            if (popupId === '#cookiesExpandedPopup') {
+                document.body.classList.add('scroll_lock');
+            }
+        }
+
+        // 팝업 숨김 함수
+        function hidePopup(popupId) {
+            $(popupId).removeClass('is_show');
+
+            if (popupId === '#cookiesExpandedPopup') {
+                document.body.classList.remove('scroll_lock');
+            }
+        }
+
+        $(document).ready(function() {
+            if (CookieConsent.hasConsent()) {
+                hidePopup('#cookiesPopup');
+            } else {
+                showPopup('#cookiesPopup');
+            }
+
+            // 전체 동의 체크박스 (필수 쿠키 제외)
+            $('#selectAll').on('change', function() {
+                const isChecked = $(this).is(':checked');
+                $('.cookie-item:not(:disabled)').prop('checked', isChecked);
+            });
+
+            // 개별 체크박스 (필수 쿠키 제외)
+            $('.cookie-item:not(:disabled)').on('change', function() {
+                const totalItems = $('.cookie-item:not(:disabled)').length;
+                const checkedItems = $('.cookie-item:not(:disabled):checked').length;
+                $('#selectAll').prop('checked', totalItems === checkedItems);
+            });
+
+            $('.btn_detail_close').on('click', function() {
+                hidePopup('#cookiesExpandedPopup');
+            });
+
+            $('#cookiesExpandedPopup .cookies_popup_dim').on('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+            });
+
+            $('#selectiveConsentBtn').on('click', function() {
+                document.body.classList.add('scroll_lock');
+                $('#selectAll').prop('checked', false);
+                $('.cookie-item:not(:disabled)').prop('checked', false);
+            });
+
+            $('#acceptAllBtn').on('click', function(e) {
+                e.stopPropagation();
+                CookieConsent.handleAcceptAll();
+                hidePopup('#cookiesPopup');
+            });
+
+            $('#saveBtn').on('click', function(e) {
+                e.stopPropagation();
+                CookieConsent.handleSaveFromUI();
+                hidePopup('#cookiesPopup');
+                hidePopup('#cookiesExpandedPopup');
+            });
+
+            $('#rejectAllBtn').on('click', function(e) {
+                e.stopPropagation();
+                CookieConsent.handleAfter();
+                hidePopup('#cookiesPopup');
+            });
+
+            $('#rejectAllDetailBtn').on('click', function(e) {
+                e.stopPropagation();
+                $('#selectAll').prop('checked', false);
+                $('.cookie-item:not(:disabled)').prop('checked', false);
+                CookieConsent.handleRejectAll();
+                hidePopup('#cookiesPopup');
+            });
+        });
+    </script>
+
+
+        <!-- // [D] 쿠키 동의 레이어 팝업 -->
+
+    </div>
+
+    <script>
+    // Custom scroll swiper thumbnail
+    var swiperKeyVisualName = new Swiper(".key_visual_name .swiper", {
+        slideToClickedSlide: true,
+        slidesPerView: 'auto',
+        on: {
+            init: function () {
+                const swiperEl = this.el;
+                const wrapperEl = swiperEl.querySelector('.swiper-wrapper');
+
+                const containerWidth = swiperEl.clientWidth;
+                const contentWidth = wrapperEl.scrollWidth;
+
+                if (contentWidth <= containerWidth) {
+                    swiperEl.classList.add('no_swiper');
+                }
+            }
+        }
+    });
+
+    document.addEventListener('resize', function () {
+        swiperKeyVisualName.update();
+    });
+
+    const slideCount = document.querySelectorAll('.key_visual .swiper-slide').length;
+
+    // 배너가 1개뿐이면 썸네일 이름 영역 숨기고 메인 스와이퍼 하단 여백 제거
+    if (slideCount <= 1) {
+        const keyVisualNameEl = document.querySelector('.key_visual_name');
+        if (keyVisualNameEl) {
+            keyVisualNameEl.style.display = 'none';
+        }
+        const keyVisualSwiperEl = document.querySelector('.key_visual .swiper');
+        if (keyVisualSwiperEl) {
+            keyVisualSwiperEl.style.paddingBottom = '0';
+        }
+        document.querySelectorAll('.key_visual_item').forEach(function (el) {
+            el.style.paddingBottom = '0';
+        });
+    }
+
+    var swiperKeyVisual = new Swiper(".key_visual .swiper", {
+        loop: slideCount > 3 ? true : false,
+        slidesPerView: 'auto',
+        centeredSlides: true,
+        pagination: {
+            el: ".swiper-pagination",
+            type: 'custom',
+            renderCustom: function (swiper, current, total) {
+                return `<div class="swiper-pagination-inner"><span class="swiper-pagination-current">${current}</span>` + `<span class="swiper-pagination-total">${total}</span></div>`;
+            }
+        },
+        autoplay: {
+            delay: 5000,
+            disableOnInteraction: false,
+        },
+        thumbs: {
+            swiper: swiperKeyVisualName,
+        },
+        navigation: {
+            nextEl: ".key_visual_name .btn_swiper_next",
+            prevEl: ".key_visual_name .btn_swiper_prev",
+        },
+        on: {
+            slideChangeTransitionEnd: function () {
+                const realIndex = this.realIndex;
+                swiperKeyVisualName.slideTo(realIndex);
+            }
+        }
+    });
+
+    // swiper CM의 TMI
+    var swiperHomeNews = new Swiper(".box_news_home .swiper", {
+        spaceBetween: 12,
+        slidesPerView: 'auto',
+        navigation: {
+            nextEl: ".box_news_home .btn_swiper_next",
+            prevEl: ".box_news_home .btn_swiper_prev",
+        },
+        breakpoints: {
+            1025: {
+                slidesPerGroup: 4,
+                spaceBetween: 24
+            }
+        }
+    });
+
+    // swiper box youtube
+    var swiperHomeYoutube = new Swiper(".box_youtube .swiper", {
+        spaceBetween: 12,
+        slidesPerView: 'auto',
+        navigation: {
+            nextEl: ".box_youtube .btn_swiper_next",
+            prevEl: ".box_youtube .btn_swiper_prev",
+        },
+        breakpoints: {
+            1025: {
+                slidesPerGroup: 4,
+                spaceBetween: 24
+            }
+        }
+    });
+
+    // swiper guide
+    var swiperHomeGuide = new Swiper(".box_guide_home .swiper", {
+        spaceBetween: 12,
+        slidesPerView: 'auto',
+        navigation: {
+            nextEl: ".box_guide_home .btn_swiper_next",
+            prevEl: ".box_guide_home .btn_swiper_prev",
+        },
+        breakpoints: {
+            1025: {
+                slidesPerGroup: 4,
+                spaceBetween: 24
+            }
+        }
+    });
+
+    // OS 아이콘 표시 (공통 함수 호출)
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof showOsIcons === 'function') {
+            showOsIcons();
+        }
+        // 긴급 공지가 있으면 먼저 노출하고, 닫힌 뒤 메인 레이어 팝업을 노출
+        if (!initBannerNoticePopup(initBannerLayerPopup)) {
+            initBannerLayerPopup();
+        }
+    });
+
+    /**
+     * 긴급 공지 레이어 (BNNER_NOTICE)
+     * - 이미지/슬라이드 없이 제목, 내용, CTA 만 노출 (항상 1건)
+     * - 딤드 배경 클릭으로는 닫지 않음 (X / ESC / 보지 않기 만 닫기)
+     * - N일 동안 보지 않기: 메인 레이어 팝업과 같은 만료 계산, 단 공지 건(bdmIdx)별 키라 새 공지가 등록되면 다시 노출
+     *
+     * @param onClosed 레이어가 닫힌 뒤 1회 호출할 콜백
+     * @return 레이어를 노출했으면 true, 노출할 공지가 없거나 숨김 중이면 false
+     */
+    function initBannerNoticePopup(onClosed) {
+        const popup = document.getElementById('bannerNoticePopup');
+        if (!popup) {
+            return false;
+        }
+
+        const lang = popup.dataset.lang || '';
+        const bdmIdx = popup.dataset.bdmIdx || '';
+        const hideDays = parseInt(popup.dataset.hideDays || '1', 10) || 1;
+        const storageKey = 'notice_popup_hide_' + lang + '_' + bdmIdx;
+
+        // hideDays 동안 숨김 처리된 경우 미노출
+        try {
+            const hideUntil = parseInt(localStorage.getItem(storageKey) || '0', 10);
+            if (hideUntil && Date.now() < hideUntil) {
+                popup.remove();
+                return false;
+            }
+            if (hideUntil && Date.now() >= hideUntil) {
+                localStorage.removeItem(storageKey);
+            }
+        } catch (e) {
+            // localStorage 접근 불가 시 레이어는 그대로 노출
+        }
+
+        // 숨김 만료 시각 계산 (메인 레이어 팝업과 동일)
+        // - 1일: 체크한 시점부터 24시간
+        // - 3일/7일: 유저 로컬 시간 기준 N일 뒤 자정까지
+        function calcNoticeHideUntil(days) {
+            if (days <= 1) {
+                return Date.now() + 864e5;
+            }
+            const expire = new Date();
+            expire.setDate(expire.getDate() + days);
+            expire.setHours(0, 0, 0, 0);
+            return expire.getTime();
+        }
+
+        function closeNoticePopup() {
+            if (typeof closePopup === 'function') {
+                closePopup(popup);
+            } else {
+                popup.classList.remove('is_show');
+                popup.setAttribute('aria-hidden', 'true');
+                document.body.classList.remove('scroll_lock');
+            }
+        }
+
+        const hideCheck = document.getElementById('noticePopupHideCheck');
+        if (hideCheck) {
+            hideCheck.addEventListener('change', function () {
+                if (!this.checked) {
+                    return;
+                }
+                try {
+                    localStorage.setItem(storageKey, String(calcNoticeHideUntil(hideDays)));
+                } catch (e) {
+                    // ignore
+                }
+                closeNoticePopup();
+            });
+        }
+
+        let closedHandled = false;
+        function handleClosed() {
+            if (closedHandled) {
+                return;
+            }
+            closedHandled = true;
+            if (typeof onClosed === 'function') {
+                onClosed();
+            }
+        }
+
+        // 딤드 배경 클릭으로는 닫지 않음
+        popup.addEventListener('click', function (e) {
+            if (e.target === popup) {
+                e.stopImmediatePropagation();
+            }
+        }, true);
+
+        // 공통 팝업 스크립트(X 버튼 / ESC)로 닫히는 시점을 is_show 클래스 변화로 감지
+        const observer = new MutationObserver(function () {
+            if (!popup.classList.contains('is_show')) {
+                observer.disconnect();
+                handleClosed();
+            }
+        });
+
+        if (typeof ArchitectPopup !== 'undefined' && ArchitectPopup.open) {
+            ArchitectPopup.open('#bannerNoticePopup');
+        } else {
+            popup.classList.add('is_show');
+            popup.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('scroll_lock');
+        }
+        observer.observe(popup, { attributes: true, attributeFilter: ['class'] });
+
+        return true;
+    }
+
+    function initBannerLayerPopup() {
+        const popup = document.getElementById('bannerLayerPopup');
+        if (!popup) {
+            return;
+        }
+
+        const lang = popup.dataset.lang || '';
+        const hideDays = parseInt(popup.dataset.hideDays || '1', 10) || 1;
+        const orderType = parseInt(popup.dataset.orderType || '0', 10) || 0;
+        const storageKey = 'layer_popup_hide_' + lang;
+        const wrapper = popup.querySelector('.swiper-wrapper');
+        const slides = wrapper ? Array.from(wrapper.querySelectorAll('.swiper-slide')) : [];
+
+        if (!slides.length) {
+            return;
+        }
+
+        // hideDays 동안 숨김 처리된 경우 미노출
+        try {
+            const hideUntil = parseInt(localStorage.getItem(storageKey) || '0', 10);
+            if (hideUntil && Date.now() < hideUntil) {
+                popup.remove();
+                return;
+            }
+            if (hideUntil && Date.now() >= hideUntil) {
+                localStorage.removeItem(storageKey);
+            }
+        } catch (e) {
+            // localStorage 접근 불가 시 팝업은 그대로 노출
+        }
+
+        // orderType 1: 상위 N개 슬라이드를 클라이언트에서 셔플
+        if (orderType === 1 && slides.length > 1) {
+            const shuffled = slides.slice();
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = shuffled[i];
+                shuffled[i] = shuffled[j];
+                shuffled[j] = tmp;
+            }
+            shuffled.forEach(function (slide) {
+                wrapper.appendChild(slide);
+            });
+        }
+
+        const slideCount = popup.querySelectorAll('.layer_popup_swiper .swiper-slide').length;
+        if (slideCount <= 1) {
+            popup.classList.add('single_slide');
+        }
+
+        const layerPopupSwiper = new Swiper('.layer_popup_swiper', {
+            loop: slideCount > 1,
+            slidesPerView: 1,
+            allowTouchMove: true,
+            autoplay: slideCount > 1 ? {
+                delay: 5000,
+                disableOnInteraction: false,
+            } : false,
+            pagination: {
+                el: '.layer_popup_pagination',
+                type: 'custom',
+                renderCustom: function (swiper, current, total) {
+                    return '<div class="swiper-pagination-inner"><span class="swiper-pagination-current">' + current + '</span>'
+                        + '<span class="swiper-pagination-total">' + total + '</span></div>';
+                }
+            },
+            navigation: {
+                nextEl: '.layer_popup_nav_next',
+                prevEl: '.layer_popup_nav_prev',
+            },
+            on: {
+                init: function () {
+                    syncLayerPopupSize(this);
+                },
+                slideChangeTransitionEnd: function () {
+                    syncLayerPopupSize(this);
+                },
+                resize: function () {
+                    syncLayerPopupSize(this);
+                },
+            },
+        });
+
+        function syncLayerPopupSize(swiper) {
+            const inner = popup.querySelector('.popup_inner');
+            if (!inner) {
+                return;
+            }
+
+            // innerWidth 는 정수로 반올림되어 소수점 뷰포트(767.x)에서 CSS 분기와 어긋나므로 동일한 미디어쿼리로 판정
+            const isMobile = window.matchMedia('(max-width: 767.98px)').matches;
+
+            // Mobile: 폭 100% / 높이 최대 85svh(9:16 까지 좌우 크롭 후 축소) 로 CSS 에서 처리하므로 JS 는 인라인 폭만 정리하고 swiper 갱신
+            if (isMobile) {
+                inner.style.width = '';
+                if (swiper && typeof swiper.update === 'function') {
+                    swiper.update();
+                }
+                fitLayerPopupCtaText(true);
+                return;
+            }
+
+            // PC/태블릿은 버튼 폭이 문구에 맞춰 늘어나므로 모바일에서 줄였던 인라인 글자 크기를 원복 (아래 최소 폭 계산 전에 수행)
+            fitLayerPopupCtaText(false);
+
+            // 이미지는 화면 비율(가로/세로모드)과 무관하게 폭으로만 분기: ≤767 모바일 / ≥768 PC(태블릿 포함)
+            const activeSlide = swiper && swiper.slides
+                ? swiper.slides[swiper.activeIndex]
+                : popup.querySelector('.swiper-slide-active') || popup.querySelector('.swiper-slide');
+            const img = activeSlide
+                ? activeSlide.querySelector('.layer_popup_img.only_pc')
+                : null;
+            const footer = popup.querySelector('.layer_popup_footer');
+            const footerH = footer ? footer.offsetHeight : (isMobile ? 56 : 52);
+
+            if (!img || !img.naturalWidth || !img.naturalHeight) {
+                if (img && !img.dataset.layerPopupSizeBound) {
+                    img.dataset.layerPopupSizeBound = '1';
+                    img.addEventListener('load', function () {
+                        syncLayerPopupSize(swiper);
+                    }, { once: true });
+                }
+                return;
+            }
+
+            // PC(≥1024): 폭 = 화면의 80% (최대 1400px) / Tablet(768~1023): 폭 = 화면의 90% (최대 900px) / 높이 최대 85vh
+            // Mobile(≤767): 폭 100% / 높이 최대 85svh (9:16 까지 좌우 크롭 후 축소)
+            // CSS 분기(min-width: 1024px)와 어긋나지 않도록 동일한 미디어쿼리로 판정
+            const isPc = window.matchMedia('(min-width: 1024px)').matches;
+            const maxW = isMobile
+                ? window.innerWidth
+                : (isPc ? Math.min(1400, window.innerWidth * 0.8) : Math.min(900, window.innerWidth * 0.9));
+            const maxH = isMobile
+                ? (window.innerHeight * 0.95) - footerH
+                : (window.innerHeight * 0.85) - footerH;
+
+            // 이미지 비율을 유지한 채 tier 폭(태블릿 90%·최대 900px / PC 80%·최대 1400px) x 높이(85vh - 푸터) 안에 최대로 맞춘다.
+            // 높이가 먼저 차면 폭을 비율만큼 줄여 좌우에 검은 여백이 생기지 않게 한다.
+            const ratio = img.naturalWidth / img.naturalHeight;
+            let width = Math.min(maxW, maxH * ratio);
+
+            // 폭이 줄어도 푸터 문구는 잘리면 안 되므로 푸터 문구 폭 + 10px 를 최소 폭으로 보장한다.
+            // (최소 폭에 걸리는 경우에만 이미지는 CSS object-fit:contain 으로 비율 유지)
+            const minW = Math.min(getLayerPopupMinWidth(), maxW);
+            if (width < minW) {
+                width = minW;
+            }
+
+            inner.style.width = Math.floor(width) + 'px';
+            if (swiper && typeof swiper.update === 'function') {
+                swiper.update();
+            }
+        }
+
+        // 팝업 최소 폭 = max(푸터 콘텐츠 폭, CTA 버튼 폭) + 10px.
+        // - 푸터: 체크박스 라벨 + 닫기 버튼 + 패딩이 한 줄로 들어가는 폭
+        // - CTA: 버튼 텍스트(+버튼 패딩) + CTA 영역 좌우 패딩. 세로가 짧아 폭이 줄어도 CTA 텍스트가 넘치지 않게 한다.
+        //   스와이프 중 옆 슬라이드 CTA 도 잘리지 않도록 전체 슬라이드 중 가장 넓은 CTA 기준
+        function getLayerPopupMinWidth() {
+            const footer = popup.querySelector('.layer_popup_footer');
+            let contentW = 0;
+            if (footer) {
+                const label = footer.querySelector('.layer_popup_hide');
+                const close = footer.querySelector('.layer_popup_close_footer');
+                const style = window.getComputedStyle(footer);
+                const padding = (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
+                const labelW = label ? label.scrollWidth : 0;
+                const closeW = close ? close.offsetWidth : 0;
+                contentW = labelW + closeW + padding;
+            }
+
+            popup.querySelectorAll('.layer_popup_cta').forEach(function (cta) {
+                const btn = cta.querySelector('.layer_popup_cta_btn');
+                if (!btn) {
+                    return;
+                }
+                const style = window.getComputedStyle(cta);
+                const padding = (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
+                // scrollWidth 는 max-width 로 잘린 경우에도 넘친 텍스트까지 포함한 버튼 폭(패딩 포함)을 반환
+                contentW = Math.max(contentW, btn.scrollWidth + padding);
+            });
+
+            return Math.ceil(contentW + 10);
+        }
+
+        // Mobile: CTA 문구가 버튼 폭 안에 들어가면 CSS 글자 크기(16px)를 유지하고,
+        // 버튼 폭을 넘칠 때만 넘치지 않을 때까지 글자 크기를 줄인다. (최소 10px, 그래도 넘치면 CSS ... 처리)
+        function fitLayerPopupCtaText(isMobile) {
+            popup.querySelectorAll('.layer_popup_cta_btn').forEach(function (btn) {
+                btn.style.fontSize = '';
+                // 팝업이 아직 노출 전(display:none)이면 폭을 잴 수 없으므로 노출 후 재계산에 맡긴다
+                if (!isMobile || !btn.clientWidth) {
+                    return;
+                }
+
+                // 기준 폭 = 버튼 폭 - 좌우 패딩. 문구가 패딩 영역을 침범하기 시작하는 시점부터 줄여 좌우 여백을 항상 유지한다.
+                const style = window.getComputedStyle(btn);
+                const padding = (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
+                const availW = btn.clientWidth - padding;
+                const baseSize = parseFloat(style.fontSize) || 16;
+                const minSize = 10;
+                let textW = getLayerPopupCtaTextWidth(btn);
+                if (availW <= 0 || textW <= availW) {
+                    return;
+                }
+
+                // 비율로 한 번에 근사한 뒤, 반올림 오차로 아직 넘치면 0.5px 씩 추가로 줄인다
+                let size = Math.max(minSize, Math.floor(baseSize * availW / textW * 10) / 10);
+                btn.style.fontSize = size + 'px';
+                while (size > minSize && getLayerPopupCtaTextWidth(btn) > availW) {
+                    size = Math.max(minSize, size - 0.5);
+                    btn.style.fontSize = size + 'px';
+                }
+            });
+        }
+
+        // CTA 문구의 실제 렌더링 폭 (버튼에서 잘려 보이지 않는 부분까지 포함, 패딩 제외)
+        function getLayerPopupCtaTextWidth(btn) {
+            const range = document.createRange();
+            range.selectNodeContents(btn);
+            return range.getBoundingClientRect().width;
+        }
+
+        // iOS 는 회전 직후 resize 시점에 innerWidth/innerHeight 가 이전 값으로 남아있을 수 있어
+        // 디바운스 후 한 번, 회전 전환이 끝난 뒤 한 번 더 재계산한다.
+        let layerPopupResizeTimer = null;
+        function scheduleLayerPopupSync() {
+            if (layerPopupResizeTimer) {
+                clearTimeout(layerPopupResizeTimer);
+            }
+            layerPopupResizeTimer = setTimeout(function () {
+                layerPopupResizeTimer = null;
+                syncLayerPopupSize(layerPopupSwiper);
+                setTimeout(function () {
+                    syncLayerPopupSize(layerPopupSwiper);
+                }, 300);
+            }, 100);
+        }
+
+        window.addEventListener('resize', scheduleLayerPopupSync);
+        window.addEventListener('orientationchange', scheduleLayerPopupSync);
+        if (window.screen && window.screen.orientation && window.screen.orientation.addEventListener) {
+            window.screen.orientation.addEventListener('change', scheduleLayerPopupSync);
+        }
+
+        function closeLayerPopup() {
+            if (typeof closePopup === 'function') {
+                closePopup(popup);
+            } else {
+                popup.classList.remove('is_show');
+                popup.setAttribute('aria-hidden', 'true');
+                document.body.classList.remove('scroll_lock');
+            }
+            if (layerPopupSwiper && layerPopupSwiper.autoplay) {
+                layerPopupSwiper.autoplay.stop();
+            }
+        }
+
+        // 숨김 만료 시각 계산
+        // - 1일: 체크한 시점부터 24시간
+        // - 3일/7일: 유저 로컬 시간 기준 N일째 24시(= N일 뒤 자정)까지
+        //   예) 9/3 11:30에 3일 체크 -> 9/6 00:00 (12시간 30분 + 24시간 + 24시간)
+        function calcLayerPopupHideUntil(days) {
+            if (days <= 1) {
+                return Date.now() + 864e5;
+            }
+            const expire = new Date();
+            expire.setDate(expire.getDate() + days);
+            expire.setHours(0, 0, 0, 0);
+            return expire.getTime();
+        }
+
+        function hideLayerPopupForDays() {
+            try {
+                localStorage.setItem(storageKey, String(calcLayerPopupHideUntil(hideDays)));
+            } catch (e) {
+                // ignore
+            }
+            closeLayerPopup();
+        }
+
+        popup.querySelectorAll('.layer_popup_close').forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                closeLayerPopup();
+            });
+        });
+
+        // 딤드 배경 클릭으로는 닫지 않음 (X / 보지 않기만 닫기)
+        popup.addEventListener('click', function (e) {
+            if (e.target === popup) {
+                e.stopImmediatePropagation();
+            }
+        }, true);
+
+        const hideCheck = document.getElementById('layerPopupHideCheck');
+        if (hideCheck) {
+            hideCheck.addEventListener('change', function () {
+                if (this.checked) {
+                    hideLayerPopupForDays();
+                }
+            });
+        }
+
+        if (typeof ArchitectPopup !== 'undefined' && ArchitectPopup.open) {
+            ArchitectPopup.open('#bannerLayerPopup');
+        } else {
+            popup.classList.add('is_show');
+            popup.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('scroll_lock');
+        }
+
+        // 팝업 노출 전에는 CTA 버튼 폭을 잴 수 없고 웹폰트 로딩 후 글자 폭이 달라지므로, 노출 직후와 폰트 로딩 완료 후 다시 계산한다
+        requestAnimationFrame(function () {
+            syncLayerPopupSize(layerPopupSwiper);
+        });
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(function () {
+                syncLayerPopupSize(layerPopupSwiper);
+            });
+        }
+    }
+</script>
+
+    <!-- [D] 게시글 쿠키 관리 스크립트 -->
+    <script>
+    /**
+     * 쿠키 조회 함수
+     * */
+    function getCookie(name) {
+        const value = `; ${document.cookie}`;
+        const parts = value.split(`; ${name}=`);
+        if (parts.length === 2) return parts.pop().split(';').shift();
+        return null;
+    }
+
+
+    function setCookie(name, value, days) {
+        const expires = new Date(Date.now() + days * 864e5).toUTCString();
+        document.cookie = `${name}=${value}; expires=${expires}; path=/;`;
+    }
+
+    function createViewedCookie(bpIdx) {
+        // 로그인 사용자 식별자 해시값으로 셋팅
+        let imidHashed = null;
+
+        // 쿠키 이름 설정
+        const baseCookieName = 'viewed_bpIdx_list';
+        const imidCookieName = imidHashed && imidHashed !== 'anonymousUser' ? `${baseCookieName}_${imidHashed}` : null;
+
+        // 쿠키 목록 구성: imid가 있으면 두 개, 아니면 하나
+        const cookieNames = imidCookieName ? [baseCookieName, imidCookieName] : [baseCookieName];
+
+        // 각 쿠키에 대해 조회/추가/저장
+        cookieNames.forEach(cookieName => {
+            let viewedCookie = getCookie(cookieName);
+            let viewedCookieSet = new Set();
+
+            if (viewedCookie && viewedCookie.trim() !== '') {
+                viewedCookieSet = new Set(
+                    viewedCookie.split('|').filter(id => id.trim() !== '')
+                );
+            }
+
+            viewedCookieSet.add(bpIdx.toString());
+            const cookieValue = Array.from(viewedCookieSet).join('|');
+
+            // 쿠키 설정: 100년
+            setCookie(cookieName, cookieValue, 36500);
+        });
+    }
+
+    // 랜딩 타입 클릭 시
+    $(document).on('click', 'a[data-bp-idx][data-landing-type="LNDNG_LINK_MOVE"]', function (e) {
+        const bpIdx = $(this).data('bp-idx');
+        const landingType = $(this).data('landing-type');
+        const targetUrl = $(this).attr('href');
+
+        if (bpIdx && landingType === "LNDNG_LINK_MOVE") {
+            // 외부링크 이동 막기
+            e.preventDefault();
+
+            // 쿠키 생성
+            createViewedCookie(bpIdx);
+
+            // 쿠키 설정 후 외부 링크 이동
+            window.open(targetUrl, '_blank');
+        }
+    });
+
+    // 레이어 타입 클릭 시
+    $(document).on('click', '.events_item a[data-post-idx]', function (e) {
+        const bpIdx = $(this).data('post-idx');
+
+        if (bpIdx) {
+            // 쿠키 생성
+            createViewedCookie(bpIdx);
+        }
+    });
+</script>
+    <!-- [D] 게시글 쿠키 관리 스크립트 -->
+
+    <!-- [D] 스크립트 -->
+    <script>
+
+        // Lottie 애니메이션 초기화 (여러 개 지원)
+        let gameStartAnimations = [];
+
+        window.addEventListener('DOMContentLoaded', function () {
+            const lottieContainers = document.getElementsByClassName('lottie-animation-effect');
+
+            if (typeof lottie === 'undefined') {
+                return;
+            }
+
+            if (!lottieContainers || lottieContainers.length === 0) {
+                return;
+            }
+
+            const animationPath = '/animations/architect_gamestart_onlyeffect.json';
+
+            fetch(animationPath)
+                .then(function (response) {
+                    if (!response.ok) {
+                        throw new Error('Failed to load lottie animation');
+                    }
+                    return response.json();
+                })
+                .then(function (animationData) {
+                    for (let i = 0; i < lottieContainers.length; i++) {
+                        try {
+                            const animation = lottie.loadAnimation({
+                                container: lottieContainers[i],
+                                renderer: 'svg',
+                                loop: true,
+                                autoplay: true,
+                                animationData: animationData
+                            });
+                            gameStartAnimations.push(animation);
+                        } catch (e) {
+                        }
+                    }
+                })
+                .catch(function () {
+                });
+        });
+
+        const DEFAULT_ACTION = {
+            USER_CHARGE_POST_URL: "\/en\/user\/charge\/post",
+            USER_CHARGE_COMMENTS_URL: "\/en\/user\/charge\/comments",
+            PROILE_USER_ACCOUNT_URL: "\/en\/profile\/user",
+            LOGOUT_URL: "\/en\/logout",
+            LAUNCHER_DOWNLOAD_URL: 'https://drima.ge/launcher',
+            LAUNCHER_DEEP_LINK_URL: 'drimagelauncher://game/at_prod/run',
+            
+        }
+
+        const isSafari = () =>
+            /^((?!chrome|android|chromium|crios|fxios).)*safari/i.test(
+                navigator.userAgent
+            );
+
+        const showLauncherChoiceModal = (launcherUrl, downloadUrl) => {
+            _confirm.alertAll(
+                "A launcher is required to start the game.<br>If the launcher is already installed, select 'Run Launcher.'<br>If you need to install it, select 'Download Launcher.'",
+                "Download Launcher",
+                () => { if (downloadUrl) window.location.href = downloadUrl; },
+                () => { window.location.href = launcherUrl; },
+                "Run Launcher"
+            );
+        };
+
+        // 런처 설치 여부 확인 및 실행
+        function checkAndLaunchApp(launcherUrl, downloadUrl, timeout = 3000, showLoading = false) {
+            // Safari: 미등록 커스텀 URL 스킴 프로빙 시 네이티브 에러 다이얼로그가 발생하므로
+            // deep link를 직접 시도하지 않고 사용자에게 선택지를 제공
+            if (isSafari()) {
+                showLauncherChoiceModal(launcherUrl, downloadUrl);
+                return;
+            }
+
+            let loadingElement = null;
+            if (showLoading) {
+                loadingElement = document.createElement('div');
+                loadingElement.id = 'launcher-loading';
+                loadingElement.style.cssText = 'position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.8);color:white;padding:20px 40px;border-radius:8px;z-index:99999;font-size:16px;';
+                loadingElement.textContent = "Starting launcher...";
+                document.body.appendChild(loadingElement);
+            }
+            let isAppOpened = false;
+            let timeoutId = null;
+            let visibilityHandler = null;
+            let hasHandlerExecuted = false; // 이벤트 핸들러 중복 실행 방지
+
+            visibilityHandler = function () {
+                if (hasHandlerExecuted) return; // 이미 실행됨
+                if (document.hidden || document.webkitHidden) {
+                    hasHandlerExecuted = true;
+                    isAppOpened = true;
+                    clearTimeout(timeoutId);
+                    cleanup();
+                }
+            };
+
+            const blurHandler = function () {
+                if (hasHandlerExecuted) return; // 이미 실행됨
+                hasHandlerExecuted = true;
+                isAppOpened = true;
+                clearTimeout(timeoutId);
+                cleanup();
+            };
+
+            document.addEventListener('visibilitychange', visibilityHandler);
+            document.addEventListener('webkitvisibilitychange', visibilityHandler);
+            window.addEventListener('blur', blurHandler);
+
+            const cleanup = function () {
+                document.removeEventListener('visibilitychange', visibilityHandler);
+                document.removeEventListener('webkitvisibilitychange', visibilityHandler);
+                window.removeEventListener('blur', blurHandler);
+
+                if (loadingElement && loadingElement.parentNode) {
+                    loadingElement.parentNode.removeChild(loadingElement);
+                }
+            };
+
+            timeoutId = setTimeout(function () {
+                cleanup();
+                if (!isAppOpened && !document.hidden) {
+                    const shouldDownload = confirm("Launcher is not installed.\nWould you like to download the installer?");
+
+                    if (shouldDownload && downloadUrl) {
+                        window.location.href = downloadUrl;
+                    }
+                }
+            }, timeout);
+
+            try {
+                const iframe = document.createElement('iframe');
+                iframe.style.display = 'none';
+                iframe.src = launcherUrl;
+                document.body.appendChild(iframe);
+
+                setTimeout(function () {
+                    document.body.removeChild(iframe);
+                }, 100);
+
+                setTimeout(function () {
+                    if (!hasHandlerExecuted) {
+                        window.location.href = launcherUrl;
+                    }
+                }, 50);
+
+            } catch (e) {
+                cleanup();
+                clearTimeout(timeoutId);
+
+                const shouldDownload = confirm("An error occurred while running the launcher.\nWould you like to download the installer?");
+
+                if (shouldDownload && downloadUrl) {
+                    window.location.href = downloadUrl;
+                }
+            }
+        }
+
+        // gnb > 게임 시작 & pc 클라이언트 다운로드 링크
+        $('.btn_start_game').on('click', function (e) {
+            const clickedBtn = this;
+
+            function showPopup(selector) {
+                const popup = document.querySelector(selector);
+                if (!popup) return;
+                ArchitectPopup.open(selector, clickedBtn);
+            }
+
+            if (isTablet()) {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                showPopup('#popup_alert_tablet');
+                return;
+            }
+
+            const userAgent = detectOs();
+
+            if (userAgent === 'windows') {
+                checkAndLaunchApp(
+                    DEFAULT_ACTION.LAUNCHER_DEEP_LINK_URL,
+                    DEFAULT_ACTION.LAUNCHER_DOWNLOAD_URL,
+                    2000,
+                    true
+                );
+            }
+            // mac일 경우
+            else if (userAgent === 'mac') {
+                showPopup('#popup_mac_support');
+                
+            }
+            // unknown - 기본적으로 Windows 처리
+            else {
+                window.location.href = DEFAULT_ACTION.LAUNCHER_DOWNLOAD_URL;
+            }
+        });
+
+        // 게시글 > 신고 하기
+        $('.btn_charge_post').on('click', function () {
+            let hasNickname = document.getElementById('isHasNickname').value === 'true';
+            let hasLogin = $(this).data('popup-target');
+
+            if (!hasNickname && hasLogin !== '#required_login') {
+                $('#nicknameRequired').addClass('is_show');
+                return false;
+            }
+
+            let bpIdx = $(this).data('idx');
+            let actionUrl = DEFAULT_ACTION.USER_CHARGE_POST_URL + '?bpIdx=' + bpIdx;
+            _ajax.loadForm('layer_user_charge', actionUrl, function () {
+                $('#user_charge').addClass('is_show');
+            });
+        });
+
+        // 댓글 > 신고 하기
+        $(document).on('click', '.btn_charge_comments', function () {
+
+            let hasNickname = document.getElementById('isHasNickname').value;
+            if (hasNickname == 'false') {
+                $('#nicknameRequired').addClass('is_show');
+                return false;
+            }
+
+            let bcIdx = $(this).data('idx');
+            let actionUrl = DEFAULT_ACTION.USER_CHARGE_COMMENTS_URL + '?bcIdx=' + bcIdx;
+            _ajax.loadForm('layer_user_charge', actionUrl, function () {
+                $('#user_charge').addClass('is_show');
+            });
+        });
+
+        // 계정 > 프로필 모달 열기
+        $(document).on('click', '.profile_box, .user_info_profile_btn, .user_info_thumbnail', function (e) {
+            e.preventDefault();
+
+            const popupTarget = $(this).attr('data-popup-target');
+
+            if (popupTarget === '#required_login') {
+                $('#required_login').addClass('is_show');
+                return;
+            }
+
+            if (popupTarget) {
+                const imid = $(this).data('user-imid');
+
+                if (imid) {
+                    loadUserProfilePopup(imid);
+                }
+            }
+        });
+
+
+        // 계정 > 프로필 모달 데이터 조회
+        function loadUserProfilePopup(imid) {
+            const actionUrl = DEFAULT_ACTION.PROILE_USER_ACCOUNT_URL + "?id=" + imid;
+
+            _ajax.loadForm('layer_info_account', actionUrl, function () {
+                $('#layer_info_account .popup').addClass('is_show').attr('aria-hidden', 'false');
+                $('body').addClass('scroll_lock');
+            });
+        }
+
+        // 계정 > 해당 사용자 마이페이지로 이동
+        $(document).on('click', '.popup_inner', function (e) {
+
+            // 닫기 버튼 클릭시 미이동
+            if ($(e.target).closest('.js_btn_close_layer').length > 0) {
+                return;
+            }
+
+            const mypageUrl = $(this).data('mypage-url');
+            if (mypageUrl) {
+                window.location.href = mypageUrl;
+            }
+        });
+
+        // 마이페이지 > 로그아웃
+        $(document).on('click', '.is_logout', function () {
+            window.location.href = DEFAULT_ACTION.LOGOUT_URL;
+        });
+
+        // 마이페이지 > 공유하기
+        $(document).on('click', '.is_share', function () {
+            mypageCopyCurrentUrlAndToastForMobile();
+        });
+
+        /**
+         * (공유) 모바일 전용 URL 복사
+         */
+        function copyCurrentUrlAndToastForMobile() {
+            const url = window.location.href;
+
+            navigator.clipboard.writeText(url)
+                .then(() => {
+                    _toast.copyUrl("URL copied.");
+                })
+                .catch(err => {
+                    console.error('URL copy failed:', err);
+                    alert('Failed to copy link.');
+                });
+        }
+
+        /**
+         * (마이페이지 전용 공유) 모바일 전용 URL 복사
+         */
+        function mypageCopyCurrentUrlAndToastForMobile() {
+            const imidHashed = getUserImidHashed();
+            if (imidHashed) {
+                const baseUrl = window.location.origin;
+                const currentLang = "en";
+                const url = `${baseUrl}/${currentLang}/mypage?id=${imidHashed}`;
+
+                navigator.clipboard.writeText(url)
+                    .then(() => {
+                        _toast.copyUrl("URL copied.");
+                    })
+                    .catch(err => {
+                        console.error('URL copy failed:', err);
+                        alert('Failed to copy link.');
+                    });
+            } else {
+                console.error('imid not found.');
+                alert("Unable to find profile information.");
+            }
+        }
+
+        /**
+         * 사용자 imid 조회 함수
+         * */
+        function getUserImidHashed() {
+            const imid = document.getElementById('imidHashed');
+            if (imid && imid.value) {
+                return imid.value;
+            }
+            return null;
+        }
+
+        /**
+         * 태블릿/모바일 감지 함수
+         * */
+        function isTablet() {
+            const ua = navigator.userAgent.toLowerCase();
+            const hasTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+            if (/iphone|ipad|ipod|android/.test(ua)) return true;
+            if (hasTouch && /macintosh|mac os x/.test(ua)) return true;
+            if (hasTouch && navigator.maxTouchPoints > 1 && /x11|linux/i.test(ua)) return true;
+
+            return false;
+        }
+
+        /**
+         * os 감지 함수
+         * */
+        function detectOs() {
+            const ua = navigator.userAgent.toLowerCase();
+
+            if (/iphone|ipad|ipod/.test(ua)) return 'ios';
+            if (/android/.test(ua)) return 'android';
+            if (/win/.test(ua)) return 'windows';
+            if (/mac/.test(ua)) return 'mac';
+            return 'unknown';
+        }
+
+        /**
+         * OS 아이콘 표시 공통 함수
+         * */
+        function showOsIcons() {
+            const os = detectOs();
+
+            // 페이지 내 모든 os-icon-windows와 os-icon-mac 요소 찾기
+            const windowsIcons = document.querySelectorAll('#os-icon-windows, .os-icon-windows');
+            const macIcons = document.querySelectorAll('#os-icon-mac, .os-icon-mac');
+            const windowsDownloadImages = document.querySelectorAll('#os-download-windows, .os-download-windows');
+            const macDownloadImages = document.querySelectorAll('#os-download-mac, .os-download-mac');
+
+            if (os === 'windows') {
+                windowsIcons.forEach(icon => {
+                    icon.classList.remove('hidden');
+                });
+                windowsDownloadImages.forEach(img => {
+                    img.classList.remove('hidden');
+                });
+            } else if (os === 'mac') {
+                macIcons.forEach(icon => {
+                    icon.classList.remove('hidden');
+                });
+                macDownloadImages.forEach(img => {
+                    img.classList.remove('hidden');
+                });
+            } else {
+                windowsDownloadImages.forEach(img => {
+                    img.classList.remove('hidden');
+                });
+            }
+        }
+
+        // Windows 기기에는 <html>에 is_windows 클래스를 부여한다.
+        // 핸드헬드 PC는 OS 배율(150~200%) 때문에 CSS 뷰포트가 1024px 이하로 잡혀 .only_pc 다운로드 버튼이 숨겨지므로,
+        // custom.css에서 이 클래스를 기준으로 PC 클라이언트 다운로드 버튼만 예외 노출한다.
+        if (detectOs() === 'windows') {
+            document.documentElement.classList.add('is_windows');
+        }
+
+        // 푸터 > 쿠키설정
+        $(document).on('click', '.js_open_cookie_settings', function (e) {
+            e.preventDefault();
+
+            // 저장된 쿠키값으로 셋팅
+            updateConsentPopupUI();
+
+            showPopup('#cookiesExpandedPopup');
+        });
+
+        // gdpr_* 쿠키 저장 상태로 상세 팝업 UI 복원
+        function updateConsentPopupUI() {
+            if (typeof CookieConsent !== 'undefined' && CookieConsent.updateConsentPopupUI) {
+                CookieConsent.updateConsentPopupUI();
+            }
+        }
+
+    </script>
+    <!-- // [D] 스크립트 -->
+</body>
+
+</html>

@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="zh-hant">
+  
+  
+  
+  
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=1.0" />
+
+    
+  <title>[Inquiry] 締造者：放逐之境</title>
+
+
+    <link rel="icon" href="https://static.oqupie.com/oqupie/169329274017/portals/2026/04/90b3567a445911f1a5a486b27038f06c.png?Expires=1796331720&amp;Signature=N-~9Hjl1fgJx33lHk2M1Q1tO~xGaoAJLuVE65z1kqc01r-tYtvHcdbJAPYICXc69gj3ZA-l1lq5ZtJz1QDv7lO~3YgIQDLqXklQLo~gA6SN1pikhXbK7GUQLgjZ9jIzAklpX1plGdHdIG50prHEd86JTWqm3pzJ7p2bH80Dqy62yTv7XUECKJwfuYUdxt3ADKf3ePOCAk~nw0owdlvBeSF6BTPnKCrFMsgJLImnncrNkxAOfwjJu-KZlmCTqzJpre4MbbJ3GaUjfHWCYNl~Chl2iuHdsr9ZkkvsTG09nFKlLAFzEGatbcMEEC6Z1RBimpWAQ3pZwczQIY5UDwZzpUg__&amp;Key-Pair-Id=APKAICJRDPOLJGTKMITQ" />
+    <link rel="stylesheet" type="text/css" href="https://static.oqupie.com/assets/css/toastr.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://static.oqupie.com/assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://static.oqupie.com/assets/css/quill.css">
+    
+
+
+  <link rel="stylesheet" type="text/css" href="https://static.oqupie.com/dist/portal-style-5fe2fd5d04dde860349d.css"/>
+
+
+    <link rel="stylesheet" type="text/css" href="https://static.oqupie.com/assets/css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://static.oqupie.com/assets/fontawesome/js/all.min.css" />
+    <link rel="stylesheet" href="https://static.oqupie.com/assets/css/froala/froala_style.min.css">
+    <style type="text/css">
+
+    
+
+    div:lang(ar),
+    a:lang(ar),
+    li:lang(ar),
+    ul:lang(ar),
+    p:lang(ar)
+     {
+      direction: rtl;
+    }
+    .portal_category_folder_wrapper:lang(ar),
+    .dropdown-menu.dropdown-menu-right:lang(ar),
+    .oq_portal_article_list:lang(ar),
+    .icon-of-search.oq_portal_search_icon:lang(ar) {
+      text-align: right;
+    }
+
+
+
+    .oq_portal_search_input:lang(ar) {
+      background-color: rgba(0, 0, 0, 0);
+      padding-right: 30px;
+    }
+
+    .icon-of-search.oq_portal_search_icon:lang(ar) {
+      z-index: -9;
+      padding-right: 10px;
+      right: 0;
+    }
+
+    .oq_portal_text_color {
+      color: #1a1a1c;
+    }
+
+    .oq_portal_text_color a {
+      color: #808082;
+    }
+
+    a > .oq_portal_text_color:hover, .oq_portal_text_color:focus {
+      color: #1a1a1c;
+      text-decoration: underline;
+    }
+
+    .oq_portal_btn_color {
+      color: #1a1a1c;
+      border: solid 1px #1a1a1c;
+      background-color: #f9f9fb;
+    }
+
+    .oq_portal_btn_color.on, .oq_portal_btn_color:hover, .oq_portal_inquiry_color, .oq_portal_inquiry_color:hover, .oq_portal_inquiry_color:focus {
+      color: #e5e5e7;
+      background-color: #1a1a1c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .portal_main_bottom_menu_button:hover {
+      border-bottom: 4px solid;
+      border-bottom-color: #1a1a1c;
+      opacity: 1;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .oq_active_button_bottom_border{
+      border-bottom: 4px solid;
+      border-bottom-color: #1a1a1c;
+      opacity: 1 !important;
+      font-weight: bold;
+    }
+
+    .oq_portal_banner_btn_color {
+      color: #1a1a1c;
+      opacity: 0.5;
+    }
+
+    .oq_portal_link_color {
+      color: #808082 !important;
+    }
+
+    .oq_portal_link_color:hover, .oq_portal_link_color:focus {
+      color: #808082 !important;
+      text-decoration: underline !important;;
+    }
+
+    .oq_portal_back_color {
+      background-color: #f9f9fb;
+    }
+
+    .oq_portal_header_color {
+      
+      background-color: #f9f9fb;
+    }
+
+    .oq_portal_footer_color {
+      
+      background-color: #f9f9fb;
+      box-shadow: 0 50vh 0 50vh #f9f9fb;
+    }
+
+    .oq_portal_top_line {
+      border-top: solid 1px #e5e5e7;
+    }
+
+    .oq_portal_bottom_line {
+      border-bottom: solid 1px #e5e5e7;
+    }
+
+    .oq_sub_text_color {
+      color: #808082;
+    }
+
+    .oq_sub_text_size {
+      font-size: 13px;
+    }
+
+    .oq_inquiry_status_normal{
+      color: #e5e5e7;
+      background-color: #1a1a1c;
+    }
+
+    .oq_inquiry_status_complete{
+      color: #1a1a1c;
+      background-color: #E2E3E4;
+    }
+
+    .oq_inquiry_status_user_read{
+      color: #1a1a1c;
+      border: solid 1px #1a1a1c;
+    }
+
+    .spliter .date-label {
+      background-color: #282828;
+      display: inline-block;
+      font-size: 13px;
+      position: relative;
+      padding: 0 10px;
+      font-weight: 600;
+    }
+
+    .spliter:before {
+      content: "";
+      height: 1px;
+      left: 0;
+      right: 0;
+      background-color: #e5e5e7;
+      position: absolute;
+      top: 50%;
+    }
+
+    .oq_my_inquiry_back_color {
+      background-color: #282828;
+    }
+
+    .oq_bubble_text_color {
+      color: #505050;
+    }
+
+    .oq_customer_bubble_color {
+      background-color: #97b1e8;
+    }
+
+    .oq_agent_bubble_color {
+      background-color: #a9a9a9;
+    }
+
+    .oq_my_inquiry_sub_text_color {
+      color: #ffffff;
+    }
+
+    .oq_portal_line_border {
+      border: solid 1px #e5e5e7;
+    }
+
+
+    .oq_portal_link_color.oq_portal_bottom_line.portal_folder_article_list:lang(ar) * {
+      margin-left: 10px;
+    }
+
+
+    @media (max-width: 1200px) {
+        .oq_article_aside_list_title_border_top {
+            border-top: 1px solid #e5e5e7;
+        }
+        .oq_article_aside_list_title_border_bottom {
+            border-bottom: 1px dashed #e5e5e7;
+        }
+    }
+
+
+          #frm_feedback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          .share_button {
+          -webkit-text-fill-color: transparent;
+          -webkit-text-stroke : #29c3e9; 
+          -webkit-text-stroke-width: 1px;
+          }
+          .share_button:hover {
+            -webkit-text-fill-color: transparent;
+          -webkit-text-stroke : white; 
+          -webkit-text-stroke-width: 1px;
+          }
+          .portal_article_feedback_button {
+            margin: 0 5px;
+          }
+          .tooltip {
+            opacity: 1 !important;
+            text-align: center;
+          }
+
+          .tooltip-arrow {
+            width: 0; 
+            height: 0; 
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-bottom: 5px solid #222;
+            top: -7px;
+        }
+        .tooltip-inner {
+          min-width: 70px;
+        }
+        .dropdown-menu>li>a:focus, .dropdown-menu>li>a:hover {
+          background-color: transparent !important;
+        }
+
+        .portal_header a {
+          -webkit-touch-callout: none;
+          -webkit-user-select: none;
+        }
+        
+        .secured-answer-type {
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+          & > input {
+            border: none;
+            width: 100%;
+            padding-right: 0px;
+            background-color: inherit;
+          }
+          & > .secured-answer-type-icon-box {
+            padding: 10px;
+          }
+        }
+    </style>
+
+    
+    
+    
+<link rel="stylesheet" type="text/css" href="https://static.oqupie.com/assets/css/fine-uploader-gallery.min.css" />
+<style>
+  .qq-ticket-attachment-uploader.qq-gallery.qq-uploader { display: flex; flex-direction: column; }
+  .qq-ticket-attachment-uploader.qq-gallery.qq-uploader:before { content: none; }
+  .qq-ticket-attachment-uploader .qq-upload-instructions { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; order: -1; font-size: 16px; color: rgba(0, 0, 0, 0.25); text-align: center; }
+  .qq-ticket-attachment-uploader .qq-upload-list:empty { height: 0; padding: 0; }
+  .qq-ticket-attachment-uploader .qq-upload-list:not(:empty) + .qq-upload-instructions { display: none; }
+</style>
+
+    
+
+   
+
+    
+      <!-- Google Tag Manager -->
+      <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-5W43W95V');
+      </script>
+      <!-- End Google Tag Manager -->
+    
+    <script>
+      function logout_enduser() {
+        $.ajax({
+          url: '/customers/api/logout',
+          method: 'post',
+          data: {csrfmiddlewaretoken: "x7QPnomHr35UWvPIuGgkVvb3JDBuBd08DXv6Amky5bRXHGi5ca5bznn6ETHsQJVv"},
+          success: function(result) {
+            
+                location.href = "/portals/3294";
+            
+          }
+        })
+      }
+     function go_to_login_page() {
+       let host_url = 'drimage.oqupie.com'.split('.').slice(1).join('.');
+       location.href = '//auth.' + host_url + '/customers/u/login';
+     }
+
+     // cookie 값 저장하기
+      function setCookie(name, value, expireSeconds) {
+        const d = new Date();
+        d.setTime(d.getTime() + (expireSeconds * 1000));
+        const expires = 'expires='+ d.toUTCString();
+
+        document.cookie = name + '=' + value + ';' + expires + ';path=/';
+      };
+
+      // cookie 값 가져오기
+      function getCookie(name) {
+          var cname = name + "=";
+          var carray = document.cookie.split(";");
+          var c;
+          for (var index in carray) {
+              c = carray[index].trim();
+              if (c.indexOf(cname) == 0) {
+                  return c.substring(cname.length);
+              }
+          }
+          return "";
+      }
+
+      function deleteCookie(name) {
+          setCookie(name, "", -1);
+      }
+
+      function deleteInquiryListFilterCookies() {
+        deleteCookie('private_filter');
+        deleteCookie('category_filter');
+        deleteCookie('reply_filter');
+        deleteCookie('status_filter');
+      }
+
+      // 문의내역 조회와 관련없는 페이지의 경우 문의리스트 조회하는 필터값 초기화 시킴.
+      if (!window.location.pathname.indexOf('my_inquiry') != -1) {
+        deleteInquiryListFilterCookies();
+      }
+    </script>
+  </head>
+  <body class="oq_portal_back_color">
+    
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5W43W95V"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    
+    <!-- End Google Tag Manager (noscript) -->
+    <div class="oq_portal_header_color">
+        <header class="oq_portal_width portal_header">
+          
+            
+              <a href="https://architectgb.drimage.com/zh-tw/main">
+            
+                <div class="portal_header_logo">
+                  <img src="https://static.oqupie.com/oqupie/169329274017/portals/2026/05/62ecfada4e9e11f1a50c7e58f247caba.png?Expires=1796331720&amp;Signature=InTZUMVPtu00cmuHBDR3Np-d9oPBQVNKJIVOYC6c8iZoYPNsgx3qVzlF9t4FnXU22urpqurTApt8~OUQHw95gZGLShLZqY6SN-h5uSEZKCr5Q~hbBZlslWqnWqQSWemdOfS66DVa8ZwdqAhMy6dBQVc1Ugc0d2xJ~QyqEkWtVoxCe8p7ulAFuCbIGYMabbfXJ4bhkcrtyQ1cMfM5kXP1uWC16XJV-lmaTsAl-IMtOKzZyR3SNCENW6mnTSZaGa4CsEDe05lRSZwiUhoQiYCHP8mXMLioklrX2PipyaEqiBl4ARu7rbwpnHubV-Z2KCJVrgAo7zU2YHvJA6zkTQoXuQ__&amp;Key-Pair-Id=APKAICJRDPOLJGTKMITQ" alt="logo" />
+                </div>
+              </a>
+          
+          <div class="portal_header_actions">
+            <div class="portal_header_right" id="enduser_auth_header"></div>
+            <div class="portal_header_right" id="inquiry_button_header"></div>
+          </div>
+        </header>
+    </div>
+    
+        <div class="oq_portal_top_line"></div>
+    
+
+    
+
+    <div class="oq_portal_width">
+      <div class="oq_portal_breadcrumb_container">
+        <a href="/portals/3294" class="oq_portal_link_color">締造者：放逐之境</a>
+        <i class="fa fa-angle-right oq_portal_text_color" aria-hidden="true"></i>
+        
+        <span class="oq_portal_text_color">諮詢</span>
+      </div>
+      
+        <div class="oq_portal_search_container">
+          <form name="frm_search" id="frm_seach" method="get" action="/portals/3294/search">
+            <div class="oq_portal_search_group">
+              
+              <input type="search" name="q" id="search_word" maxlength="30" class="oq_portal_search_input" placeholder="Search"/>
+              <i class="icon-of-search oq_portal_search_icon"></i>
+            </div>
+          </form>
+        </div>
+      
+      
+      <div class="oq_portal_text_color oq_portal_page_title">諮詢</div>
+      <div class="portal_inquiry_container">
+        <form name="frm_inquiry" id="frm_inquiry" method="post" action="/portals/3294/inquiry">
+          <input type="hidden" name="csrfmiddlewaretoken" value="x7QPnomHr35UWvPIuGgkVvb3JDBuBd08DXv6Amky5bRXHGi5ca5bznn6ETHsQJVv">
+          <input type="hidden" name="action" id="action" />
+          <input type="hidden" name="mobile_yn" id="mobile_yn" value="N" />
+          <input type="hidden" name="max_attach_num" id="max_attach_num" />
+          <fieldset>
+            
+            <label for="category_group_id" class="oq_portal_text_color portal_inquiry_header">我們能幫您什麼？</label>
+            <div class="input-group" style="display: flex;">
+            <select name="category_group_id" style="flex: 1; padding-inline-start: 5px;" id="category_group_id" class="oq_form_input" onchange="changeInquiryCategoryGroup(event)" data-require="Y">
+              <option value="-1">Select type</option>
+  
+    
+              <option value=23232>遊戲</option>
+    
+  
+    
+              <option value=22499>BUG及報錯投訴</option>
+    
+  
+    
+              <option value=22498>建議/提案</option>
+    
+  
+    
+              <option value=group_543>付款</option>
+    
+  
+    
+              <option value=23250>帳號</option>
+    
+  
+    
+              <option value=group_545>安裝/執行</option>
+    
+  
+    
+              <option value=group_544>活動</option>
+    
+  
+    
+              <option value=23237>檢舉/舉報</option>
+    
+  
+    
+              <option value=23238>復原</option>
+    
+  
+    
+              <option value=23239>其他諮詢</option>
+    
+  
+            </select>
+            <select name="category_id" id="category_id" class="oq_form_input" style="margin-inline-start: 5px; padding-inline-start: 5px; flex:1; display:none" onchange="changeInquiryCategory(event)" data-require="Y">
+              
+              <option value="">Select detail type</option>
+  
+    
+              <option value=23232>遊戲</option>
+    
+  
+    
+              <option value=22499>BUG及報錯投訴</option>
+    
+  
+    
+              <option value=22498>建議/提案</option>
+    
+  
+    
+      
+        <option value=23229>Apple Store</option>
+      
+        <option value=23230>Google Store</option>
+      
+        <option value=23231>PC/Web</option>
+      
+    
+  
+    
+              <option value=23250>帳號</option>
+    
+  
+    
+      
+        <option value=23235>Mobile</option>
+      
+        <option value=23236>PC</option>
+      
+    
+  
+    
+      
+        <option value=23233>活動</option>
+      
+        <option value=23234>兌換碼</option>
+      
+    
+  
+    
+              <option value=23237>檢舉/舉報</option>
+    
+  
+    
+              <option value=23238>復原</option>
+    
+  
+    
+              <option value=23239>其他諮詢</option>
+    
+  
+            </select>
+            </div>
+            <div class="oq_sub_text_color oq_sub_text_size" id="category_comment"></div>
+          </fieldset>
+          <div id="inquiry_input_item">
+          </div>
+          <div class="portal_inquiry_submit_button_container hide">
+            
+            <button type="button" class="oq_portal_btn_color" id="btn_submit_inquiry">發送</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <form name="frm_upload" id="frm_upload" method="post">
+      <input type="hidden" name="csrfmiddlewaretoken" value="x7QPnomHr35UWvPIuGgkVvb3JDBuBd08DXv6Amky5bRXHGi5ca5bznn6ETHsQJVv">
+      <input type="hidden" name="b" value="3313" />
+    </form>
+
+    
+    <div class="modal fade" tabindex="-1" role="dialog" data-backdrop="static" data-keyboard="false" id="portal_inquiry_message_modal">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header portal_inquiry_modal_header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title">Info</h4>
+          </div>
+          <div class="modal-body portal_inquiry_modal_body">
+            <div class="portal_inquiry_modal_body_icon" id="portal_inquiry_modal_body_icon" style="padding-right: 10px; font-size:30px">
+                <i class="icon-of-check5" id="portal_inquiry_modal_icon" aria-hidden="true"></i>
+            </div>
+            <div class="portal_inquiry_modal_body_message" id="portal_inquiry_message_modal_message"></div>
+          </div>
+          <div class="modal-footer">
+            
+            <button type="button" class="btn btn-default portal_inquiry_modal_confirm_button" data-dismiss="modal">確認</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    
+    <div class="modal" id="popup_preview_modal" data-backdrop="static">
+      <div class="modal-box" id="popup_preview_modal_box">
+        <div class="modal-box-header" id="popup_preview_modal_header">
+          <a href="javascript:void(0);" class="btn-close-modal" onclick="closePopupModal()"><i class="icon-of-x"></i></a>
+        </div>
+        <div class="modal-box-body" >
+          <div class="fr-view" id="popup_preview_contents">
+            
+          </div>
+        </div>
+        <div class="modal-box-portal-popup-button-area" >
+          <a type="button" class="btn" id="popup_inner_button" href="" target="_blank"></a>
+        </div>
+        <div class="modal-box-footer">
+          <div id="popup_preview_close_option">
+            
+              
+              <a href="#" onclick="closePopupModal('forever')" >Don't show again</a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+
+
+<style type="text/css">
+
+/* animation effect */
+  .fade_in {
+	opacity: 1;
+	animation-name: fadeInOpacity;
+	animation-iteration-count: 1;
+	animation-timing-function: ease-in;
+	animation-duration: 0.35s;
+  }
+  @keyframes fadeInOpacity {
+	0% {
+    opacity: 0;
+    }
+	100% {
+		opacity: 1;
+	  }
+  }
+  .fade_out {
+	  opacity: 1;
+	  animation-name: fadeOutOpacity;
+	  animation-iteration-count: 1;
+	  animation-timing-function: ease-out;
+	  animation-duration: 0.35s;
+  }
+  @keyframes fadeOutOpacity {
+	0% {
+    opacity: 1;
+    }
+	100% {
+		opacity: 0;
+	  }
+  }
+  .move_up {
+    animation-name: moveUp;
+    animation-iteration-count: 1;
+	  animation-timing-function: ease;
+	  animation-duration: 0.35s;
+  }
+  @keyframes moveUp {
+    0% {
+      top: 145px;
+    }
+    100% {
+    }
+  }
+  .move_down {
+    animation-name: moveDown;
+    animation-iteration-count: 1;
+	  animation-timing-function: ease-out;
+	  animation-duration: 0.35s;
+  }
+  @keyframes moveDown {
+    0% {
+    }
+    100% {
+      top: 150px;
+    }
+  }
+
+/* common */
+  *:focus {
+    outline: none;
+  }
+  .email_auth_modal_all {
+    z-index: 2px;
+  }
+  #email, #code {
+    width: 100%;
+    height: 36px;
+    border: 1px solid #C5C5C5;
+    border-radius: 5px;
+    padding-left: 13px;
+  }
+  #email:focus, #code:focus {
+    border: 1px solid #29C3E9;
+  }
+  .button_one, .button_two {
+    font-weight: bold;
+    padding: 7px 13px;
+    border-radius: 5px;
+  }
+  .button_one:hover {
+    background-color: #CED0D3;
+  }
+  .button_two:hover {
+    background-color: #199EBE;
+  }
+
+/* 1st modal */
+  .email_authentication_wrapper {
+    position:absolute;
+    top:0;
+    height: 100%;
+    width: 100%;
+  }
+  .email_authentication_modal_background {
+    background-color: black;
+    position: absolute;
+    top: 0;
+    display: block;
+    width: 100vw;
+    height: 100%;
+    opacity: 0.5;
+  }
+  .email_authentication_container {
+    overflow: auto;
+    box-shadow: 0 4px 15px 0 rgba(0, 0, 0, 0.8);
+    border-radius: 2px;
+    opacity: 1;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    max-width: 560px;
+    z-index: 10;
+    margin-bottom: 30px;
+    position: absolute;
+    top: 15%;
+    left: 0;
+    right: 0;
+  }
+  #email_authentication_modal {
+    display: none;
+  }
+  .modal_title {
+    font-size: 20px;
+    padding: 10px 15px;
+    display: block;
+    background: #f7f7f7;
+    font-weight: bold;
+  }
+  .email_authentication_content {
+    background-color: white;
+    padding: 0 15px;
+    padding-top: 15px;
+    font-size: 15px;
+  }
+  .email_auth_bold_text, .second_modal_email_auth_text{
+    font-weight: bold;
+  }
+  #email_form {
+    padding-top: 15px;
+  }
+  #code_form {
+    padding-top: 15px;
+  }
+  .given_mail_span {
+    padding-top: 3px;
+  }
+  .email_authentication_buttons {
+    display: flex;
+    justify-content: flex-end;
+    padding: 30px 0px 15px 0px;
+  }
+  .button_one {
+    border: 1px solid #CED0D3;
+    margin-right: 10px;
+    background-color: #FBFCFB;
+  }
+  .button_two {
+    border: none;
+    color: white;
+    background-color: #29C3E9;
+  }
+
+  /* 2nd modal */
+  #send_code_email_authentication_modal {
+    display: none;
+  }
+  .icon-of-send-code {
+    color: #49C7BA;
+    font-size: 60px;
+  }
+  .email_icon {
+    text-align: center;
+    padding: 25px 0px;
+  }
+  .second_modal_email_auth_text {
+    font-size: 15px;
+    padding-bottom: 10px;
+    font-weight: bold;
+  }
+  .second_modal_email_auth_expire_text {
+    padding-bottom: 3px;
+  }
+  .second_modal_check_spam_text {
+    padding-bottom: 15px;
+  }
+  .email_resend_code {
+    padding-top: 15px;
+    text-align: center;
+    color: #9E9EA6;
+  }
+  #email_resend:hover {
+    color: #29c3E9;
+    text-decoration: underline;
+  }
+  #email_auth_code_help_text {
+    padding-top: 3px;
+    font-size: 13px;
+    color: #F3666C;
+  }
+</style>
+
+<!-- HTML doc-->
+<div class="email_auth_modal_all">
+
+<!-- 1st 이메일 본인인증 모달-->
+  <div class="email_authentication_wrapper" id="email_authentication_modal">
+    <div class="email_authentication_modal_background"></div>
+    <div id="email_container" class="email_authentication_container">
+      <div class="modal_title">
+        <span>Email authentication</span>
+      </div>
+      <div class="email_authentication_content">
+
+        <span class="email_auth_bold_text">Email authentication is required for this inquiry type.</span><br>
+        <div class="given_mail_span">
+          <span id="customer_email_auth"></span><span>, verification number will be sent.</span>
+        </div>
+
+        <!-- form-->
+        <form id="email_form" class='email_authentication_form' name='email_authentication_form' method="post">
+          <input type="hidden" name="csrfmiddlewaretoken" value="x7QPnomHr35UWvPIuGgkVvb3JDBuBd08DXv6Amky5bRXHGi5ca5bznn6ETHsQJVv">
+          <div id="email_input_box">
+            <input id="email" name="email" onkeyup="emailRegex();" placeholder="example@email.com">
+          </div>
+          <div id="email_auth_help_text">
+          </div>
+          <div id="email_auth_attempt_limit_text">
+          </div>
+          <div class="email_authentication_buttons">
+            <input class="button_one" type="reset" value="Cancel" onclick="closeFormModal();"/>
+            <input class="button_two" id="email_send_button" type="submit" value="Send email"/>
+          </div>
+        </form>
+        <!-- endform -->
+      </div>
+    </div>
+  </div>
+  <!-- END 1st 본인인증 모달 -->
+
+  <!-- 2nd 이메일 본인 인증 모달  -->
+  <div class="email_authentication_wrapper" id="send_code_email_authentication_modal">
+    <div class="email_authentication_modal_background">
+    </div>
+    <div id="code_container" class="email_authentication_container">
+      <div class="modal_title">
+        <span>Email authentication</span>
+      </div>
+      <div class="email_authentication_content">
+        <div class="given_mail_span">
+          <div class="email_icon">
+            <i class="icon-of-send-code"></i>
+          </div>
+          <div class="second_modal_email_auth_text">
+            <span id="customer_email_auth_2nd"></span><span>, verification number has been sent.</span>
+          </div>
+          <div class="second_modal_email_auth_expire_text">
+            <span>The verification email expires after 10 minutes.</span>
+          </div>
+          <div class="second_modal_check_spam_text">
+            <span>If you don’t receive an email, please check out the Spam.</span>
+          </div>
+        </div>
+
+        <!-- form -->
+        <form id="code_form" class='email_authentication_form' name='customer_email_code_authentication' method="get">
+        <input type="hidden" name="csrfmiddlewaretoken" value="x7QPnomHr35UWvPIuGgkVvb3JDBuBd08DXv6Amky5bRXHGi5ca5bznn6ETHsQJVv">
+          <div id="code_input_box">
+            <input id="code" type="text" name="code" onkeyup="codeRegex();" placeholder="Please enter your 6-digit verification number." maxlength="8" value="">
+          </div>
+          <div id="email_auth_code_help_text"></div>
+          <div class="email_resend_code">
+            <span id="email_resend" onclick="resend_email_handler()">Resend verification number</span>
+          </div>
+          <div class="email_authentication_buttons">
+            <input class="button_one" type="reset" value="Cancel" onclick="closeCodeModal();"/>
+            <input class="button_two" id='second_submit' type="submit" value="Verify"/>
+          </div>
+        </form>
+        <!-- end of form -->
+      </div>
+    </div>
+  </div>
+  <!-- END 2nd 본인 인증 모달 -->
+</div>
+<!-- END 이메일 본인인증 모달-->
+
+<script type="text/javascript">
+
+// document 객체 받아오기
+const form = document.getElementById("email_form");
+const form_code = document.getElementById("code_form");
+const resend_email = document.getElementById("customer_email_auth_2nd");
+
+const email_authentication_modal_obj = document.getElementById("email_authentication_modal");
+const second_form = document.getElementById('send_code_email_authentication_modal');
+
+// 이메일이 있으면 표시하고 없으면 입력 모달 표시
+function openModalWithEmail(email) {
+  if (!email || !email.trim()) {
+    openModalWithoutEmail();
+    return;
+  }
+
+  const email_authentication_modal_obj = document.getElementById("email_authentication_modal");
+  const email_input_box = document.getElementById("email_input_box");
+  const container = document.getElementById("email_container");
+  resetEmailAuthLimitMessage();
+  openAnimationPopUp(container);
+  email_input_box.style.display = 'None';
+  document.getElementById("email").value = "";
+  document.getElementById("customer_email_auth").innerHTML = email;
+};
+
+// 이메일 입력 모달 열기
+function openModalWithoutEmail() {
+  const email_authentication_modal_obj = document.getElementById("email_authentication_modal");
+  document.getElementById("email_input_box").style.display = 'block';
+  const container = document.getElementById("email_container");
+  resetEmailAuthLimitMessage();
+  openAnimationPopUp(container);
+  document.getElementById("customer_email_auth").innerHTML = "By your Email address";
+};
+
+// 이메일 인증 제한 안내 초기화
+function resetEmailAuthLimitMessage() {
+  document.getElementById("email_send_button").style.display = 'inline-block';
+  document.getElementById("email_auth_help_text").innerHTML = "";
+  document.getElementById("email_auth_help_text").style.display = 'none';
+  document.getElementById("email_auth_attempt_limit_text").innerHTML = "";
+  document.getElementById("email_auth_attempt_limit_text").style.display = 'none';
+}
+
+// 1st 트랜지션 없는 이메일 본인인증 모달 닫기
+function closeFirstModal() {
+  const email_auth_modal = document.getElementById("email_authentication_modal");
+  email_auth_modal.style.display = 'none';
+};
+
+// 2nd 이메일 본인 인증 모달 열기
+function openSecondModal() {
+  const second_auth_modal = document.getElementById("send_code_email_authentication_modal");
+  second_auth_modal.style.display = 'block';
+};
+
+// 이메일 제출시 폼 닫기
+function closeFormModal() {
+  const container = document.getElementById("email_container");
+  closeAnimationPopUp(container, email_authentication_modal_obj);
+  // select 태그 초기화
+  document.getElementById("default_select").selected = 'selected';
+};
+
+//  코드 제출시 폼 닫기
+function closeCodeModal() {
+  const container = document.getElementById("code_container");
+  closeAnimationPopUp(container, second_form);
+
+ // select 태그 초기화
+ document.getElementById("default_select").selected = 'selected';
+};
+
+// 실시간 email format 감지
+function emailRegex() {
+  const email = document.getElementById("email").value;
+  document.getElementById("email_auth_attempt_limit_text").innerHTML = "";
+  document.getElementById("email_auth_attempt_limit_text").style.display = 'none';
+  if (/^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/.test(email)) {
+    helpTextEmail(200);
+  } else {
+    // 이메일 정규 표현식 실패 - real time help text
+    helpTextEmail(false);
+  }
+};
+
+// 실시간 code format 감지
+function codeRegex() {
+  const code = document.getElementById("code");
+  if (/^[0-9]{6}$/.test(code.value)) {
+    helpTextCode(200);
+  } else {
+    helpTextCode(false);
+  }
+};
+
+// 이메일 - helptext
+function helpTextEmail(invalid) {
+  let email_help_text = document.getElementById("email_auth_help_text");
+  let email_input_box = document.getElementById("email");
+  if(invalid == 200) {
+    email_help_text.style.display = 'none';
+    email_input_box.setAttribute("style", "border: 1px solid #29C3E9;");
+  } else if (invalid == 500) {
+    email_help_text.style.display = 'block';
+    email_help_text.innerHTML = "Internal Server Error";
+    email_input_box.setAttribute("style", "border: 1px solid #F3666C;");
+    email_help_text.setAttribute("style", "color: #F3666C; font-size: 13px;");
+  } else if (invalid == 8114) {
+    document.getElementById("email_input_box").style.display = 'none';
+    document.getElementById("email_send_button").style.display = 'none';
+    email_help_text.style.display = 'block';
+    email_help_text.innerHTML = "驗證郵件發送次數已超限。請在 10 分鐘後重試。";
+    email_help_text.setAttribute("style", "color: #F3666C; font-size: 13px;");
+  } else {
+    email_help_text.style.display = 'block';
+    email_help_text.setAttribute("style", "color: #F3666C; font-size: 13px;");
+    email_input_box.setAttribute("style", "border: 1px solid #F3666C;");
+    email_help_text.innerHTML= "Invalid email address format.";
+  }
+};
+
+// 코드 - helptext
+function helpTextCode(invalid) {
+  let code_input_box = document.getElementById("code");
+  let code_help_text = document.getElementById("email_auth_code_help_text");
+  if(invalid == 200) {
+    code_help_text.style.display = 'none';
+    code_input_box.setAttribute("style", "border: 1px solid #29C3E9;");
+  } else if (invalid == 500) {
+    code_help_text.style.display = 'block';
+    code_help_text.innerHTML = "Internal Server Error";
+    code_input_box.setAttribute("style", "border: 1px solid #F3666C;");
+  } else {
+    code_help_text.style.display = 'block';
+    code_help_text.innerHTML = "It seems like an invalid verification code. Please confirm and enter again.";
+    code_input_box.setAttribute("style", "border: 1px solid #F3666C;");
+  }
+};
+
+// #1 이벤트리스너: 이메일 보내기 폼 제출
+form.addEventListener("submit", () => {
+  let input_customer_email = form.elements['email'].value;
+  if (input_customer_email == false) {
+    input_customer_email = document.getElementById("customer_email_auth").textContent;
+  }
+  // 정규표현식 - email validation check
+  if (/^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/.test(input_customer_email)) {
+    event.preventDefault();
+    sendRequest(input_customer_email);
+  } else {
+    email_help_text = document.getElementById("email_auth_help_text");
+    email_help_text.innerHTML= "Invalid email address format.";
+    email_help_text.setAttribute("style", "color: #F3666C; font-size: 13px;");
+
+    event.preventDefault();
+  }
+});
+
+// #2 이벤트리스너: 코드 전송 폼 제출
+form_code.addEventListener("submit", () => {
+  let code = form_code.elements['code'].value;
+  let email = form.elements['email'].value;
+  sendCodeRequest(code, email);
+  event.preventDefault();
+});
+
+// #3 이벤트핸들러: 이메일 재전송 폼 제출
+function resend_email_handler() {
+  const input_customer_email = document.getElementById("customer_email_auth_2nd").textContent;
+  sendRequest(input_customer_email);
+};
+
+// XMLHTTPRequest - 폼을 그리기 위해 backend 로 다시 재요청을 보낸다.
+function getItemFromBackend() {
+
+  let csrftoken = getCookie('csrftoken');
+  const request = new XMLHttpRequest();
+  request.open("POST", "/portals/123/inquiry".replace(/123/, portal_id.toString()));
+  request.setRequestHeader('X-CSRFToken', csrftoken);
+
+  let formData = new FormData();
+
+  let category_id = sessionStorage.getItem('category_id');
+  let category_group_id = sessionStorage.getItem('category_group_id');
+  formData.append("action", "item");
+  formData.append("category_id", category_id);
+
+  request.onreadystatechange = function () {
+    if(request.readyState == 4 && request.status == 200) {
+      sessionStorage.removeItem('category_id');
+      sessionStorage.removeItem('category_group_id');
+      const second_auth_modal = document.getElementById("send_code_email_authentication_modal");
+      second_auth_modal.style.display = 'none';
+      let result = JSON.parse(request.response);
+
+      // 해당 문의유형 그리기
+      drawForm(result);
+      // select 태그 LOCK
+      document.getElementById("category_id").disabled = true;
+      document.getElementById("category_group_id").disabled = true;
+      user_email = getCookie("customer_email").replace(/\"/gi, "");
+      document.getElementById("customer_email").value = user_email;
+      document.getElementById("customer_email").disabled = true;
+    }
+  };
+  request.send(formData);
+};
+
+// XMLHTTPRequest - 코드 validation 검사 요청
+function sendCodeRequest(code) {
+    let csrftoken = getCookie('csrftoken');
+    const xhr = new XMLHttpRequest();
+    xhr.open("POST", "/portals/123/inquiry/code_auth".replace(/123/, portal_id.toString()));
+    xhr.setRequestHeader('X-CSRFToken', csrftoken);
+    xhr.setRequestHeader('Content-type', 'application/json');
+    const data = {
+      code: code,
+      category_id: sessionStorage.getItem('category_id')
+    };
+
+    xhr.onload = function () {
+      if(xhr.readyState == 4 && xhr.status == 200) {
+        getItemFromBackend();
+      } else if (xhr.status == 401) {
+        helpTextCode(false);
+      } else if (xhr.status == 429) {
+        const response = JSON.parse(xhr.responseText);
+        if (response.message === 'email_attempt_limit_exceeded') {
+          const email = resend_email.textContent;
+          second_form.style.display = 'none';
+          openModalWithoutEmail();
+          document.getElementById("email").value = email;
+          const attemptLimitText = document.getElementById(
+            "email_auth_attempt_limit_text"
+          );
+          attemptLimitText.innerHTML = "驗證碼輸入次數已超限。請重新輸入電子郵件並發送驗證碼。";
+          attemptLimitText.setAttribute(
+            "style",
+            "display: block; color: #F3666C; font-size: 13px;"
+          );
+        }
+      } else if (xhr.status == 500) {
+        helpTextCode(500);
+      }
+    };
+
+    xhr.send(JSON.stringify(data));
+};
+
+// XMLHTTPRequest - 이메일 보내기 요청
+function sendRequest(input_customer_email) {
+    let csrftoken = getCookie('csrftoken');
+    const xhr = new XMLHttpRequest();
+    xhr.open("POST", "/portals/123/inquiry/email_auth".replace(/123/, portal_id.toString()));
+    xhr.setRequestHeader('X-CSRFToken', csrftoken);
+    xhr.setRequestHeader('Content-type', 'application/json');
+    const data = {
+      email: input_customer_email,
+      category_id: sessionStorage.getItem('category_id')
+    };
+    xhr.onreadystatechange = function() {
+      if(xhr.readyState == 4 && xhr.status == 200) {
+        // 성공
+        alert("The authentication email has been sent.");
+        // 첫번째 모달 숨기기
+        closeFirstModal();
+        openSecondModal();
+        document.getElementById("customer_email_auth_2nd").innerHTML = input_customer_email;
+      } else if (xhr.readyState == 4 && xhr.status == 401) {
+        helpTextEmail(false);
+      } else if (xhr.readyState == 4 && xhr.status == 500) {
+        helpTextEmail(500);
+      } else if (xhr.readyState == 4 && xhr.status == 429) {
+        const response = JSON.parse(xhr.responseText);
+        if (response.message === 'email_send_limit_exceeded') {
+          second_form.style.display = 'none';
+          openModalWithEmail(input_customer_email);
+          helpTextEmail(8114);
+        } else {
+          helpTextEmail(500);
+        }
+      }
+   };
+    xhr.send(JSON.stringify(data));
+};
+
+// csrf-token 을 해당 브라우저 쿠키에서 가져온다.
+function getCookie(name) {
+    var cookieValue = null;
+    if (document.cookie && document.cookie !== '') {
+        var cookies = document.cookie.split(';');
+        for (var i = 0; i < cookies.length; i++) {
+            var cookie = cookies[i].trim();
+            if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                break;
+            }
+        }
+    }
+    return cookieValue;
+};
+
+// animation pop-up, down
+function openAnimationPopUp(container){
+  setTimeout(function () {
+    email_authentication_modal_obj.classList.remove('fade_in');
+    container.classList.remove('move_up');
+  }, 300);
+  email_authentication_modal_obj.style.display = 'block';
+  email_authentication_modal_obj.classList.toggle('fade_in');
+  container.classList.toggle('move_up');
+}
+
+function closeAnimationPopUp(container, modal){
+  setTimeout(function () {
+    modal.style.display = 'none';
+    modal.classList.remove('fade_out');
+    container.classList.remove('move_down');
+  }, 300);
+  modal.classList.toggle('fade_out');
+  container.classList.toggle('move_down');
+}
+
+</script>
+
+
+
+
+    <div id="onion_portal_loading" class="hide"></div>
+    <footer class="oq_portal_top_line portal_footer fr-view oq_portal_footer_color">
+      <div class="oq_portal_width" style="display: flex; height: 100%;">
+        <div style="flex: 1; margin: 15px 0 15px 0;">
+        
+        <div class="portal_footer_brand"><a href="/portals/3294" class="oq_portal_link_color">締造者：放逐之境</a></div>
+        
+        
+        <!--  portal 하단 텍스트 추가 -->
+        
+        <style>
+          p {
+            margin: 0 0 0 0;
+            padding-bottom: 0.5em;
+          }
+          div.portal_footer_text.multiline  a {color: #1a1a1c;}
+          div.portal_footer_text.multiline a:hover {color: #1a1a1c;}
+          .ql-align-center {text-align: center;}
+          .ql-align-right {text-align: right;}
+          .ql-align-left {text-align: left;}
+          .ql-align-justify {text-align: justify;}
+        </style>
+        <div class="portal_footer_text multiline">
+          <div class="portal_footer_text_inner" style="color:#1a1a1c; width: 100%; white-space: normal !important;">
+            <p><br/></p><p><a href="https://account.drimage.com/zh-tw/policies/terms-of-service" target="_blank"><strong>服務條款</strong></a> | <a href="https://account.drimage.com/zh-tw/policies/privacy-policy" target="_blank"><strong>隱私權政策</strong></a> | <a href="https://account-qa.pub-dev.hybegames.io/zh-tw/policies/service/1009/operation-policy" target="_blank"><strong>遊戲管理規章</strong></a> | <a href="https://astra.hybeim.com/zh-tw/policy/communitypolicy" target="_blank"></a> <a href="https://account-qa.pub-dev.hybegames.io/zh-tw/policies/service/1009/fan-contents-guide" target="_blank"><strong>創作說明</strong></a> | <a href="https://account-qa.pub-dev.hybegames.io/zh-tw/policies/service/1009/event-policy" target="_blank"><strong>活動規範</strong></a></p><p>DRIMAGE Co., Ltd. ｜ 代表：Wooyong Chung ｜ 首爾特別市江南區德黑蘭路108街42，2樓(大峙洞，MDM大樓) ｜ 營業登記編號： 843-86-02224</p><p>通訊販售業申報號碼： 第2022-首爾江南-01792號 ｜ 公司代表號：02-568-1277 ｜ E-mail: architect_support@drimage.com</p><p>©2025. Aqua Tree, Inc. Published by DRIMAGE.</p>
+          </div>
+        </div>
+        
+      </div>
+
+
+          </div>
+    </footer>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/jquery-3.2.1.min.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/toastr.min.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/src/js/onion/onion.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/onion/portals.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/popper.min.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/tooltip.min.js"></script>
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/initial.min.js"></script>
+    <script type="text/javascript">
+      $(document).ready(function () {
+        var btnColor = "#1a1a1c";
+        $("img[data-name]").initial({backColor: btnColor});
+
+        // 프로필 드롭다운 클릭 열림 관리
+        $(document).on("click", ".portal-profile-toggle", function (event) {
+          event.stopPropagation();
+
+          const toggleButton = $(this);
+          const dropdown = toggleButton.closest(".dropdown");
+          const isOpen = !dropdown.hasClass("is-open");
+
+          dropdown.toggleClass("is-open", isOpen);
+          toggleButton.attr("aria-expanded", isOpen);
+        });
+
+        // 프로필 드롭다운 외부 클릭 닫힘 관리
+        $(document).on("click", function (event) {
+          if (!$(event.target).closest("#enduser_auth_header .dropdown").length) {
+            $("#enduser_auth_header .dropdown")
+              .removeClass("is-open")
+              .find(".portal-profile-toggle")
+              .attr("aria-expanded", "false");
+          }
+        });
+
+        // 포털 inquiry button, enduser 해더 부분 ajax 호출
+        $.ajax({
+          url: "/portals/api/portal/headers/html/3294",
+          method: "get",
+          success: function (result) {
+            if (result.ok) {
+              $("#inquiry_button_header").html(result.body.inquiry_template)
+              $("#enduser_auth_header").html(result.body.enduser_auth_template)
+            }
+          }
+        })
+      })
+    </script>
+    
+    
+    <script type="text/javascript" src="https://static.oqupie.com/assets/js/fine-uploader.min.js"></script>
+    
+<script type="text/template" id="qq-template">
+  <div class="qq-uploader-selector qq-uploader qq-gallery qq-ticket-attachment-uploader" qq-drop-area-text="">
+    <div class="qq-upload-drop-area-selector qq-upload-drop-area" qq-hide-dropzone>
+      <span class="qq-upload-drop-area-text-selector"></span>
+    </div>
+    <span class="qq-drop-processing-selector qq-drop-processing">
+      <span>Processing dropped files...</span>
+      <span class="qq-drop-processing-spinner-selector qq-drop-processing-spinner"></span>
+    </span>
+    <ul class="qq-upload-list-selector qq-upload-list" style="overflow-x: hidden;" role="region" aria-live="polite" aria-relevant="additions removals">
+      <li style="height: auto; margin: 0 10px 20px 10px;">
+        <span role="status" class="qq-upload-status-text-selector qq-upload-status-text"></span>
+        <div class="qq-progress-bar-container-selector qq-progress-bar-container">
+          <div role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" class="qq-progress-bar-selector qq-progress-bar"></div>
+        </div>
+        <div class="qq-thumbnail-wrapper">
+          <img class="qq-thumbnail-selector" qq-max-size="120" qq-server-scale>
+        </div>
+        <button type="button" class="qq-upload-cancel-selector qq-upload-cancel" style="padding: 0;">&times;</button>
+        <div class="qq-file-info">
+          <div class="qq-file-name">
+            <span class="qq-upload-file-selector qq-upload-file"></span>
+            <span class="qq-edit-filename-icon-selector" aria-label="Edit filename"></span>
+          </div>
+          <input type="text" class="qq-edit-filename-selector qq-edit-filename" tabindex="0">
+          <span class="qq-upload-size-selector qq-upload-size"></span>
+          <button type="button" class="qq-btn qq-upload-delete-selector qq-upload-delete">
+            <span class="qq-btn" style="font-size: 15px; color: #929292;">刪除</span>
+          </button>
+        </div>
+      </li>
+    </ul>
+    <div class="qq-upload-instructions">
+      <div>點擊或拖放檔案到此處</div>
+      <div>每個檔案最大上傳大小為30MB。</div>
+    </div>
+  </div>
+</script>
+
+    
+
+    
+
+  <script type="text/javascript" src="https://static.oqupie.com/dist/main-020603dceb3ae7fa93e0.js"></script>
+
+
+
+    <script type="text/javascript">
+
+      var decodeEntities = (function() {
+        var element = document.createElement('div');
+
+         function decodeHTMLEntities (str) {
+           if(str && typeof str === 'string') {
+             // strip script/html tags
+             str = str.replace(/<script[^>]*>([\S\s]*?)<\/script>/gmi, '');
+             str = str.replace(/<\/?\w(?:[^"'>]|"[^"]*"|'[^']*')*>/gmi, '');
+             element.innerHTML = str;
+             str = element.textContent;
+             element.textContent = '';
+           }
+          return str;
+         }
+
+      return decodeHTMLEntities;
+      })();
+
+    
+
+    // fine uploader
+    var FUploader;
+
+    // 첨부파일 전송중 여부
+    var UploadingAttachFile = false;
+
+    // 문의하기 성공 여부
+    var IsSuccessInquiry = false;
+
+    // onLoad
+    jQuery(function($) {
+        // url parameter에 type값이 있으면 문의유형 값 변경
+        var categoryType = '';
+
+        if (categoryType !== "-1") {
+            // 들어온 type값이 없는 경우 고려
+            var categoryId = $("#category_id");
+
+            for (var i=0; i< categoryId.children('option').length; i++) {
+                if (categoryId.children('option')[i].value === categoryType) {
+                    categoryId.val(categoryType);
+                    categoryId.change();
+                    break;
+                }
+            }
+        }
+
+        if (checkMobile()) {
+            $("#mobile_yn").val("Y");
+        }
+
+        // 입력내용 변경 시 오류 메시지 제거
+        $("input, select").change(function(event) {
+            hideInputError($(event.target));
+        });
+
+        // 보내기
+        $("#btn_submit_inquiry").click(function() {
+          let isValidationError = false;
+          let eId;
+          let eVal;
+          let eType;
+          let eCustomerEmail;
+
+          // 입력항목 오류 메시지 숨김
+            $("#inquiry_input_item div.portal_inquiry_input_messge").remove();
+
+            // 입력항목 확인
+            $("#inquiry_input_item input[data-require='Y'], select[data-require='Y'], textarea[data-require='Y']").each(function(index, element) {
+                eId = $(element).attr("id");
+                eVal = $(element).val();
+
+                if (eId == "category_id") {               // 유형
+                    if (!eVal) {
+                      let eValGroupId = $('#category_group_id').attr("id");
+                      let eValGroupVal = $('#category_group_id').val();
+                      if(!eValGroupVal) {
+                        isValidationError = true;
+                        // Translators: 문의 유형을 선택하세요.
+                        showInputError(eValGroupId, "請選擇諮詢類型");
+                        return false;
+                      }
+                    }
+                } else if (eId == "customer_name") {      // 성명
+                    // 공백 제거
+                    eVal = $.trim(eVal);
+                    $(element).val(eVal);
+
+                    if (eVal == "") {
+                        isValidationError = true;
+                        // Translators: 필수 입력항목 입니다.
+                        showInputError(eId, "為必填項。");
+                        return false;
+                    }
+                } else if (eId == "customer_email") {     // 이메일 주소
+                  eCustomerEmail = eVal;
+                    if (eVal == "") {
+                        isValidationError = true;
+                        // Translators: 필수 입력항목 입니다.
+                        showInputError(eId, "為必填項。");
+                        return false;
+                    } else {
+                      if (!isValidEmail(eVal)) {
+                        isValidationError = true;
+                        // Translators: 유효한 이메일 주소를 입력해주세요.
+                        showInputError(eId, "郵箱地址錯誤。");
+                        return false;
+                      }
+                    }
+                } else if (eId == "customer_nickname") {  // 닉네임
+                    // 공백 제거
+                    eVal = $.trim(eVal);
+                    $(element).val(eVal);
+
+                    if (eVal == "") {
+                        isValidationError = true;
+                        // Translators: 필수 입력항목 입니다.
+                        showInputError(eId, "為必填項。");
+                        return false;
+                    }
+                } else if (eId == "ticket_subject") {     // 문의 제목
+                    // 공백 제거
+                    eVal = $.trim(eVal);
+                    $(element).val(eVal);
+
+                    if (eVal == "") {
+                        isValidationError = true;
+                        // Translators: 필수 입력항목 입니다.
+                        showInputError(eId, "為必填項。");
+                        return false;
+                    }
+                } else if (eId == "ticket_contents") {    // 문의 내용
+                    // 공백 제거
+                    eVal = $.trim(eVal);
+                    $(element).val(eVal);
+
+                    if (eVal == "") {
+                        isValidationError = true;
+                        // Translators: 필수 입력항목 입니다.
+                        showInputError(eId, "為必填項。");
+                        return false;
+                    }
+                } else {
+                    if (element.tagName.toLowerCase() == "select") {
+                        if (!eVal) {
+                            isValidationError = true;
+                            // Translators: 필수 선택항목 입니다.
+                            showInputError(eId, "為必選項。");
+                            return false;
+                        }
+                    } else {
+                        eType = $(element).attr("type");
+
+                        if (eType == "checkbox") {
+                            if (!$(element).is(":checked")) {
+                                isValidationError = true;
+                                // Translators: 필수 선택항목 입니다.
+                                showInputError(eId, "為必選項。");
+                                return false;
+                            }
+                        } else if (eType == "radio") {
+                            eVal = $("input:radio[name='" + $(element).attr("name") + "']:checked").val();
+                            if (!eVal) {
+                                isValidationError = true;
+                                // Translators: 필수 선택항목 입니다.
+                                showInputError(eId, "為必選項。");
+                                return false;
+                            }
+                        } else {
+                            // 공백 제거
+                            eVal = $.trim(eVal);
+                            $(element).val(eVal);
+
+                            if (eVal == "") {
+                                isValidationError = true;
+                                // Translators: 필수 입력항목 입니다.
+                                showInputError(eId, "為必填項。");
+                                return false;
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 입력항목에 오류가 있을 때
+            if (isValidationError) {
+                return;
+            } else {
+              // button 실행중 표시
+              $("#btn_submit_inquiry").button("loading");
+              $.ajax({
+                method: "post",
+                url: "/portals/api/finder/email",
+                data: JSON.stringify({
+                  email_addr: eCustomerEmail
+                }),
+                dataType: 'json',
+                global: false,
+                success: function (result) {
+                  if (result.ok == false) {
+                    isValidationError = true;
+                    // Translators: 메일주소가 올바르지 않습니다.
+                    showInputError("customer_email", "郵箱地址錯誤。");
+                    return false;
+                  } else {
+                    // 첨부파일이 전송중 일 때, 문의하기 불가
+                    if (UploadingAttachFile) {
+                        return;
+                    }
+
+                    // 문의하기
+                    $("#action").val("submit");
+
+        
+                    document.getElementById("customer_email").disabled = false;
+                    document.getElementById("category_id").disabled = false;
+                    // 문의하기 실행
+                    $.ajax({
+                        url: "/portals/3294/inquiry",
+                        type: "post",
+                        data: $("#frm_inquiry").serialize(),
+                        global: false,
+                        success: function(result) {
+                            if (result.err_yn == "N") { // 성공 시, 입력항목 초기화 및 메시지 출력
+                                IsSuccessInquiry = true;
+                                $("#category_id").val("").change();
+                                // Translators: 문의가 성공적으로 접수되었습니다.
+                                showPortalMessageModal("已成功提交諮詢", true);
+                            } else {                                                  // 실패 시
+                                // Translators: 죄송합니다. 문의를 등록하지 못했습니다.
+                                var errMsg = "抱歉，未能提交諮詢";
+                                if (result.err_msg) {
+                                    errMsg = result.err_msg;
+                                }
+                                showPortalMessageModal(errMsg, false); // 메시지 출력
+                            }
+
+                            // button 실행중 표시 중단
+                            $("#btn_submit_inquiry").button("reset");
+                        },
+                        error: function(error) {
+                            // button 실행중 표시 중단
+                            $("#btn_submit_inquiry").button("reset");
+                        }
+                    });
+        
+
+                  }
+                },
+                error: function (error) {
+                  isValidationError = true;
+                  // Translators: 메일주소가 올바르지 않습니다.
+                  showInputError("customer_email", "郵箱地址錯誤。");
+                  // button 실행중 표시 중단
+                  $("#btn_submit_inquiry").button("reset");
+
+                  return false;
+                }
+              })
+
+            }
+
+        });
+
+
+        // 메시지 출력 modal 창 닫는 즉시 호출
+        $("#portal_inquiry_message_modal").on("hide.bs.modal", function(e) {
+            if (IsSuccessInquiry) {
+                location.href = "/portals/3294";
+            }
+        });
+
+    });
+
+
+    // fine uploader 초기화
+    function initTicketFineUploader() {
+        var csrfMiddlewareToken = document.forms["frm_upload"].csrfmiddlewaretoken.value;
+        FUploader = new qq.FineUploader({
+            element: document.getElementById("fine-uploader"),
+            request: {
+                endpoint: "/portals/3294/upload"
+            },
+            deleteFile: {
+                enabled: true,
+                endpoint: "/upload/delete",
+                method: "POST",
+                params: {"csrfmiddlewaretoken": csrfMiddlewareToken}
+            },
+            form: {
+                element: "frm_upload",
+                autoUpload: true
+            },
+            thumbnails: {
+                placeholders: {
+                    waitingPath: "https://static.oqupie.com/images/fineuploader/waiting.png",
+                    notAvailablePath: "https://static.oqupie.com/images/fineuploader/not_available.png"
+                }
+            },
+            validation: {
+                allowedExtensions: FileAllowedExtArray,
+                itemLimit: 10,
+                sizeLimit: 30 * 1024 * 1024
+            },
+            messages: {
+                
+                sizeError: "每個檔案最大上傳大小為30MB。",
+                
+                tooManyItemsError: "The maximum number of files that can be uploaded is ten.",
+                // Translators: 허용되지 않은 파일 형식 입니다.
+                typeError: "不允許的文件類型。"
+            },
+            showMessage: function(message) {
+                showPortalMessageModal(message, false);
+            },
+            extraButtons: [{
+                element: document.getElementById("btn_attach_fineuploader")
+            }],
+            callbacks: {
+                onSubmit: function(id, name) {
+                    // 전송 시작 시, 문의하기 불가 설정
+                    UploadingAttachFile = true;
+                },
+                onComplete: function(id, name, responseJSON, xhr) {
+                    if (responseJSON["success"]) {
+                        var saveFilename = responseJSON["newUuid"];
+                        addTicketFineuploaderAttachFile("frm_inquiry", id, name, saveFilename);
+                    }
+
+                    // 전송 완료 시, 문의하기 가능 설정
+                    UploadingAttachFile = false;
+                },
+                onDeleteComplete: function(id, xhr, isError) {
+                    deleteTicketFineuploaderAttachFile(id);
+                },
+                onCancel: function(id, name) {
+                    // 전송 취소 시, 문의하기 가능 설정
+                    UploadingAttachFile = false;
+                },
+                onError: function(id, name, errorReason, xhr) {
+                    if (xhr && errorReason) {
+                        showPortalMessageModal(errorReason, false);
+                    }
+                }
+            }
+        });
+    }
+
+    // fine uploader 첨부파일 정보 추가
+    function addTicketFineuploaderAttachFile(formName, id, docName, fileName) {
+        var formElement = $("#" + formName);
+        var docHtml = "<input type='hidden' name='attach_doc_name" + id + "' id='attach_doc_name" + id + "' value='" + docName + "' />";
+        var fileHtml = "<input type='hidden' name='attach_file_name" + id + "' id='attach_file_name" + id + "' value='" + fileName + "' />";
+
+        // 기존 정보가 있을 때 삭제
+        deleteTicketFineuploaderAttachFile(id);
+
+        // 첨부파일 정보 저장
+        formElement.append(docHtml);
+        formElement.append(fileHtml);
+
+        // 번호가 클때만 저장
+        var currAttachNum = $("#max_attach_num").val();
+        if ( (currAttachNum == "") || (currAttachNum - id < 0) ) {
+            $("#max_attach_num").val(id);
+        }
+    }
+
+    // fine uploader 첨부파일 정보 삭제
+    function deleteTicketFineuploaderAttachFile(id) {
+        if ($("#attach_doc_name" + id).length) {
+            $("#attach_doc_name" + id).remove();
+        }
+        if ($("#attach_file_name" + id).length) {
+            $("#attach_file_name" + id).remove();
+        }
+    }
+
+    // 문의 그룹 유형 변경
+    function changeInquiryCategoryGroup(event) {
+      let selected_idx = $(event.target).val();
+      const select_category_option = $("#category_id");
+
+      if(selected_idx.includes('group_')) {
+        // 문의 유형 설명 초기화
+        $("#category_comment").text("");
+
+        selected_idx = parseInt(selected_idx.replace('group_', ''));
+        select_category_option.show()
+        select_category_option.empty()
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(543 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23229",
+            text: decodeEntities("Apple Store")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23230",
+            text: decodeEntities("Google Store")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23231",
+            text: decodeEntities("PC/Web")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(545 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23235",
+            text: decodeEntities("Mobile")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23236",
+            text: decodeEntities("PC")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(544 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23233",
+            text: decodeEntities("活動")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "23234",
+            text: decodeEntities("兌換碼")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+        if(-1 == selected_idx) {
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: "Select detail type"
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+          select_category_option.append($('<option/>', {
+            value: "",
+            text: decodeEntities("")
+          }));
+        
+        }
+        clearInputForm();
+        // 보내기 버튼 숨김
+        $(".portal_inquiry_submit_button_container").addClass("hide");
+        
+      } else {
+        select_category_option.hide()
+        if(selected_idx != '-1') {
+          changeInquiryCategorySub(selected_idx);
+        } else {
+          clearInputForm();
+          // 보내기 버튼 숨김
+          $(".portal_inquiry_submit_button_container").addClass("hide");
+        }
+      }
+    }
+
+    function getCategoryGroupId(category_id) {
+      let category_group_id = -1
+      
+        
+      
+        
+      
+        
+      
+        
+        
+          if (23229 == category_id) {
+            category_group_id = parseInt(543);
+          }
+        
+          if (23230 == category_id) {
+            category_group_id = parseInt(543);
+          }
+        
+          if (23231 == category_id) {
+            category_group_id = parseInt(543);
+          }
+        
+        
+      
+        
+      
+        
+        
+          if (23235 == category_id) {
+            category_group_id = parseInt(545);
+          }
+        
+          if (23236 == category_id) {
+            category_group_id = parseInt(545);
+          }
+        
+        
+      
+        
+        
+          if (23233 == category_id) {
+            category_group_id = parseInt(544);
+          }
+        
+          if (23234 == category_id) {
+            category_group_id = parseInt(544);
+          }
+        
+        
+      
+        
+      
+        
+      
+        
+      
+      return category_group_id
+    }
+
+    // 문의 유형 변경
+    function changeInquiryCategory(event) {
+      // 보내기 버튼 숨김
+      $(".portal_inquiry_submit_button_container").addClass("hide");
+
+      // 문의 유형 설명 초기화
+      $("#category_comment").text("");
+
+      // 선택한 문의 유형
+      const categoryId = $(event.target).val();
+
+      if (categoryId) {   // 선택한 문의 유형이 있을 때
+            // 입력항목 초기화
+            clearInputForm();
+
+            // 문의항목 조회
+            $("#action").val("item");
+            let category_group_id = getCategoryGroupId(categoryId);
+            const select_category_option = $("#category_id");
+            const select_category_group_option = $("#category_group_id");
+            if (category_group_id > 0) {
+              select_category_option.show();
+              select_category_option.select().val(categoryId);
+              select_category_group_option.select().val("group_" + category_group_id);
+            } else {
+              select_category_group_option.select().val(categoryId);
+            }
+            // 전송
+            $.ajax({
+                url: "/portals/3294/inquiry",
+                type: "post",
+                data: $("#frm_inquiry").serialize(),
+                global: false,
+                success: function(result) {
+                    helpTextEmail(200);
+                    helpTextCode(200);
+                    if (result.email_auth) {
+                      portal_id = result.portal_id;
+                      sessionStorage.setItem('category_id', categoryId);
+                      if (result.customer_id != 'N') {
+                        // 회원이 이메일 보유, 모달창 띄우기
+                        openModalWithEmail(result.customer_email);
+                      } else {
+                        // 비회원 모달창 띄우기
+                        openModalWithoutEmail();
+                      }
+                    }
+                    if (result.redirect_url) {      // 로그인 필요 시 해당 URL 로 redirect
+                        confirmGo2LoginPage(result.redirect_url);
+                    } else if (result.item_html) {  // 반환 정보가 있을 때
+                        drawForm(result);
+                    }
+                },
+                error: function(error) {
+                  console.log('customer_inquiry Error', error)
+                }
+            });
+        } else {            // 선택한 문의 유형이 없을 때
+            // 입력항목 초기화
+            clearInputForm();
+        }
+    }
+
+    // 문의 유형 변경
+    function changeInquiryCategorySub(categoryId) {
+      // 보내기 버튼 숨김
+      $(".portal_inquiry_submit_button_container").addClass("hide");
+
+      // 문의 유형 설명 초기화
+      $("#category_comment").text("");
+      $("#category_id").val(categoryId);
+
+      // 선택한 문의 유형
+      if (categoryId) {   // 선택한 문의 유형이 있을 때
+            // 입력항목 초기화
+            clearInputForm();
+
+            // 문의항목 조회
+            $("#action").val("item");
+
+            // 전송
+            $.ajax({
+                url: "/portals/3294/inquiry",
+                type: "post",
+                data: $("#frm_inquiry").serialize(),
+                global: false,
+                success: function(result) {
+                    helpTextEmail(200);
+                    helpTextCode(200);
+                    if (result.email_auth) {
+                      portal_id = result.portal_id;
+                      sessionStorage.setItem('category_id', categoryId);
+                      if (result.customer_id != 'N') {
+                        // 회원이 이메일 보유, 모달창 띄우기
+                        openModalWithEmail(result.customer_email);
+                      } else {
+                        // 비회원 모달창 띄우기
+                        openModalWithoutEmail();
+                      }
+                    }
+                    if (result.redirect_url) {      // 로그인 필요 시 해당 URL 로 redirect
+                        confirmGo2LoginPage(result.redirect_url);
+                    } else if (result.item_html) {  // 반환 정보가 있을 때
+                        drawForm(result);
+                    }
+                },
+                error: function(error) {
+                  console.log('customer_inquiry Error', error)
+                }
+            });
+        } else {            // 선택한 문의 유형이 없을 때
+            // 입력항목 초기화
+            clearInputForm();
+        }
+    }
+
+
+    // 입력항목 오류 메시지 표시
+    function showInputError(id, msg) {
+      let parentElem = $("#" + id).parent();
+
+      parentElem.children(".portal_inquiry_input_messge").remove();
+      parentElem.append("<div class='oq_portal_text_color portal_inquiry_input_messge'>" + msg + "</div>");
+
+      $("#" + id).focus();
+    }
+
+    // 입력항목 오류 메시지 숨김
+    function hideInputError(element) {
+        element.parent().children(".portal_inquiry_input_messge").remove();
+    }
+
+    // 입력항목 초기화
+    function clearInputForm() {
+        // 유형별 문의항목 form 초기화
+        $("#inquiry_input_item").empty();
+
+        // form reset
+        // $("#frm_inquiry")[0].reset();
+
+        // 입력항목 오류 메시지 제거
+        // $("fieldset > div.portal_inquiry_input_messge").remove();
+
+        // 첨부파일 정보 초기화
+        var maxAttachNum = $("#max_attach_num").val();
+        if (maxAttachNum != "") {
+            maxAttachNum = parseInt(maxAttachNum);
+            for (var i = 0; i <= maxAttachNum; i++) {
+                deleteTicketFineuploaderAttachFile(i);
+            }
+        }
+        $("#max_attach_num").val("");
+
+        // fine uploader 초기화
+        // FUploader.reset();
+    }
+
+    // 메시지 출력 modal 창 표시
+    function showPortalMessageModal(msg, is_success) {
+        if (is_success){
+            $("#portal_inquiry_modal_icon").attr('class', 'icon-of-check5')
+            $("#portal_inquiry_modal_body_icon").attr('style', 'padding-right: 10px; font-size:30px;')
+        }
+        else{
+            $("#portal_inquiry_modal_icon").attr('class', 'icon-of-x')
+            $("#portal_inquiry_modal_body_icon").attr('style', 'background-color: #f3666c; font-size:45px;')
+        }
+
+        $("#portal_inquiry_message_modal_message").text(msg);
+        $("#portal_inquiry_message_modal").modal("show");
+    }
+
+    // 로그인 확인
+    function confirmGo2LoginPage(loginUrl) {
+        // Translators: 해당 문의를 작성하기 위해서는 로그인이 필요합니다.
+        const msg1 = "You need to log in to write this inquiry.";
+        // Translators: 로그인하시겠습니까?
+        const msg2 = "Would you like to log in?";
+
+        if (confirm(msg1 + '\n' + msg2)) {
+            location.href = loginUrl;
+        } else {
+            $("#category_id").val("");
+        }
+    }
+
+    function drawForm(result) {
+        // 문의 유형 설명 적용
+         if (result.category_comment) {
+             $("#category_comment").text(result.category_comment);
+         }
+
+         // atl=3,4 고객이 로그인한 경우에 대한 변수 설정
+         let isValidUser = false;
+         
+
+         // 유형별 문의항목 적용
+         $("#inquiry_input_item").empty().html(result.item_html);
+
+         // 기본값 설정
+         // atl=3,4 고객의 로그인 정보 중 input 유형에 해당하는 값 있으면 그 값을 채워준다.
+         // atl=3,4 고객 로그인 정보 없는데 sdk 추가정보 값이 있으면 그 값을 채워준다.
+         if ($("#customer_name").length) {
+             let sdkUserName = "";
+             let validUserName = "";
+             if(isValidUser && validUserName.length > 0) {
+               $("#customer_name").val(validUserName);
+               $("#customer_name").attr("readonly", true);
+             } else if (sdkUserName.length > 0 ) {
+               $("#customer_name").val(sdkUserName);
+               $("#customer_name").attr("readonly", true);
+             }
+         }
+        if ($("#customer_email").length) {
+             let validUserEmail = "";
+             if(isValidUser && validUserEmail.length > 0) {
+               $("#customer_email").val(validUserEmail);
+               $("#customer_email").attr("readonly", true);
+             }
+             // 이메일 필드의 경우 atl=3 유저가 추가연락처정보에 이메일 가지면 표시해줌.
+             else if ('') {
+               $("#customer_email").val("");
+             }
+             else {
+               $("#customer_email").val("");
+             }
+         }
+         if ($("#c_company_name").length) {
+             let company_name  = "";
+             let company_name_readonly  = "";
+             if (company_name) {
+               $("#c_company_name").val(company_name);
+               $("#c_company_name").attr("readonly", (company_name_readonly == "True"));
+             }
+         }
+         if ($("#c_company_id").length) {
+             let company_id  = "";
+             let company_id_readonly  = "";
+             if (company_id) {
+               $("#c_company_id").val(company_id);
+               $("#c_company_id").attr("readonly", (company_id_readonly == "True"));
+             }
+         }
+
+         // 첨부파일 항목이 있을 때, fine uploader 초기화
+         if ($("#fine-uploader").length) {
+             initTicketFineUploader();
+         }
+
+         // 보내기 버튼 표시
+         $(".portal_inquiry_submit_button_container").removeClass("hide");
+    }
+    </script>
+
+  </body>
+
+    
+    
+  
+
+</html>
