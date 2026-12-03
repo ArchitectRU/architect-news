@@ -82,17 +82,41 @@
     if (key) key.value = k;
     run(q, k, +(p.get('pg') || 1));
   }
+  function doSearch() {
+    var q = ($('#searchVal') || {}).value || '';
+    var k = ($('#searchKey') || {}).value || '';
+    var url = '?searchVal=' + encodeURIComponent(q) + '&searchKey=' + encodeURIComponent(k);
+    history.replaceState(null, '', url);
+    run(q, k, 1);
+  }
+  function isSearchTarget(el) {
+    if (!el) return false;
+    var form = el.closest ? el.closest('#searchForm') : null;
+    return !!form;
+  }
+  // Перехватываем раньше обработчиков сайта: submit, Enter и клик по кнопке.
+  document.addEventListener('submit', function (e) {
+    if (!isSearchTarget(e.target)) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    doSearch();
+  }, true);
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || !isSearchTarget(e.target)) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    doSearch();
+  }, true);
+  document.addEventListener('click', function (e) {
+    var f = e.target.closest ? e.target.closest('#searchForm') : null;
+    if (!f) return;
+    var isSubmit = e.target.closest('#searchBtn');
+    if (!isSubmit) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    doSearch();
+  }, true);
   document.addEventListener('DOMContentLoaded', function () {
     var form = $('#searchForm');
     if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var q = ($('#searchVal') || {}).value || '';
-      var k = ($('#searchKey') || {}).value || '';
-      var url = '?searchVal=' + encodeURIComponent(q) + '&searchKey=' + encodeURIComponent(k);
-      history.replaceState(null, '', url);
-      run(q, k, 1);
-    });
+    form.setAttribute('action', location.pathname);  // нативный submit не уводит с сайта
     form.addEventListener('reset', function () {
       setTimeout(function () { history.replaceState(null, '', location.pathname); setMode(false); }, 0);
     });
