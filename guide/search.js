@@ -44,7 +44,7 @@
     var v = viewEl(), total = state.list.length, pages = Math.max(1, Math.ceil(total / PER));
     if (state.page > pages) state.page = pages;
     var slice = state.list.slice((state.page - 1) * PER, state.page * PER);
-    var h = '<div class="search_result_header"><span>' + total + ' posts in total</span></div>';
+    var h = '<div class="search_result_header"><span>' + 'Всего постов: ' + total + '</span></div>';
     if (slice.length) {
       h += '<ul class="guide_list">';
       slice.forEach(function (it) {
