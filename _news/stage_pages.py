@@ -6,7 +6,8 @@ from pathlib import Path
 from shutil import copy2, copytree
 
 SITE = "https://architectru.github.io"
-HREF = re.compile(r'(?<![\w-])href="([^"]*)"')
+GUIDE_LINK = re.compile(r"""(?P<prefix>(?<![\w-])href\s*=\s*)(?P<quote>["'])(?P<url>.*?)(?P=quote)""")
+GUIDE_TAB = re.compile(r"""(?P<prefix>\blocation\.href\s*=\s*)(?P<quote>['"])(?P<url>[\w-]+\.html)(?P=quote)""")
 
 
 def redirect(path, route):
@@ -33,8 +34,9 @@ def stage(output, legacy):
         copytree(name, output / name)
 
     guides = output / "guide"
-    filenames = sorted((*guides.glob("guide-*.html"), *guides.glob("probability-*.html")))
+    filenames = sorted(path for path in guides.glob("*.html") if path.name != "index.html")
     guide_links = {path.name: path.stem.removeprefix("guide-") + "/" for path in filenames}
+    guide_destinations = {"index.html": "./", **guide_links}
     for path in (output / "index.html", *output.glob("patches/*/index.html"),
                  output / "coupons/index.html", guides / "index.html", *filenames):
         if path.name in guide_links:
@@ -50,14 +52,17 @@ def stage(output, legacy):
         html = path.read_text(encoding="utf-8")
         head_start = ""
         if path.parent == guides:
-            def guide_href(match):
-                href = match[1]
-                page, suffix = re.fullmatch(r'([^?#]*)(.*)', href).groups()
-                if href.startswith("#"):
-                    return f'href="{route}{href}"'
-                return f'href="{guide_links.get(page, "./" if page == "index.html" else page)}{suffix}"'
+            def replace_guide_link(match):
+                url = match["url"]
+                page, suffix = re.fullmatch(r"([^?#]*)(.*)", url).groups()
+                if url.startswith("#"):
+                    target = route + url
+                else:
+                    target = guide_destinations.get(page.removeprefix("./"), page) + suffix
+                return f'{match["prefix"]}{match["quote"]}{target}{match["quote"]}'
 
-            html = HREF.sub(guide_href, html)
+            html = GUIDE_LINK.sub(replace_guide_link, html)
+            html = GUIDE_TAB.sub(replace_guide_link, html)
             head_start = '<script defer src="/site.js"></script>'
             if path.name in guide_links:
                 head_start = '<base href="../">' + head_start
