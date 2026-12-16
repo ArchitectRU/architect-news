@@ -26,9 +26,11 @@ jobs:
       - run: python _news/build.py --refresh
       - name: Stage public files
         run: |
-          mkdir _public
-          cp index.html news.css .nojekyll _public/
-          cp -a patches coupons media guide img _public/
+          if [ "${{ github.event.repository.name }}" = "architect-news" ]; then
+            python _news/stage_pages.py _public --legacy
+          else
+            python _news/stage_pages.py _public
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _public

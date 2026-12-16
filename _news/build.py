@@ -117,10 +117,11 @@ def article(post_id, patch):
 def layout(title, body, prefix=""):
     return f"""<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{ESC(title)} · Architect RU</title><link rel="stylesheet" href="{prefix}news.css"></head>
+<title>{ESC(title)} · Architect RU</title><link rel="stylesheet" href="{prefix}news.css">
+<script defer src="{prefix}site.js"></script></head>
 <body><a class="skip" href="#main">К содержанию</a>
-<header><div class="wrap bar"><a class="brand" href="{prefix}index.html">ARCHITECT<span>RU</span></a>
-<nav aria-label="Навигация"><a href="{prefix}index.html">Патчи</a><a href="{prefix}coupons/index.html">Промокоды</a><a href="{prefix}guide/index.html">Гайд</a>
+<header><div class="wrap bar"><a class="brand" href="{prefix or './'}">ARCHITECT<span>RU</span></a>
+<nav aria-label="Навигация"><a href="{prefix or './'}">Патчи</a><a href="{prefix}coupons/">Промокоды</a><a href="{prefix}guide/">Гайд</a>
 <a href="https://boosty.to/littlegodyo">Русификатор</a></nav></div></header>
 {body}
 <footer class="wrap">Фанатский сайт Architect: Land of Exiles · Оригинальные материалы DRIMAGE</footer></body></html>
@@ -131,7 +132,7 @@ def card(post_id, patch, translated):
     visual = f'<img src="{ESC(cover)}" alt="" width="1280" height="720">' if cover else ""
     status = "Перевод готов" if translated else "Официальное объявление"
     summary = f'<p>{ESC(patch["summary"])}</p>' if patch.get("summary") else ""
-    return (f'<article class="card"><a href="patches/{post_id}/index.html">{visual}'
+    return (f'<article class="card"><a href="patches/{post_id}/">{visual}'
             f'<div><p class="meta">{patch["date"]} · {status}</p>'
             f'<h2>{ESC(patch["title"])}</h2>{summary}'
             '<span class="read">Читать патч →</span></div></a></article>')
@@ -150,7 +151,7 @@ def build(official, meta):
     links = []
     for post_id, patch in patches:
         source = f'{BASE}{UPDATES}/{post_id}'
-        heading = (f'<p><a href="../../index.html">← Все патчи</a></p><p class="meta">{patch["date"]}</p>'
+        heading = (f'<p><a href="../../">← Все патчи</a></p><p class="meta">{patch["date"]}</p>'
                    f'<h1>{ESC(patch["title"])}</h1><p class="intro">{ESC(patch.get("summary", ""))}</p>'
                    f'<p><a href="{source}">Оригинал на сайте игры ↗</a></p>')
         if post_id in meta["patches"]:
