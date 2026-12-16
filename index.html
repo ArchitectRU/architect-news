@@ -1,174 +1,21 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Architect: Land of Exiles — обновление 12/9 и русификатор 1.1.16</title>
-<meta name="description" content="Полный разбор обновления 12/9: сервер хайпасса (Hyper Boost), новые боссы Семени-реплики, Монолит плато Падающих звёзд и турнир кланов «Монолит». Перевод на русский.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Architect: Land of Exiles — обновление 12/9 и русификатор 1.1.16">
-<meta property="og:description" content="Полный разбор обновления 12/9: сервер хайпасса (Hyper Boost), новые боссы Семени-реплики, Монолит плато Падающих звёзд и турнир кланов «Монолит». Перевод на русский.">
-<meta property="og:image" content="img/banner.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131316'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23ffb854' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
-<style>
-:root{
-  --bg:#131316; --bg2:#1a1a1c; --panel:#202024; --line:#2e2f32;
-  --text:#f2f2f4; --muted:#9a9a9e; --accent:#ffb854; --accent2:#ff9500;
-  --radius:14px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);
-  font-family:Pretendard,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(255,184,84,.3)}
-a:hover{border-bottom-color:var(--accent)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-header.site{position:sticky;top:0;z-index:20;background:rgba(19,19,22,.92);
-  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header.site .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.brand{display:flex;flex-direction:column;line-height:1.1}
-.brand b{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--text)}
-.brand span{font-size:12px;color:var(--muted);letter-spacing:.04em}
-header.site nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
-header.site nav a{color:var(--muted);border:0}
-header.site nav a:hover{color:var(--accent)}
-.hero{border-bottom:1px solid var(--line);background:
-  radial-gradient(900px 320px at 15% 0%, rgba(255,184,84,.10), transparent 60%),
-  radial-gradient(700px 300px at 85% 20%, rgba(255,149,0,.06), transparent 60%),
-  linear-gradient(180deg,#17171b 0%, var(--bg) 100%)}
-.hero .inner{padding:54px 0 44px}
-.hero h1{font-size:clamp(26px,4vw,44px);margin:0 0 10px;letter-spacing:-.01em}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero .sub{color:var(--muted);font-size:16px;margin:0}
-.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.cta{margin:20px 0 0}
-.cta a{display:inline-block;background:var(--accent);color:#1a1a1c;font-weight:700;
-  padding:12px 24px;border-radius:10px;border:0;font-size:15px}
-.cta a:hover{background:var(--accent2)}
-.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;
-  padding:5px 13px;font-size:13px;color:var(--muted)}
-.chip b{color:var(--accent);font-weight:600}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:44px;padding-top:44px;padding-bottom:60px}
-@media(max-width:980px){.layout{grid-template-columns:1fr}.toc{display:none}.toc-link{display:none}}
-article h2{font-size:27px;margin:56px 0 18px;padding-left:14px;border-left:4px solid var(--accent)}
-article h2:first-of-type{margin-top:0}
-article h3{font-size:21px;margin:38px 0 12px;color:var(--text)}
-article h3 .mark{color:var(--accent);margin-right:8px}
-article h4{font-size:16px;margin:26px 0 8px;color:var(--accent);letter-spacing:.02em;font-weight:600}
-article p{margin:12px 0;color:#e6e6ea}
-article ul{margin:10px 0 14px;padding-left:22px}
-article li{margin:7px 0;color:#e6e6ea}
-article ul{list-style:none;padding-left:0}
-article li{position:relative;padding-left:22px}
-article li::before{content:"•";position:absolute;left:4px;top:-1px;color:var(--accent);
-  font-size:19px;line-height:1.55}
-figure{margin:26px 0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
-  overflow:hidden}
-figure img{width:100%;display:block}
-figcaption{padding:11px 16px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;
-  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{background:#26262b;color:var(--accent);font-weight:600;white-space:nowrap}
-tr:last-child td{border-bottom:0}
-blockquote{margin:18px 0;padding:14px 18px;background:var(--panel);border-left:3px solid var(--accent);
-  border-radius:0 var(--radius) var(--radius) 0;color:#dcdce0;font-style:italic}
-hr{border:0;border-top:1px solid var(--line);margin:34px 0}
-.toc{position:sticky;top:88px;align-self:start;font-size:14px;border-left:1px solid var(--line);padding-left:18px}
-.toc .t{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:11px;margin-bottom:10px}
-.toc a{display:block;color:var(--muted);border:0;padding:4px 0}
-.toc a:hover{color:var(--accent)}
-.toc a.h3{padding-left:14px;font-size:13px;opacity:.85}
-footer.site{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--muted);font-size:14px}
-footer.site .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
-@media(max-width:760px){
-  body{overflow-x:hidden}
-  article{min-width:0}
-  table{display:block;overflow-x:auto;max-width:100%}
-  th,td{white-space:normal;font-size:13.5px;padding:9px 10px}
-  .hero h1{font-size:30px}
-  .meta .chip{font-size:12px}
-}
-.top{position:fixed;right:22px;bottom:22px;background:var(--panel);border:1px solid var(--line);
-  color:var(--accent);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
-  text-decoration:none;font-size:18px}
-</style>
-</head>
-<body>
-<header class="site"><div class="wrap">
-  <div class="brand"><b>Architect</b><span>Land of Exiles · русификатор</span></div>
-  <nav><a href="https://boosty.to/littlegodyo">Boosty</a><a class="toc-link" href="#toc">Содержание</a></nav>
-</div></header>
-<section class="hero">
-  <div class="inner"><div class="wrap">
-    <h1>Обновление <em>12/9</em></h1>
-    <p class="sub">Сервер хайпасса · Боссы Семени-реплики · Монолит плато Падающих звёзд · Турнир кланов</p>
-    <div class="meta"><span class="chip"><b>09.12.2026</b></span>
-      <span class="chip">клиент <b>1.14.18</b></span>
-      <span class="chip">русификатор <b>1.1.16</b></span></div>
-    <p class="cta"><a href="https://boosty.to/littlegodyo">Скачать русификатор</a></p>
-  </div></div>
-</section>
-<div class="wrap layout">
-  <article><p>Привет!</p>
-<p>Architect: Land of Exiles — бесконечный мир, и мы продолжаем делать его ещё интереснее.</p>
-<p>9 декабря на серверы встанет новое обновление. Главное в нём — открытие сервера хайпасса (Hyper Boost): сверхбыстрая прокачка, отдельный рынок и щедрые награды для новичков и вернувшихся. А ещё — новые боссы Семени-реплики, четвёртое Царство войны за Монолит и возвращение кланового турнира. Ниже — всё, что вас ждёт.</p>
-<p><em>Время в тексте — серверное (UTC+8), это МСК+5.</em></p>
-<figure><img src="img/banner.jpg" alt="Обновление 12/9 — сервер хайпасса, новые боссы и Монолит плато Падающих звёзд" loading="lazy"><figcaption>Обновление 12/9 — сервер хайпасса, новые боссы и Монолит плато Падающих звёзд</figcaption></figure>
-<h2 id="новый-контент">Новый контент</h2>
-<h3 id="открывается-сервер-хайпасса-hyper-boost"><span class="mark">■</span>Открывается сервер хайпасса (Hyper Boost)</h3>
-<ul><li>Приглашаем новых и вернувшихся Наследников, а также всех, кто мечтает начать с чистого листа, в путешествие, полное щедрых наград.</li><li>Период работы сервера: 9 декабря (ср) 18:00 — 24 февраля 2027 (ср) до техобслуживания (UTC+8).</li><li>С 10 февраля, за две недели до закрытия сервера, создание новых персонажей на сервере хайпасса будет ограничено.</li></ul>
-<figure><img src="img/benefits.jpg" alt="Сервер хайпасса — ключевые преимущества" loading="lazy"><figcaption>Сервер хайпасса — ключевые преимущества</figcaption></figure>
-<h4>&lt;Ключевые преимущества&gt;</h4>
-<ul><li><strong>Сундук поддержки развития:</strong> ровная прокачка с эксклюзивным сундуком, в котором есть ключевые предметы развития, включая эликсиры усиления.</li><li><strong>Основные материалы развития:</strong> в щедрых количествах выдадут материалы для систем развития — артефакты (OOParts), Тюнинг и другое.</li><li><strong>Пошаговые задания-гиды:</strong> изучайте контент шаг за шагом — боссы Разлома, Арена и другое — и получайте награды по пути.</li><li><strong>Эксклюзивные награды за испытания:</strong> сверхбыстрая прокачка через испытания хайпасса, которые щедро награждают за достижение этапов.</li></ul>
-<h4>&lt;Правила сервера&gt;</h4>
-<ul><li>Сервер хайпасса работает с отдельным рынком (Marketplace) и не связан с рынком существующих серверов.</li><li>С учётом разницы в развитии между серверами Поле боя Бездны на сервере хайпасса работает отдельно.</li><li>Даже когда для обычных серверов откроется перенос, сервер хайпасса в нём участвовать не будет.</li></ul>
-<h4>&lt;Испытания хайпасса&gt;</h4>
-<ul><li>Совместная хроника сервера</li><li>Добавят шесть (6) совместных хроник сервера хайпасса. Награды получают все Наследники сервера при достижении рубежа этапа.</li><li>Внутри — достижения «первый на сервере», которые можно взять вместе: победа над новыми боссами, звёздные ранги питомца, получение священных реликвий.</li><li>Личная хроника сервера</li><li>Добавят пять (5) личных хроник сервера хайпасса. Имя Наследника, который первым на сервере достигнет рубежа, навсегда останется в хронике — вместе с особыми наградами.</li><li>Здесь разные испытания — от победы над боссами до уровня клана, — чтобы доказать место среди сильнейших Наследников сервера.</li><li>Испытания-задания</li><li>Откроются три (3) новые категории испытаний: по уровню, по боевой мощи и по контенту. Так можно шаг за шагом расти на сервере хайпасса.</li><li>За выполнение каждого условия дают щедрые награды, которые помогают расти и путешествовать без задержек.</li></ul>
-<figure><img src="img/chest.jpg" alt="Сундук поддержки развития хайпасса" loading="lazy"><figcaption>Сундук поддержки развития хайпасса</figcaption></figure>
-<h4>&lt;Сундук поддержки развития хайпасса&gt;</h4>
-<ul><li>Сундук поддержки развития хайпасса открывается при достижении определённых уровней — оттуда и забирают награды.</li><li>Сундуки трёх видов: поддержка снаряжения, поддержка расходников и сундук Башни гигантов. Открытие одного выдаёт сундук следующего этапа.</li><li>В каждом — снаряжение под текущий уровень и полезные предметы для путешествия.</li></ul>
-<figure><img src="img/events.jpg" alt="События сервера хайпасса" loading="lazy"><figcaption>События сервера хайпасса</figcaption></figure>
-<h4>&lt;Эксклюзивные события сервера хайпасса&gt;</h4>
-<ul><li><strong>Дроп удачи хайпасса</strong></li><li>Охота на монстров в Заброшенных землях, Башне гигантов и на Поле боя Бездны на сервере хайпасса даёт до 20 билетов розыгрыша удачи в день.</li><li><strong>Розыгрыш удачи хайпасса</strong></li><li>Пул розыгрыша обновляется каждые 3 дня. Обязательно используйте билеты, добытые на охоте, — так можно получить костюм до 4★.</li></ul>
-<h4>&lt;Перенос с сервера хайпасса&gt;</h4>
-<ul><li>Персонажи, которые не пройдут условия к закрытию сервера, будут удалены, поэтому внимательно изучите детали ниже.</li><li>Когда период работы сервера закончится, доступ к нему закроется, а поднятых персонажей нужно будет перенести на обычный сервер.</li><li>Персонажи, достигшие 70-го уровня и выполнившие все испытания хайпасса, смогут вручную выбрать обычный сервер для переноса.</li><li>Персонажи 51-го уровня и выше, которых не перенесли вручную в период переноса, будут автоматически перенесены на случайный обычный сервер.</li><li>Персонажи 50-го уровня и ниже к переносу не допускаются и будут удалены при закрытии сервера.</li><li>Исключение — персонажи, которые покупали платные товары на сервере хайпасса: их не удалят, а автоматически перенесут на случайный сервер.</li></ul>
-<h3 id="боссы-семени-реплики-расширяются-до-группы-ii"><span class="mark">■</span>Боссы Семени-реплики расширяются до Группы II</h3>
-<ul><li>Боссы Семени-реплики расширятся до Группы II: добавят пять новых боссов.</li><li>Падший Мушугал</li><li>Кирджур Оползень</li><li>Шагрика, Жнец внутренностей</li><li>Эрешианна, Железная королева</li><li>Сахарнугал, Король песков</li></ul>
-<figure><img src="img/bosses.jpg" alt="Новые боссы Группы II" loading="lazy"><figcaption>Новые боссы Группы II</figcaption></figure>
-<h3 id="открывается-4-е-царство-войны-за-монолит-монолит-плато-падаю"><span class="mark">■</span>Открывается 4-е Царство войны за Монолит — «Монолит плато Падающих звёзд»</h3>
-<ul><li>Активация баффа «Монолит плато Падающих звёзд» даёт следующие эффекты:</li><li>Скорость атаки +7%</li><li>Скорость применения навыков +5%</li><li>Скорость передвижения +10%</li><li>Урон по боссам +5%</li><li>Получаемый урон от боссов −5%</li></ul>
-<figure><img src="img/monolith.jpg" alt="Монолит плато Падающих звёзд" loading="lazy"><figcaption>Монолит плато Падающих звёзд</figcaption></figure>
-<h3 id="клановый-турнир-монолит-возвращается"><span class="mark">■</span>Клановый турнир «Монолит» возвращается</h3>
-<ul><li>На сервере хайпасса клановый турнир «Монолит» проводиться не будет.</li><li>Турнир пройдёт с 12 декабря (сб) по 13 декабря (вс).</li><li>Кланы-участники определятся по суммарной боевой мощи всех участников клана на 9 декабря (ср) 22:59:59 (UTC+8).</li><li>Список кланов-участников объявят в отдельном уведомлении.</li><li>Следить за ходом турнира в своём регионе можно в меню «Клановый турнир» на главном экране.</li><li>Подробное расписание — в <a href="https://architectgb.drimage.com/en/news/notice/7261">уведомлении о клановом турнире «Монолит»</a>.</li></ul>
-<table><thead><tr><th>Категория</th><th>Детали</th></tr></thead><tbody><tr><td>Кланы-участники</td><td><strong>32 лучших клана</strong> на всех серверах по суммарной боевой мощи клана</td></tr><tr><td>Раунд 32</td><td>12.12.2026 (сб) 21:30 — 22:00 (UTC+8)</td></tr><tr><td>Раунд 16</td><td>12.12.2026 (сб) 22:30 — 23:00 (UTC+8)</td></tr><tr><td>Четвертьфинал</td><td>12.12.2026 (сб) 23:30 — 13.12.2026 (вс) 00:00 (UTC+8)</td></tr><tr><td>Полуфинал</td><td>13.12.2026 (вс) 21:30 — 22:00 (UTC+8)</td></tr><tr><td>Матч за 3-е место</td><td>13.12.2026 (вс) 22:30 — 23:00 (UTC+8)</td></tr><tr><td>Финал</td><td>13.12.2026 (вс) 23:30 — 14.12.2026 (пн) 00:00 (UTC+8)</td></tr></tbody></table>
-<h2 id="улучшения-и-изменения">Улучшения и изменения</h2>
-<h3 id="текущий-сезон-арены-подходит-к-концу"><span class="mark">■</span>Текущий сезон Арены подходит к концу</h3>
-<ul><li>Подробности о расписании следующего сезона объявят отдельным уведомлением позже.</li></ul>
-<h2 id="исправления">Исправления</h2>
-<ul><li><strong>[Аномальное вторжение]</strong> Из обучения «Аномального вторжения» убрали текст о полном восстановлении HP.</li><li><strong>[Люминари]</strong> Исправлена ошибка, из-за которой разбор Люминари работал неправильно.</li><li><strong>[Врата испытаний]</strong> Названия врат испытаний в Искажённом Элизиуме приведут к номерам — так же, как на остальной карте.</li><li><strong>[Клан]</strong> Исправлена ошибка, из-за которой награды клановых экспедиций, отправленные в хранилище клана, появлялись в инвентаре.</li><li><strong>[Царство]</strong> Исправлен неестественный рельеф в области «Туманное озеро» в Искажённом Элизиуме.</li><li><strong>[Поле боя Бездны]</strong> Исправлено отображение уровня усиления в инвентаре при покупке усиленного снаряжения у продавца на том же сервере или при отмене продажи на Поле боя Бездны.</li><li>Это была только ошибка отображения — сам уровень усиления применялся корректно.</li></ul>
-<h2 id="события">События</h2>
-<table><thead><tr><th>Событие</th><th>Период</th><th>Уведомление</th></tr></thead><tbody><tr><td><strong>Книга ежедневного входа в честь запуска сервера хайпасса!</strong></td><td>9.12.2026 (ср) после ТО — 23.12.2026 (ср) 02:59 (UTC+8)</td><td><a href="https://architectgb.drimage.com/en/event/event/ing/view/7301">Перейти</a></td></tr><tr><td><strong>Особые задания в честь запуска сервера хайпасса</strong></td><td>9.12.2026 (ср) после ТО — 30.12.2026 (ср) 02:59 (UTC+8)</td><td><a href="https://architectgb.drimage.com/en/event/event/ing/view/7300">Перейти</a></td></tr><tr><td><strong>Зимний фестиваль костей / Зимний дроп костей</strong></td><td>9.12.2026 (ср) после ТО — 23.12.2026 (ср) 02:59 (UTC+8)</td><td><a href="https://architectgb.drimage.com/en/event/event/ing/view/7304">Перейти</a></td></tr><tr><td><strong>Благодать Сикарада!</strong></td><td>9.12.2026 (ср) после ТО — 23.12.2026 (ср) 02:59 (UTC+8)</td><td><a href="https://architectgb.drimage.com/en/event/event/ing/view/7302">Перейти</a></td></tr><tr><td><strong>Дроп удачи хайпасса</strong></td><td>9.12.2026 (ср) после ТО — 30.12.2026 (ср) до ТО</td><td><a href="https://architectgb.drimage.com/en/event/event/ing/view/7305">Перейти</a></td></tr><tr><td><strong>Розыгрыш удачи хайпасса</strong></td><td>9.12.2026 (ср) после ТО — 30.12.2026 (ср) до ТО</td><td><a href="https://architectgb.drimage.com/en/event/event/ing/view/7305">Перейти</a></td></tr></tbody></table>
-<ul><li>Дроп удачи хайпасса и розыгрыш удачи хайпасса проводятся только на сервере хайпасса.</li></ul>
-<h2 id="анонс-новых-товаров">Анонс новых товаров</h2>
-<p><a href="https://architectgb.drimage.com/en/news/update/7306">Смотреть анонс новых товаров</a></p>
-<figure><img src="img/final.jpg" alt="Спасибо, что играете с нами" loading="lazy"><figcaption>Спасибо, что играете с нами</figcaption></figure></article>
-  <aside class="toc" id="toc"><div class="t">Содержание</div><a href="#новый-контент">Новый контент</a>
-<a class="h3" href="#открывается-сервер-хайпасса-hyper-boost">Открывается сервер хайпасса (Hyper Boost)</a>
-<a class="h3" href="#боссы-семени-реплики-расширяются-до-группы-ii">Боссы Семени-реплики расширяются до Группы II</a>
-<a class="h3" href="#открывается-4-е-царство-войны-за-монолит-монолит-плато-падаю">Открывается 4-е Царство войны за Монолит — «Монолит плато Падающих звёзд»</a>
-<a class="h3" href="#клановый-турнир-монолит-возвращается">Клановый турнир «Монолит» возвращается</a>
-<a href="#улучшения-и-изменения">Улучшения и изменения</a>
-<a class="h3" href="#текущий-сезон-арены-подходит-к-концу">Текущий сезон Арены подходит к концу</a>
-<a href="#исправления">Исправления</a>
-<a href="#события">События</a>
-<a href="#анонс-новых-товаров">Анонс новых товаров</a></aside>
-</div>
-<footer class="site"><div class="wrap">
-  <div>Русификатор Architect: Land of Exiles · <a href="https://boosty.to/littlegodyo">boosty.to/littlegodyo</a></div>
-  <div>Неофициальный фанатский перевод. Игра и права принадлежат DRIMAGE.</div>
-</div></footer>
-<a class="top" href="#" title="Наверх">↑</a>
-</body></html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обновления игры · Architect RU</title><link rel="stylesheet" href="news.css"></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<header><div class="wrap bar"><a class="brand" href="index.html">ARCHITECT<span>RU</span></a>
+<nav aria-label="Навигация"><a href="index.html">Патчи</a><a href="coupons/index.html">Промокоды</a><a href="guide/index.html">Гайд</a>
+<a href="https://boosty.to/littlegodyo">Русификатор</a></nav></div></header>
+<main id="main" class="wrap archive"><div class="heading"><h1>Обновления игры</h1></div><div class="cards"><article class="card"><a href="patches/7319/index.html"><img src="media/7319/02.webp" alt="" width="1280" height="720"><div><p class="meta">16.12.2026 · Перевод готов</p><h2>Праздник Хало</h2><p>Пятый этаж Башни гигантов, Жнец душ Калус, Агараш Разрушитель и второй сезон Арены.</p><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7307/index.html"><img src="media/7307/monolith.jpg" alt="" width="1280" height="720"><div><p class="meta">09.12.2026 · Перевод готов</p><h2>Запуск сервера хайпасса</h2><p>Новые мировые боссы и Монолит плато Падающих звёзд.</p><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7273/index.html"><img src="media/7273/elysium.jpg" alt="" width="1280" height="720"><div><p class="meta">02.12.2026 · Перевод готов</p><h2>Искажённый Элизиум</h2><p>Новая зона Царства 5, Тренировочная арена и Люминари.</p><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7242/index.html"><div><p class="meta">25.11.2026 · Официальное объявление</p><h2>Обновление от 25.11.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7220/index.html"><div><p class="meta">18.11.2026 · Официальное объявление</p><h2>Обновление от 18.11.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7190/index.html"><div><p class="meta">11.11.2026 · Официальное объявление</p><h2>Обновление от 11.11.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7161/index.html"><div><p class="meta">04.11.2026 · Официальное объявление</p><h2>Обновление от 04.11.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/7128/index.html"><div><p class="meta">28.10.2026 · Официальное объявление</p><h2>Обновление от 28.10.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/6919/index.html"><div><p class="meta">21.10.2026 · Официальное объявление</p><h2>Обновление от 21.10.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/6880/index.html"><div><p class="meta">14.10.2026 · Официальное объявление</p><h2>Обновление от 14.10.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/6811/index.html"><div><p class="meta">07.10.2026 · Официальное объявление</p><h2>Обновление от 07.10.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/6681/index.html"><div><p class="meta">30.09.2026 · Официальное объявление</p><h2>Обновление от 30.09.2026</h2><span class="read">Читать патч →</span></div></a></article>
+<article class="card"><a href="patches/6503/index.html"><div><p class="meta">23.09.2026 · Официальное объявление</p><h2>Обновление от 23.09.2026</h2><span class="read">Читать патч →</span></div></a></article></div></main>
+<footer class="wrap">Фанатский сайт Architect: Land of Exiles · Оригинальные материалы DRIMAGE</footer></body></html>

@@ -1,0 +1,76 @@
+{
+  "patches": {
+    "7273": {
+      "title": "Искажённый Элизиум",
+      "summary": "Новая зона Царства 5, Тренировочная арена и Люминари.",
+      "cover": "media/7273/elysium.jpg",
+      "images": {
+        "https://pomf2.lain.la/f/t7qz9d63.jpg": "media/7273/banner.jpg",
+        "https://pomf2.lain.la/f/nqbpecak.jpg": "media/7273/vybor.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/56abea43a54641e6a18f183e17609209.png": "media/7273/elysium.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/2740048fe6c6401ea7839924fa20579e.png": "media/7273/enter.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/ebc1e28c05444ba6b1c9cce59b094d06.png": "media/7273/arena-zones.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/bfb9583f69f84973a4ed6a3f9191eaf3.png": "media/7273/luminary.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/12cb4d60de984bf7a1e4b2626b5211d0.png": "media/7273/enhance.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/d5d0ea1756c54875b5fb9b16b2edf705.png": "media/7273/equipped.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/91e544d7dc2a498cb2a096d8bfabb091.png": "media/7273/filter.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/429f8fcf7a1c43a983381609f595a477.png": "media/7273/sort.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/0f6019c1de624622ac5fb2c651b6795f.png": "media/7273/craft.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/c6ae26c350e24982a73350f07270f87e.png": "media/7273/chest.jpg"
+      }
+    },
+    "7307": {
+      "title": "Запуск сервера хайпасса",
+      "summary": "Новые мировые боссы и Монолит плато Падающих звёзд.",
+      "cover": "media/7307/monolith.jpg",
+      "images": {
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/253f2cdfb50941a2ab590fbe9a700fb3.png": "media/7307/banner.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/3ee9bf1055c74ca4bb8fd00816c0435a.png": "media/7307/benefits.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/bef63355d42d40b781e7545e92affae9.png": "media/7307/chest.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/207ac1a95fd340748ab75a770465964f.png": "media/7307/events.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/81103b74c72349bd8b8ccbec548159a6.png": "media/7307/bosses.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/d2ef758e50464d7cb87478f40aab72d3.png": "media/7307/monolith.jpg",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/307fe6ecee834cb89f0f462a08bb77c2.png": "media/7307/final.jpg"
+      },
+      "localized_images": {
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/253f2cdfb50941a2ab590fbe9a700fb3.png": "media/7273/banner.jpg"
+      }
+    },
+    "7319": {
+      "title": "Праздник Хало",
+      "summary": "Пятый этаж Башни гигантов, Жнец душ Калус, Агараш Разрушитель и второй сезон Арены.",
+      "cover": "media/7319/02.webp",
+      "images": {
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/253f2cdfb50941a2ab590fbe9a700fb3.png": "media/7319/01.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/84ce1170a8334c1b879ae883ea7a909a.png": "media/7319/02.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/e7b823ce6f764337861be043c4a694d5.png": "media/7319/03.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/4888508136794988b6f1faa9926f463c.png": "media/7319/04.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/35f935d24a064323895afbc6d7868847.png": "media/7319/05.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/ecf78008e6fa44d5bec0ef02c6ecc8ba.png": "media/7319/06.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/f39ccbc726d44e3fbe9300928a66b6ee.png": "media/7319/07.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/f314d3d7cb4e46989e5ba23ab365b5cc.png": "media/7319/08.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/93236f907815409f9cf5344988fa48de.png": "media/7319/09.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/977022bd63274d3fbec25b2aa568b4ab.png": "media/7319/10.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/f764b6a02b6941bebb554d0a4232083e.png": "media/7319/11.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/8792ec938f1e4b01a513dd0c39453e74.png": "media/7319/12.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/03720bb612d84efca78b537970c553ac.png": "media/7319/13.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/8c726fbd7dfa4a4687c123aef65c8a0d.png": "media/7319/14.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/3292b714985c42a29e11adf5da497e2e.png": "media/7319/15.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/276a1888739648238600c145af6c8c60.png": "media/7319/16.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/a8f05b7e74eb4ed29c51b01216a16462.png": "media/7319/17.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/307fe6ecee834cb89f0f462a08bb77c2.png": "media/7319/18.webp"
+      },
+      "localized_images": {
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/f764b6a02b6941bebb554d0a4232083e.png": "media/7319/11-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/8792ec938f1e4b01a513dd0c39453e74.png": "media/7319/12-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/3292b714985c42a29e11adf5da497e2e.png": "media/7319/15-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/e7b823ce6f764337861be043c4a694d5.png": "media/7319/03-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/35f935d24a064323895afbc6d7868847.png": "media/7319/05-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/ecf78008e6fa44d5bec0ef02c6ecc8ba.png": "media/7319/06-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/f39ccbc726d44e3fbe9300928a66b6ee.png": "media/7319/07-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/f314d3d7cb4e46989e5ba23ab365b5cc.png": "media/7319/08-ru.webp",
+        "https://d1blk5vyk1w9fz.cloudfront.net/editor/253f2cdfb50941a2ab590fbe9a700fb3.png": "media/7273/banner.jpg"
+      }
+    }
+  }
+}

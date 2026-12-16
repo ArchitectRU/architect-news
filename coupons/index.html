@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Промокоды · Architect RU</title><link rel="stylesheet" href="../news.css"></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<header><div class="wrap bar"><a class="brand" href="../index.html">ARCHITECT<span>RU</span></a>
+<nav aria-label="Навигация"><a href="../index.html">Патчи</a><a href="../coupons/index.html">Промокоды</a><a href="../guide/index.html">Гайд</a>
+<a href="https://boosty.to/littlegodyo">Русификатор</a></nav></div></header>
+<main id="main" class="wrap article">
+  <h1>Промокоды</h1>
+  <p class="meta">Сверено с официальным сайтом 16.12.2026</p>
+  <div class="coupon-toolbar">
+    <a class="coupon-button" href="https://architectgb.drimage.com/en/main">Официальный сайт игры ↗</a>
+    <a href="https://architectgb.drimage.com/en/news/notice/7275">Официальное объявление ↗</a>
+  </div>
+  <p id="coupon-deadline">Оба кода действуют до <time id="coupon-until" datetime="2026-12-30T09:00:00+08:00">30 декабря 2026 года, 04:00 МСК (09:00 UTC+8)</time>.</p>
+  <p id="coupon-expired" hidden>Срок действия опубликованных кодов закончился.</p>
+  <section id="coupon-list" class="coupon-grid" aria-label="Действующие промокоды">
+    <article class="coupon">
+      <div class="coupon-code"><h2><code>26GIFTFROMKANG</code></h2><button class="coupon-button" type="button" aria-label="Скопировать 26GIFTFROMKANG" hidden>Копировать</button></div>
+      <ul>
+        <li>Элемент, эссенция и ядро анимы — по 100</li>
+        <li>Резонатор Бездны ×30</li>
+        <li>Сундук с артефактом 3–4★ ×1</li>
+      </ul>
+    </article>
+    <article class="coupon">
+      <div class="coupon-code"><h2><code>KANGSBRIEF26</code></h2><button class="coupon-button" type="button" aria-label="Скопировать KANGSBRIEF26" hidden>Копировать</button></div>
+      <ul>
+        <li>Сундук выбора купонов призыва ×10</li>
+        <li>Купон призыва питомца ×10</li>
+        <li>Набор карт Благодати созвездий 1–4★ ×10</li>
+        <li>Сундук выбора камней усиления ×100</li>
+        <li>Золото ×1 000 000</li>
+      </ul>
+    </article>
+  </section>
+  <div id="copy-status" role="status"></div>
+  <h2>Как активировать</h2>
+  <ul>
+    <li><strong>ПК и Android.</strong> В игре откройте «Меню» → «Настройки» → «Аккаунт» → «Ввести промокод» (<span lang="en">Enter Coupon</span>) → «Перейти» (<span lang="en">Go</span>).</li>
+    <li><strong>iPhone и iPad.</strong> Войдите в аккаунт на официальном сайте игры и откройте <span lang="en">Support → Redeem Coupon</span>.</li>
+  </ul>
+  <p>На странице активации выберите сервер и персонажа, затем введите код. Награда поступит на игровую почту. По объявлению, письмо хранится три дня.</p>
+  <p><a href="https://architectgb.drimage.com/en/news/notice/6310">Официальная инструкция ↗</a></p>
+</main>
+<script>
+  const deadline = document.getElementById("coupon-until");
+  const list = document.getElementById("coupon-list");
+  const expiresAt = Date.parse(deadline.dateTime);
+  function showCurrentCodes() {
+    const expired = Date.now() >= expiresAt;
+    list.hidden = expired;
+    document.getElementById("coupon-deadline").hidden = expired;
+    document.getElementById("coupon-expired").hidden = !expired;
+  }
+  showCurrentCodes();
+  window.addEventListener("focus", showCurrentCodes);
+  const remaining = expiresAt - Date.now();
+  if (remaining > 0 && remaining < 2147483647) {
+    window.setTimeout(showCurrentCodes, remaining);
+  }
+
+  for (const button of list.querySelectorAll("button")) {
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      const code = button.parentElement.querySelector("code");
+      const status = document.getElementById("copy-status");
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        status.textContent = "Скопировано: " + code.textContent;
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = "Код выделен. Скопируйте его.";
+      }
+    });
+  }
+</script>
+
+<footer class="wrap">Фанатский сайт Architect: Land of Exiles · Оригинальные материалы DRIMAGE</footer></body></html>
